@@ -1,0 +1,508 @@
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：导师笔记 bg_mentor_note
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册违禁品：bg_forged_keycard
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 爱人磁带音频已注册：bg_lover_tape（3144641 采样）
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：刺客名片 bg_assassin_card
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：同行的名片 bg_peer_card
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：帕斯泰尔名片 bg_pasteur_card
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：补给箱 / 空白名片 / 数独纸条
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：bg_forged_deed
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：辰辰的名片 bg_chen_card（收藏品由 Contraband 注册）
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册珍珠物品：诅咒珍珠 / 金色珍珠
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册血滴物品：燃烧之血 / 黑暗之血
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册剑类物品：石中剑 / 玉之剑
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册星辰物品：黑星 / 白星
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册赌博筹码物品：赌博筹码 / 质变后的赌博筹码
+[19:16:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册王尔德奖杯物品：完好的奖杯 / 很多裂缝的奖杯 / 布满裂缝的奖杯
+[19:16:37] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[19:16:37] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[19:16:37] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[19:16:37] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[19:16:37] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[19:16:37] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[19:16:37] [Warning] Duplicate key detected: retired_farmer. Entry skipped.
+[19:16:37] [Warning] Duplicate key detected: retired_farmer. Entry skipped.
+[19:16:37] [Log] [多吉倍速] [gs] 场景切换：InventoryScene → 游戏内（倍速生效）
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 迁移检查：bossStage=0 warnDay=0 shootWarn=0 day=6
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
+[19:16:38] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘键不存在：RETIRED_FARMER（游戏版本可能变了）
+[19:16:38] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘键不存在：scavFemale_7（游戏版本可能变了）
+[19:16:38] [Warning] SpriteDict pool farmer has no sprite
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 farmer：farmer1
+[19:16:38] [Warning] SpriteDict pool scav has no sprite
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 scav：scav1
+[19:16:38] [Warning] SpriteDict pool lady has no sprite
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 lady：lady1
+[19:16:38] [Warning] SpriteDict pool old has no sprite
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 old：old1
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 关键文案齐全（14 条）。
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 2 条未来日程（往后 14 天）。
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 黑账本已接入道具使用：可以抹掉一份罪证。
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档恢复：day=6 rep=0 stage=1 cstate=1 assign=1 settle=8 bounty=500 target=13 astate=1 exec=6 cost=325 result=1 note=0/0 nextVisit=8 butcher=0/0 ok=0 fail=0
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帕斯泰尔热线对话函数已挂上（BgPasteurHotline）。
+[19:16:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自定义立绘 eleanor_farmer 已注入（ppu=100）。
+[19:16:38] [Warning] Mod sprite 'eng_box' from mod 'Items/items_container' not found. Loading dummy sprite.
+[19:16:38] [Warning] Mod sprite 'med_box' from mod 'Items/items_container' not found. Loading dummy sprite.
+[19:16:38] [Log] [Appraisal Assistant] Save load observed; waiting for UI readiness.
+[19:16:38] [Log] [Smart Inventory Arrange]: Smart menu injected: nativeRows=5, nativeRowsRetained=5, smartRows=2, modsOnly=False.
+[19:16:38] [Warning] [TabletUI] Measuring '声望倍率' under an inactive parent (Footer): the width will be wrong. Activate the host before building into it.
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [首错诊断] 已关闭，跳过挂接（可在设置中打开）
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 视觉与机器结算优化已挂接 5 项
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 查询优化已挂接 1 项
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 容器修复优化已挂接 2 项
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 压片校验优化已挂接 4 项
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 纸条四次写入已局部优化；不挂接公共 ModifyTag
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 化学反馈检测缓存已挂接 7 项
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 库存局部读取仅挂接售出清理；公共槽位查询保持原版
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 售出库存尾部清理加速已挂接
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 批量操作台面/售出库存视觉刷新合并已挂接
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [计时] 临时计时诊断已挂接 13 项
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 批量形状校验合并已挂接 2 项
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: [优化] 售出库存视觉跳过已挂接 2 项
+[19:16:39] [Log] [深空当铺 · 更好的性能优化]: 补丁安装完成：成功 9 个，失败/缺失 0 个
+[19:16:39] [Log] [Desk Companions] Display rebound after scene/save load
+[19:16:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板快捷键：F9 → F9
+[19:16:39] [Log] [RequestBoard] 字体来源：FontLoader.GetFontByRole(Noto_Sans)
+[19:16:39] [Log] [RequestBoard] uiFont=NotoSansSC-VariableFont_wght
+[19:16:39] [Log] [RequestBoard] 面板已挂到 PC 上，字体=NotoSansSC-VariableFont_wght
+[19:16:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：80ms（frame 3578，scene InventoryScene）
+[19:16:39] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
+[19:16:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 人脉网络注册完成：豁免=True，重掷=True，定义总数=62。
+[19:16:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：57ms（frame 4679，scene InventoryScene）
+[19:16:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 本模组治安部线已关闭，原版塞尔皮科剧情线恢复。
+[19:16:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，导购 今天没敢进门（今天已吓跑 1 个，剩余 3 个）。
+[19:16:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 1 周周六：下层区毒药化学家上门（第 1 次）。
+[19:16:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=6 warnDay=0 bossStage=0 shootWarn=0
+[19:16:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[19:16:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [乔治奥] 生成乔治奥：day=6 talks=0 next=6
+[19:16:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [乔治奥] 创建完成：first=True talks=0 name=[乔治奥] helloLen=6 stockLen=12
+[19:16:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 乔治奥在柜台摆下废品，下次约第 19 天。
+[19:16:47] [Warning] [Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=chiqingsan.BetterPerformance; assembly=BetterPerformance; modId=chiqingsan.BetterPerformance; workshopId=3831227725; prefixes=priority=400 BetterPerformance.Hooks.Fix4Prefix(GameGridInventory,GameItem,Boolean,SlotMarker&,Int64&); frame=; exception=; possible relation only
+[19:16:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：57ms（frame 7935，scene InventoryScene）
+[19:16:49] [Log] [多吉倍速] [gs] 倍速面板已构建（±1 + 输入框版，范围 0x~10x，0 = 暂停，ESC 可关）。
+[19:16:57] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家到店（OnArrival），开始摆货。
+[19:16:57] [Log] [留柜诊断] ③' 上柜(按件) nightmare_dust#565734952(x1) -> 成功  front=1件/canTake=T
+[19:16:57] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 1 份：TryAddDirectSellingItemToTable=True｜柜台件数=1
+[19:16:57] [Log] [留柜诊断] ③' 上柜(按件) nightmare_dust#1297125888(x1) -> 成功  front=2件/canTake=T
+[19:16:57] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 2 份：TryAddDirectSellingItemToTable=True｜柜台件数=2
+[19:16:57] [Log] [留柜诊断] ③' 上柜(按件) nightmare_dust#432667216(x1) -> 成功  front=3件/canTake=T
+[19:16:57] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 3 份：TryAddDirectSellingItemToTable=True｜柜台件数=3
+[19:16:57] [Log] [留柜诊断] ③' 上柜(按件) nightmare_dust#1895449088(x1) -> 成功  front=4件/canTake=T
+[19:16:57] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 4 份：TryAddDirectSellingItemToTable=True｜柜台件数=4
+[19:16:57] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家的货已摆上前柜台（四格独立）：4 / 4 份。
+[19:16:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [乔治奥] OnArrival 触发，offer=bg_flip_phone,bg_fried_chicken
+[19:16:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 乔治奥摆上 触屏手机，标价 500。
+[19:16:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 乔治奥摆上 一桶炸鸡，标价 250。
+[19:16:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 乔治奥的货已上架：2 件。
+[19:16:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [乔治奥] 摆货完成：placed=2/2
+[19:17:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 6 天｜委托 1｜行动 1｜判定 1｜派遣日 2｜结算日 8
+[19:17:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:17:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 6 天｜结算日 8｜赏金 500｜目标 13
+[19:17:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 目标立绘：id 13 → 无（黑色剪影）（在下层区开黑诊所的义体技工）
+[19:17:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[19:17:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 6 天｜目标 在下层区开黑诊所的义体技工｜赏金 500｜结算日 8
+[19:17:02] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[19:17:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：88ms（frame 16235，scene InventoryScene）
+[19:17:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 6 天）。
+[19:17:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:17:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 6 天），按 F9 可再打开。
+[19:17:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=9｜state=0｜officerPending=False｜合计罪额=65｜明细=CARD_TRAFFICKING=0;BG_MURDER=65
+[19:17:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：92ms（frame 17296，scene InventoryScene）
+[19:17:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
+[19:17:04] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=2
+[19:17:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=7 warnDay=0 bossStage=0 shootWarn=0
+[19:17:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[19:17:06] [Log] [留柜诊断] ③' 上柜(按件) shampoo#-405243864(x1) -> 成功  front=1件/canTake=T
+[19:17:06] [Log] [留柜诊断] ③ 上柜(按 id) shampoo -> 成功  front=1件/canTake=T
+[19:17:06] [Log] [留柜诊断] ③' 上柜(按件) shampoo#326147072(x1) -> 成功  front=2件/canTake=T
+[19:17:06] [Log] [留柜诊断] ③ 上柜(按 id) shampoo -> 成功  front=2件/canTake=T
+[19:17:06] [Log] [留柜诊断] ③' 上柜(按件) toilet_paper#-599363072(x1) -> 成功  front=3件/canTake=T
+[19:17:06] [Log] [留柜诊断] ③ 上柜(按 id) toilet_paper -> 成功  front=3件/canTake=T
+[19:17:06] [Log] [留柜诊断] ③' 上柜(按件) toilet_paper#2121063936(x1) -> 成功  front=4件/canTake=T
+[19:17:06] [Log] [留柜诊断] ③ 上柜(按 id) toilet_paper -> 成功  front=4件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) bandage_item#565734952(x1) -> 成功  front=1件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) bandage_item -> 成功  front=1件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) bandage_item#1297125888(x1) -> 成功  front=2件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) bandage_item -> 成功  front=2件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) energy_credit#432667216(x1) -> 成功  front=3件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) module_extractor#1895449088(x1) -> 成功  front=4件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) module_extractor -> 成功  front=4件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) flux_agent#1519098960(x1) -> 成功  front=5件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=5件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) flux_agent#-2044477400(x1) -> 成功  front=6件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=6件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) flux_agent#250805800(x1) -> 成功  front=7件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=7件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) flux_agent#-405243864(x1) -> 成功  front=8件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=8件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) printer_plastic#326147072(x1) -> 成功  front=9件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=9件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) printer_plastic#-1330754008(x1) -> 成功  front=10件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=10件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) printer_plastic#-599363072(x1) -> 成功  front=11件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=11件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) printer_plastic#1317841488(x1) -> 成功  front=12件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=12件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③' 上柜(按件) kotton_fabric#-562761176(x1) -> 成功  front=13件/canTake=T
+[19:17:09] [Log] [留柜诊断] ③ 上柜(按 id) kotton_fabric -> 成功  front=13件/canTake=T
+[19:17:10] [Log] [留柜诊断] ③' 上柜(按件) large_bottled_water#-1563718064(x1) -> 成功  front=14件/canTake=T
+[19:17:10] [Log] [留柜诊断] ③' 上柜(按件) cassette9d#-956528088(x1) -> 成功  front=15件/canTake=T
+[19:17:10] [Log] [留柜诊断] ③ 上柜(按 id) cassette9d -> 成功  front=15件/canTake=T
+[19:17:10] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：56ms（frame 20426，scene InventoryScene）
+[19:17:19] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 原版交易已开启：upper.blackglove.pack.7.0 买家 Granny 预算 445
+[19:17:27] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 上柜 367 起价 400 预算 445
+[19:17:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 上柜 367 起价 400 预算 445
+[19:17:40] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 原版成交 367 起价 400 实收 400 货值 447
+[19:17:45] [Warning] Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
+[19:17:45] [Warning] Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
+[19:17:45] [Warning] Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
+[19:17:54] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.14 秒）。
+[19:17:54] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.30 秒）。
+[19:17:54] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.43 秒）。
+[19:17:54] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.59 秒）。
+[19:17:54] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.73 秒）。
+[19:17:55] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.90 秒）。
+[19:17:55] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.43 秒）。
+[19:17:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.87 秒）。
+[19:17:57] [Log] [留柜诊断] ③' 上柜(按件) blood_bag#1519098960(x1) -> 成功  front=1件/canTake=T
+[19:17:57] [Log] [留柜诊断] ③ 上柜(按 id) blood_bag -> 成功  front=1件/canTake=T
+[19:17:57] [Log] [留柜诊断] ③' 上柜(按件) blood_bag#-2044477400(x1) -> 成功  front=2件/canTake=T
+[19:17:57] [Log] [留柜诊断] ③ 上柜(按 id) blood_bag -> 成功  front=2件/canTake=T
+[19:17:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 7 天｜委托 1｜行动 1｜判定 1｜派遣日 2｜结算日 8
+[19:17:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:17:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 7 天｜结算日 8｜赏金 500｜目标 13
+[19:17:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[19:17:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 7 天｜目标 在下层区开黑诊所的义体技工｜赏金 500｜结算日 8
+[19:17:58] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[19:17:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：66ms（frame 47586，scene InventoryScene）
+[19:17:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 7 天）。
+[19:17:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:17:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 7 天），按 F9 可再打开。
+[19:18:00] [Log] [更好的交易显示]: [抄价] 夜间报告已写入当日收益。
+[19:18:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=9｜state=0｜officerPending=False｜合计罪额=45｜明细=CARD_TRAFFICKING=0;BG_MURDER=45
+[19:18:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：55ms（frame 48495，scene InventoryScene）
+[19:18:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
+[19:18:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 1 条未来日程（往后 14 天）。
+[19:18:00] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=0
+[19:18:01] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=8 warnDay=0 bossStage=0 shootWarn=0
+[19:18:01] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[19:18:01] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 奴仆上门：第 8 天｜来意 结算｜结算日第 8 天｜判定 成功｜警告过 0
+[19:18:01] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 结算读取：判定 成功｜派遣状态 已派｜按成功结算
+[19:18:01] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第8天 奴仆上门：结算成功并派新单；赏金=1500；目标=8
+[19:18:01] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶上门出货（已付 0/3000）。
+[19:18:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上级条件核对：单据模式=0｜点名=-1｜实际执行者=6｜实时模式=0
+[19:18:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 结算发放：+500 信用点（存档赏金 500，钱包 64556 → 65056）
+[19:18:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 结算成功：赏金+500，声望+10（当前 10，阶段 1）
+[19:18:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已登记待处理目标：替上层区维护监控系统的工程师；赏金 750；第 15 天结算
+[19:18:03] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 奴仆对话结束。
+[19:18:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.45 秒）。
+[19:18:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.81 秒）。
+[19:18:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_LOWER_LEVEL
+[19:18:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_UPPER_LEVEL
+[19:18:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_SECURITY
+[19:18:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_BLACK_MARKET
+[19:18:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_REVOLUTION
+[19:18:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行命中：rep=10 status字段=有 文本=小有名气
+[19:18:08] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.16 秒）。
+[19:18:10] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶交易基准：钱包 65056。
+[19:18:10] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 revolver：估价 240。
+[19:18:10] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 smg：估价 280。
+[19:18:10] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 handmade_pistol：估价 120。
+[19:18:10] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶的货已摆上前柜台：3 把枪。
+[19:18:10] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶交易基准：钱包 65056。
+[19:18:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 8 天｜委托 1｜行动 0｜判定 0｜派遣日 0｜结算日 15
+[19:18:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:18:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 8 天｜结算日 15｜赏金 750｜目标 8
+[19:18:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 佣兵立绘：maleMerc3
+[19:18:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 目标立绘：id 8 → 无（黑色剪影）（替上层区维护监控系统的工程师）
+[19:18:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[19:18:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 8 天｜目标 替上层区维护监控系统的工程师｜赏金 750｜结算日 15
+[19:18:11] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[19:18:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 照片处理 198x213 用时 9 ms（之后走缓存）
+[19:18:11] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 立绘纹理不可读（未勾 Read/Write），照片效果回退：Texture2D.GetPixels32: texture data is either not readable, corrupted or does not exist. (Texture 'wild')
+[19:18:12] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：88ms（frame 54912，scene InventoryScene）
+[19:18:12] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 8 天）。
+[19:18:12] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:18:12] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 8 天），按 F9 可再打开。
+[19:18:13] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=9｜state=0｜officerPending=False｜合计罪额=25｜明细=CARD_TRAFFICKING=0;BG_MURDER=25
+[19:18:13] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：58ms（frame 55857，scene InventoryScene）
+[19:18:14] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 2 条未来日程（往后 14 天）。
+[19:18:14] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
+[19:18:14] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
+[19:18:14] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 友善的同行本次货：钥匙卡 10 张（第 2 次上门）。
+[19:18:14] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 友善的同行上门：第 2 次，带 10 件（钥匙卡）。
+[19:18:14] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=9 warnDay=0 bossStage=0 shootWarn=0
+[19:18:14] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[19:18:14] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 农夫1 今天（第 9 天）来卖营养果种子。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行取货：sup_keycard｜箱内 0 件｜上锁=False。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行摆上 sup_keycard（赃物，供货商增价 +20%）。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行取货：med_keycard｜箱内 0 件｜上锁=False。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行摆上 med_keycard（赃物，供货商增价 +20%）。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行取货：cmd_keycard｜箱内 0 件｜上锁=False。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行摆上 cmd_keycard（赃物，供货商增价 +20%）。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行取货：cmd_keycard｜箱内 0 件｜上锁=False。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行摆上 cmd_keycard（赃物，供货商增价 +20%）。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行取货：ser_keycard｜箱内 0 件｜上锁=False。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行摆上 ser_keycard（赃物，供货商增价 +20%）。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行取货：ser_keycard｜箱内 0 件｜上锁=False。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行摆上 ser_keycard（赃物，供货商增价 +20%）。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行取货：eng_keycard｜箱内 0 件｜上锁=False。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行摆上 eng_keycard（赃物，供货商增价 +20%）。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行取货：med_keycard｜箱内 0 件｜上锁=False。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行摆上 med_keycard（赃物，供货商增价 +20%）。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行取货：sup_keycard｜箱内 0 件｜上锁=False。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行摆上 sup_keycard（赃物，供货商增价 +20%）。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行取货：sup_keycard｜箱内 0 件｜上锁=False。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行摆上 sup_keycard（赃物，供货商增价 +20%）。
+[19:18:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行的货已上架：10 / 10 件。
+[19:18:21] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行说完「这是我的名片」，等他离场后摆到柜台。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 补给品商人的线索已挂起，1.6 秒后摆到前柜台（类型 1）。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已把 271 写进原版电话簿。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已给出谜题纸条（离场后摆到前柜台），开放号码 0271。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行送客回调：given=0｜pending=1
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行离场：已摘掉 10 件货上的供货商增价。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行离场，1.2 秒后摆名片（由每帧钩子兑现）。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 到点了，摆补给品商人的线索。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已把谜题纸条摆到前柜台。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已把空白名片摆到前柜台。
+[19:18:22] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：SupplyMerchant.Tick 5.0ms（第 60744 帧）
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 到点了，摆同行名片。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 摆同行名片：given=0｜pending=1
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行名片已交到柜台（3）。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已把 7777 写进原版电话簿。
+[19:18:22] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册电话对话构造函数：BgFriendlyPeer
+[19:18:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 农夫1 把 5 份营养果种子摆到柜台外。
+[19:18:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 物品上柜台外：TYPE-STRING_nutrifruit_seed，3 → 4 件（成功）。
+[19:18:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 物品上柜台外：TYPE-STRING_nutrifruit_seed，4 → 5 件（成功）。
+[19:18:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 物品上柜台外：TYPE-STRING_nutrifruit_seed，5 → 6 件（成功）。
+[19:18:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 物品上柜台外：TYPE-STRING_nutrifruit_seed，6 → 7 件（成功）。
+[19:18:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 物品上柜台外：TYPE-STRING_nutrifruit_seed，7 → 8 件（成功）。
+[19:18:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 农夫1 的基因改良种子已上柜台外：5 / 5 份｜原版旗标=未开｜三农夫=未齐。
+[19:18:27] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 农夫1 没被举报，约定第 16 天再上门送礼。
+[19:18:27] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 9 天｜委托 1｜行动 0｜判定 0｜派遣日 0｜结算日 15
+[19:18:27] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:18:27] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 9 天｜结算日 15｜赏金 750｜目标 8
+[19:18:27] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[19:18:27] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 9 天｜目标 替上层区维护监控系统的工程师｜赏金 750｜结算日 15
+[19:18:27] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[19:18:27] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 照片处理 198x213 用时 6 ms（之后走缓存）
+[19:18:27] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 立绘纹理不可读（未勾 Read/Write），照片效果回退：Texture2D.GetPixels32: texture data is either not readable, corrupted or does not exist. (Texture 'wild')
+[19:18:27] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：82ms（frame 63590，scene InventoryScene）
+[19:18:29] [Warning] The character used for Underline is not available in font asset [LcdPhone-wgZ2 SDF].
+[19:18:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已把 4321 写进原版电话簿。
+[19:18:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册电话对话构造函数：bg_chen_phone
+[19:18:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 打开电话簿：已按名片状态重新登记号码。
+[19:18:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 纸条确认：派出 开箱狂人｜费用 488｜成功率 75%
+[19:18:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 判定：开箱狂人｜成功率 75%（含幸运 0）｜掷点 5｜失败
+[19:18:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 宾邦检测：普通=0｜黄金=0
+[19:18:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [骰子] 覆盖层：点数 5｜目标值 5｜失败
+[19:18:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 这次没得手：雇人费不退，明晚关店后还能再派一次（结算日第 15 天之前）。
+[19:18:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 9 天）。
+[19:18:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:18:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 9 天），按 F9 可再打开。
+[19:18:32] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=9｜state=0｜officerPending=False｜合计罪额=5｜明细=CARD_TRAFFICKING=0;BG_MURDER=5
+[19:18:32] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：51ms（frame 66007，scene InventoryScene）
+[19:18:33] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 1 条未来日程（往后 14 天）。
+[19:18:33] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
+[19:18:33] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
+[19:18:33] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 商人已生成：isOfferWholesale=True｜预算=450｜收货折扣 -60%（原版批发 + 物品 Discount 特征双挂）
+[19:18:33] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 违禁品高级商人上门：第 10 天｜预算 450｜第 2 次
+[19:18:33] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 敌对的同行上门（第 2 次），要 1000 信用点。
+[19:18:33] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=10 warnDay=0 bossStage=0 shootWarn=0
+[19:18:33] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[19:18:33] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 暗杀失手，柜台上多了一张伪造通行证。
+[19:18:33] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 次日纸条已生成：类型=3
+[19:18:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 拒交保护费：接下来 3 天客人变少、雇人成功率 -10%。
+[19:18:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.78 秒）。
+[19:18:41] [Log] [Appraisal Assistant] Opened kale.appraisal_assistant.wanted
+[19:18:41] [Log] [Appraisal Assistant] UI geometry kale.appraisal_assistant.wanted screen=2560x1600 canvasScale=1.333333 window=(300.00, 236.00) localScale=(0.67, 0.67, 1.00) titleFont=22
+[19:18:44] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 10 天｜委托 1｜行动 0｜判定 2｜派遣日 9｜结算日 15
+[19:18:44] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:18:44] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 10 天｜结算日 15｜赏金 750｜目标 8
+[19:18:44] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[19:18:44] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 10 天｜目标 替上层区维护监控系统的工程师｜赏金 750｜结算日 15
+[19:18:44] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[19:18:44] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 照片处理 198x213 用时 7 ms（之后走缓存）
+[19:18:44] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 立绘纹理不可读（未勾 Read/Write），照片效果回退：Texture2D.GetPixels32: texture data is either not readable, corrupted or does not exist. (Texture 'wild')
+[19:18:44] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：76ms（frame 72689，scene InventoryScene）
+[19:18:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 10 天）。
+[19:18:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:18:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 10 天），按 F9 可再打开。
+[19:18:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=9｜state=0｜officerPending=False｜合计罪额=0｜明细=CARD_TRAFFICKING=0;BG_MURDER=0
+[19:18:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：51ms（frame 73641，scene InventoryScene）
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 1 条未来日程（往后 14 天）。
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
+[19:18:47] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=0
+[19:18:47] [Warning] Could not find GameItem identifier 'yes' when attempting to create GameItem! Creating dummy GameItem instead...
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，老太太 今天没敢进门（今天已吓跑 1 个，剩余 2 个）。
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 2 周周四：房东上门委托（杀掉欠债的房客）。
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 房东派任务：intent=0｜批发=False｜前柜台=（空）
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 辰辰带着「收购 3000 奢侈品」的请求上门（第 11 天）。
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] maleUpper 立绘池：maleUpper1, maleUpper2, maleUpper3, maleUpper4, maleUpper5, maleUpper6, maleUpper7, maleUpper8, maleUpper9
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 辰辰立绘键解析为：maleUpper7
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 辰辰排到队首（新入队）。
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 2 周周四：演说家上门（本周阵营 治安部｜买价 300｜声望 +10）。
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=11 warnDay=0 bossStage=0 shootWarn=0
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[19:18:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶上门出货（已付 0/3000）。
+[19:18:52] [Warning] Sprite Value not found for key in Dict: scavElder
+[19:18:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶交易基准：钱包 64536。
+[19:18:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 revolver：估价 240。
+[19:18:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 smg：估价 280。
+[19:18:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 handmade_pistol：估价 120。
+[19:18:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶的货已摆上前柜台：3 把枪。
+[19:18:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶交易基准：钱包 64536。
+[19:19:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 11 天｜委托 1｜行动 0｜判定 2｜派遣日 9｜结算日 15
+[19:19:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:19:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 11 天｜结算日 15｜赏金 750｜目标 8
+[19:19:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[19:19:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 11 天｜目标 替上层区维护监控系统的工程师｜赏金 750｜结算日 15
+[19:19:00] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[19:19:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 照片处理 198x213 用时 7 ms（之后走缓存）
+[19:19:00] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 立绘纹理不可读（未勾 Read/Write），照片效果回退：Texture2D.GetPixels32: texture data is either not readable, corrupted or does not exist. (Texture 'wild')
+[19:19:00] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：72ms（frame 81357，scene InventoryScene）
+[19:19:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 纸条确认：派出 开箱狂人｜费用 488｜成功率 65%
+[19:19:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 判定：开箱狂人｜成功率 65%（含幸运 0）｜掷点 12｜成功
+[19:19:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 宾邦检测：普通=0｜黄金=0
+[19:19:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [骰子] 覆盖层：点数 12｜目标值 7｜成功
+[19:19:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人得手：战利品归他，第 12 天上门抽三次奖。
+[19:19:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案新增罪名：涉嫌谋杀，涉案金额 247（赏金 750 的 30%）。
+[19:19:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 11 天）。
+[19:19:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:19:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 11 天），按 F9 可再打开。
+[19:19:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=12｜state=0｜officerPending=False｜合计罪额=227｜明细=CARD_TRAFFICKING=0;BG_MURDER=227
+[19:19:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：65ms（frame 83334，scene InventoryScene）
+[19:19:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
+[19:19:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 2 条未来日程（往后 14 天）。
+[19:19:04] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=2
+[19:19:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，伦警官 今天没敢进门（今天已吓跑 1 个，剩余 4 个）。
+[19:19:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=12 warnDay=0 bossStage=0 shootWarn=0
+[19:19:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[19:19:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人暗杀成功后上门抽奖（第 12 天，插到队首）。
+[19:19:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人处理：替上层区维护监控系统的工程师；战利品全归他，待上门抽奖（3 次，到访日 0）。
+[19:19:05] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 次日纸条已生成：类型=1
+[19:19:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人开出：combat_knife（幸运 0）
+[19:19:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人兑现上门抽奖：抽出 combat_machete（幸运 0），已摆上柜台。
+[19:19:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人兑现上门抽奖：抽出 c4（幸运 0），已摆上柜台。
+[19:19:11] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人上门抽奖兑现：转轮 1 件 + 额外 2 件，共 3 件。
+[19:19:17] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.34 秒）。
+[19:19:19] [Log] [留柜诊断] ③' 上柜(按件) tutorial_page#-2095382016(x1) -> 成功  front=1件/canTake=T
+[19:19:19] [Log] [留柜诊断] ③' 上柜(按件) aug_id_guide#-258453504(x1) -> 成功  front=2件/canTake=T
+[19:19:19] [Log] [留柜诊断] ③ 上柜(按 id) aug_id_guide -> 成功  front=2件/canTake=T
+[19:19:19] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.77 秒）。
+[19:19:20] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.74 秒）。
+[19:19:22] [Log] [留柜诊断] ③' 上柜(按件) security_alarm#1418991696(x1) -> 成功  front=3件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③' 上柜(按件) storage_bay#66609232(x1) -> 成功  front=4件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③ 上柜(按 id) storage_bay -> 成功  front=4件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③' 上柜(按件) machine_bay#2108252240(x1) -> 成功  front=5件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③ 上柜(按 id) machine_bay -> 成功  front=5件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③' 上柜(按件) recharger#-1100506032(x1) -> 成功  front=6件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③ 上柜(按 id) recharger -> 成功  front=6件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③' 上柜(按件) furnace#1907100240(x1) -> 成功  front=6件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③' 上柜(按件) recycler#652793384(x1) -> 成功  front=6件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③' 上柜(按件) repackager#-1430505392(x1) -> 成功  front=7件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③ 上柜(按 id) repackager -> 成功  front=7件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③' 上柜(按件) fridge#-699114456(x1) -> 成功  front=7件/canTake=T
+[19:19:22] [Log] [留柜诊断] ③ 上柜(按 id) fridge -> 成功  front=7件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) desequencer#32276480(x1) -> 成功  front=7件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③ 上柜(按 id) desequencer -> 成功  front=7件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) blank_keycard#-2130295216(x1) -> 成功  front=8件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③ 上柜(按 id) blank_keycard -> 成功  front=8件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) powerblock#-1398904280(x1) -> 成功  front=9件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③ 上柜(按 id) powerblock -> 成功  front=9件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) current_converter#-667513344(x1) -> 成功  front=10件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③ 上柜(按 id) current_converter -> 成功  front=10件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) system_module_performance#721352272(x1) -> 成功  front=10件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) system_module_efficiancy#1452743208(x1) -> 成功  front=10件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) system_module_eco#-2110833152(x1) -> 成功  front=10件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) system_module_fineness#-330087344(x1) -> 成功  front=10件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) node_medium#401303592(x1) -> 成功  front=11件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) energy_credit_breeder#1132694528(x1) -> 成功  front=12件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③ 上柜(按 id) energy_credit_breeder -> 成功  front=12件/canTake=T
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) energy_credit_ext#607258704(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) energy_credit#1338649640(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) energy_credit#2070040576(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) metal_scanner#-363720112(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) flashlight#367670824(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) labeler_blue#1099061760(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) ingot_book#379809872(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) toolbox#1111200808(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 柜台上桌：toolbox（自有=False 赃物=False）
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) water_guide#1842591744(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) aug_scanner#-255062488(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) sign_water#875109416(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) sign_food#-925085184(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) sign_medical#-78597552(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) sign_household#1883006544(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) sign_material#-1680569816(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) sign_out_of_stock#-949178880(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) desequencer#-223382448(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③ 上柜(按 id) desequencer -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) crypto_module_eng#508008488(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③ 上柜(按 id) crypto_module_eng -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③' 上柜(按件) blank_keycard#1239399424(x1) -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [留柜诊断] ③ 上柜(按 id) blank_keycard -> 成功  front=13件/canTake=F
+[19:19:23] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：295ms（frame 93454，scene InventoryScene）
+[19:19:25] [Warning] Sprite Value not found for key in Dict: scavElder
+[19:19:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 12 天｜委托 1｜行动 1｜判定 1｜派遣日 11｜结算日 15
+[19:19:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:19:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 12 天｜结算日 15｜赏金 750｜目标 8
+[19:19:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[19:19:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 12 天｜目标 替上层区维护监控系统的工程师｜赏金 750｜结算日 15
+[19:19:29] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[19:19:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：69ms（frame 96584，scene InventoryScene）
+[19:19:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 12 天）。
+[19:19:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:19:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 12 天），按 F9 可再打开。
+[19:19:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=15｜state=0｜officerPending=False｜合计罪额=207｜明细=CARD_TRAFFICKING=0;BG_MURDER=207
+[19:19:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：60ms（frame 97318，scene InventoryScene）
+[19:19:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 1 条未来日程（往后 14 天）。
+[19:19:30] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
+[19:19:31] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
+[19:19:31] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，老太太 今天没敢进门（今天已吓跑 1 个，剩余 4 个）。
+[19:19:31] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 2 周周六：下层区毒药化学家上门（第 2 次）。
+[19:19:31] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=13 warnDay=0 bossStage=0 shootWarn=0
+[19:19:31] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[19:19:34] [Log] [Appraisal Assistant] Opened kale.appraisal_assistant.wanted
+[19:19:34] [Log] [Appraisal Assistant] UI geometry kale.appraisal_assistant.wanted screen=2560x1600 canvasScale=1.333333 window=(300.00, 236.00) localScale=(0.67, 0.67, 1.00) titleFont=22
+[19:19:35] [Log] [留柜诊断] ③' 上柜(按件) stun_baton#-1834524632(x1) -> 成功  front=1件/canTake=T
+[19:19:35] [Log] [留柜诊断] ③ 上柜(按 id) stun_baton -> 成功  front=1件/canTake=T
+[19:19:35] [Log] [留柜诊断] ③' 上柜(按件) flashbang_grenade#-1103133696(x1) -> 成功  front=2件/canTake=T
+[19:19:35] [Log] [留柜诊断] ③ 上柜(按 id) flashbang_grenade -> 成功  front=2件/canTake=T
+[19:19:35] [Log] [留柜诊断] ③' 上柜(按件) smoke_grenade#-1663192496(x1) -> 成功  front=3件/canTake=T
+[19:19:35] [Log] [留柜诊断] ③ 上柜(按 id) smoke_grenade -> 成功  front=3件/canTake=T
+[19:19:35] [Log] [留柜诊断] ③' 上柜(按件) heavy_pistol_ammo#-931801560(x1) -> 成功  front=4件/canTake=T
+[19:19:35] [Log] [留柜诊断] ③ 上柜(按 id) heavy_pistol_ammo -> 成功  front=4件/canTake=T
+[19:19:35] [Log] [留柜诊断] ③' 上柜(按件) heavy_pistol_ammo#-200410624(x1) -> 成功  front=5件/canTake=T
+[19:19:35] [Log] [留柜诊断] ③ 上柜(按 id) heavy_pistol_ammo -> 成功  front=5件/canTake=T
+[19:19:39] [Log] [Appraisal Assistant] Opened kale.appraisal_assistant.augmented
+[19:19:39] [Log] [Appraisal Assistant] UI geometry kale.appraisal_assistant.augmented screen=2560x1600 canvasScale=1.333333 window=(440.00, 236.00) localScale=(0.67, 0.67, 1.00) titleFont=22
+[19:19:43] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家到店（OnArrival），开始摆货。
+[19:19:43] [Log] [留柜诊断] ③' 上柜(按件) nightmare_dust#-1663192496(x1) -> 成功  front=1件/canTake=T
+[19:19:43] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 1 份：TryAddDirectSellingItemToTable=True｜柜台件数=1
+[19:19:43] [Log] [留柜诊断] ③' 上柜(按件) nightmare_dust#-931801560(x1) -> 成功  front=2件/canTake=T
+[19:19:43] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 2 份：TryAddDirectSellingItemToTable=True｜柜台件数=2
+[19:19:43] [Log] [留柜诊断] ③' 上柜(按件) nightmare_dust#-1834524632(x1) -> 成功  front=3件/canTake=T
+[19:19:43] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 3 份：TryAddDirectSellingItemToTable=True｜柜台件数=3
+[19:19:43] [Log] [留柜诊断] ③' 上柜(按件) nightmare_dust#-1103133696(x1) -> 成功  front=4件/canTake=T
+[19:19:43] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 4 份：TryAddDirectSellingItemToTable=True｜柜台件数=4
+[19:19:43] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家的货已摆上前柜台（四格独立）：4 / 4 份。
+[19:19:44] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家的对话结束了，开始摆货。
+[19:19:44] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家摆货：这次上门已经摆过，跳过重复调用。
+[19:19:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 13 天｜委托 1｜行动 1｜判定 1｜派遣日 11｜结算日 15
+[19:19:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:19:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 13 天｜结算日 15｜赏金 750｜目标 8
+[19:19:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[19:19:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 13 天｜目标 替上层区维护监控系统的工程师｜赏金 750｜结算日 15
+[19:19:46] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[19:19:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：68ms（frame 106304，scene InventoryScene）
+[19:19:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 13 天）。
+[19:19:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[19:19:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 13 天），按 F9 可再打开。
+[19:19:49] [Log] [更好的交易显示]: [抄价] 更好的交易显示 已停用。
+[19:19:49] [Log] [化学用品纯净优化 / Pure Chemical Supplies]: 已停用 / Disabled（Harmony 补丁需重启游戏后完全卸载 / Harmony patches stay loaded until the game restarts）。
+[19:19:50] [Log] [多吉倍速] 多吉倍速：已禁用。
+[19:19:50] [Warning] [CustomUI] Element 'speed_label' has no text component, call ignored
+[19:19:50] [Log] [QuickScratch] disabled
