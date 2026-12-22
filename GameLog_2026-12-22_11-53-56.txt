@@ -1,0 +1,117 @@
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：导师笔记 bg_mentor_note
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册违禁品：bg_forged_keycard
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 爱人磁带音频已注册：bg_lover_tape（3144641 采样）
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：刺客名片 bg_assassin_card
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：同行的名片 bg_peer_card
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：帕斯泰尔名片 bg_pasteur_card
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：补给箱 / 空白名片 / 数独纸条
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：bg_forged_deed
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：辰辰的名片 bg_chen_card（收藏品由 Contraband 注册）
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册珍珠物品：诅咒珍珠 / 金色珍珠
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册血滴物品：燃烧之血 / 黑暗之血
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册剑类物品：石中剑 / 玉之剑
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册星辰物品：黑星 / 白星
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册赌博筹码物品：赌博筹码 / 质变后的赌博筹码
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册王尔德奖杯物品：完好的奖杯 / 很多裂缝的奖杯 / 布满裂缝的奖杯
+[11:53:56] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[11:53:56] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[11:53:56] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[11:53:56] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[11:53:56] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[11:53:56] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[11:53:56] [Warning] Duplicate key detected: retired_farmer. Entry skipped.
+[11:53:56] [Warning] Duplicate key detected: retired_farmer. Entry skipped.
+[11:53:56] [Log] [多吉倍速] [gs] 场景切换：InventoryScene → 游戏内（倍速生效）
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 迁移检查：bossStage=0 warnDay=0 shootWarn=0 day=6
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
+[11:53:56] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘键不存在：RETIRED_FARMER（游戏版本可能变了）
+[11:53:56] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘键不存在：scavFemale_7（游戏版本可能变了）
+[11:53:56] [Warning] SpriteDict pool farmer has no sprite
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 farmer：farmer1
+[11:53:56] [Warning] SpriteDict pool scav has no sprite
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 scav：scav1
+[11:53:56] [Warning] SpriteDict pool lady has no sprite
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 lady：lady1
+[11:53:56] [Warning] SpriteDict pool old has no sprite
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 old：old1
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 关键文案齐全（14 条）。
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 2 条未来日程（往后 14 天）。
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 黑账本已接入道具使用：可以抹掉一份罪证。
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档恢复：day=6 rep=0 stage=1 cstate=1 assign=1 settle=8 bounty=500 target=13 astate=1 exec=6 cost=325 result=1 note=0/0 nextVisit=8 butcher=0/0 ok=0 fail=0
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帕斯泰尔热线对话函数已挂上（BgPasteurHotline）。
+[11:53:56] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自定义立绘 eleanor_farmer 已注入（ppu=100）。
+[11:53:56] [Warning] Mod sprite 'eng_box' from mod 'Items/items_container' not found. Loading dummy sprite.
+[11:53:56] [Warning] Mod sprite 'med_box' from mod 'Items/items_container' not found. Loading dummy sprite.
+[11:53:57] [Log] [Appraisal Assistant] Save load observed; waiting for UI readiness.
+[11:53:57] [Log] [Smart Inventory Arrange]: Smart menu injected: nativeRows=5, nativeRowsRetained=5, smartRows=2, modsOnly=False.
+[11:53:57] [Warning] [TabletUI] Measuring '声望倍率' under an inactive parent (Footer): the width will be wrong. Activate the host before building into it.
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [首错诊断] 已关闭，跳过挂接（可在设置中打开）
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 视觉与机器结算优化已挂接 5 项
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 查询优化已挂接 1 项
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 容器修复优化已挂接 2 项
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 压片校验优化已挂接 4 项
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 纸条四次写入已局部优化；不挂接公共 ModifyTag
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 化学反馈检测缓存已挂接 7 项
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 库存局部读取仅挂接售出清理；公共槽位查询保持原版
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 售出库存尾部清理加速已挂接
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 批量操作台面/售出库存视觉刷新合并已挂接
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [计时] 临时计时诊断已挂接 13 项
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 批量形状校验合并已挂接 2 项
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: [优化] 售出库存视觉跳过已挂接 2 项
+[11:53:57] [Log] [深空当铺 · 更好的性能优化]: 补丁安装完成：成功 9 个，失败/缺失 0 个
+[11:53:57] [Log] [Desk Companions] Display rebound after scene/save load
+[11:53:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板快捷键：F9 → F9
+[11:53:58] [Log] [RequestBoard] 字体来源：FontLoader.GetFontByRole(Noto_Sans)
+[11:53:58] [Log] [RequestBoard] uiFont=NotoSansSC-VariableFont_wght
+[11:53:58] [Log] [RequestBoard] 面板已挂到 PC 上，字体=NotoSansSC-VariableFont_wght
+[11:53:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：194ms（frame 2958，scene InventoryScene）
+[11:53:58] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
+[11:53:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 人脉网络注册完成：豁免=True，重掷=True，定义总数=62。
+[11:54:12] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：103ms（frame 10937，scene InventoryScene）
+[11:54:18] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：59ms（frame 14488，scene InventoryScene）
+[11:54:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 本模组治安部线已关闭，原版塞尔皮科剧情线恢复。
+[11:54:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，下层区公民 今天没敢进门（今天已吓跑 1 个，剩余 3 个）。
+[11:54:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 1 周周六：下层区毒药化学家上门（第 1 次）。
+[11:54:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=6 warnDay=0 bossStage=0 shootWarn=0
+[11:54:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[11:54:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [乔治奥] 生成乔治奥：day=6 talks=0 next=6
+[11:54:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [乔治奥] 创建完成：first=True talks=0 name=[乔治奥] helloLen=6 stockLen=12
+[11:54:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 乔治奥在柜台摆下废品，下次约第 19 天。
+[11:54:24] [Warning] [Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=chiqingsan.BetterPerformance; assembly=BetterPerformance; modId=chiqingsan.BetterPerformance; workshopId=3831227725; prefixes=priority=400 BetterPerformance.Hooks.Fix4Prefix(GameGridInventory,GameItem,Boolean,SlotMarker&,Int64&); frame=; exception=; possible relation only
+[11:54:24] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：65ms（frame 17546，scene InventoryScene）
+[11:54:26] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：103ms（frame 18718，scene InventoryScene）
+[11:54:27] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 76.2ms（第 19157 帧）
+[11:54:27] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：368ms（frame 19158，scene InventoryScene）
+[11:54:33] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：105ms（frame 21339，scene InventoryScene）
+[11:54:34] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：101ms（frame 22093，scene InventoryScene）
+[11:54:36] [Log] [留柜诊断] ③' 上柜(按件) scrap_metal#-1542171136(x1) -> 成功  front=1件/canTake=T
+[11:54:36] [Log] [留柜诊断] ③' 上柜(按件) scrap_metal#590224464(x1) -> 成功  front=2件/canTake=T
+[11:54:36] [Log] [留柜诊断] ③' 上柜(按件) scrap_metal#2053006336(x1) -> 成功  front=3件/canTake=T
+[11:54:36] [Log] [留柜诊断] ③' 上柜(按件) scrap_metal#1080061520(x1) -> 成功  front=4件/canTake=T
+[11:54:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：102ms（frame 23589，scene InventoryScene）
+[11:54:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：100ms（frame 24237，scene InventoryScene）
+[11:54:39] [Log] [多吉倍速] [gs] 倍速面板已构建（±1 + 输入框版，范围 0x~10x，0 = 暂停，ESC 可关）。
+[11:54:40] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：101ms（frame 24874，scene InventoryScene）
+[11:54:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：112ms（frame 25530，scene InventoryScene）
+[11:54:43] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：100ms（frame 26739，scene InventoryScene）
+[11:54:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：100ms（frame 27789，scene InventoryScene）
+[11:54:46] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 77.6ms（第 28306 帧）
+[11:54:46] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：145ms（frame 28307，scene InventoryScene）
+[11:54:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：101ms（frame 28731，scene InventoryScene）
+[11:54:47] [Warning] Sprite Value not found for key in Dict: scavElder
+[11:54:52] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：99ms（frame 30599，scene InventoryScene）
+[11:54:57] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：101ms（frame 33112，scene InventoryScene）
+[11:55:01] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：116ms（frame 35119，scene InventoryScene）
+[11:55:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：105ms（frame 36568，scene InventoryScene）
+[11:55:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：102ms（frame 38039，scene InventoryScene）
+[11:55:09] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：102ms（frame 38980，scene InventoryScene）
+[11:55:15] [Log] [更好的交易显示]: [抄价] 更好的交易显示 已停用。
+[11:55:15] [Log] [化学用品纯净优化 / Pure Chemical Supplies]: 已停用 / Disabled（Harmony 补丁需重启游戏后完全卸载 / Harmony patches stay loaded until the game restarts）。
+[11:55:16] [Log] [多吉倍速] 多吉倍速：已禁用。
+[11:55:16] [Warning] [CustomUI] Element 'speed_label' has no text component, call ignored
+[11:55:16] [Log] [QuickScratch] disabled
+[11:55:16] [Error] [ModLoader] The mod loader object was destroyed; blocks and tripwire hits can no longer stop mods this session.
+

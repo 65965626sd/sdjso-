@@ -1,0 +1,791 @@
+Mono path[0] = 'D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/Managed'
+Mono config path = 'D:/steam/steamapps/common/Probably Stolen/MonoBleedingEdge/etc'
+[Physics::Module] Initialized MultithreadedJobDispatcher with {0} workers.
+Initialize engine version: 2021.3.45f2 (88f88f591b2e)
+[Subsystems] Discovering subsystems at path D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 5070 Ti Laptop GPU (ID=0x2f18)
+    Vendor:   NVIDIA
+    VRAM:     11944 MB
+    Driver:   32.0.16.2140
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.191 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 5.020100 ms
+[ModTrustList] Cached list issued 2026-11-16T19:03:25Z: 0 blocked, 0 verified
+[ModLoader] 24 mod(s) enabled
+[ModTrustList] Fetched list is not newer than the cached one; nothing to do.
+[ModLoader] Trust list refreshed before loading mods: no newer list (2909 ms)
+[ModLoader] Found 4 mod folder(s) in D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data\..\Mods
+[ModLoader] Found 32 installed Workshop item(s), 0 still downloading
+[ModLoader] Loading: ZhUpdateSupplement.dll
+Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-00000182BA89C030.dll
+Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-00000182BAABA160.dll
+[ModSteamGuard] 85 Steam method(s), 6 Process.Start overload(s) and 1 console entry point(s) guarded in 303 ms
+[ModLoader]   Harmony: 0 method(s) patched
+[ZhSupplement] 更新中文补全 v1.0.0 已加载
+[ModLoader]   Initialized: 测试版汉化 v1.0.0 / Beta Chinese Localization v1.0.0
+[ModLoader] Loading: ContainerResize.dll
+[ModLoader]   Harmony: 4 method(s) patched
+[机器输入格] 已加载 1.0.6：拆解机 9x4，压缩机/绕绳器/整理盒 6x9（含读档重设旧机器）。
+[ModLoader]   Initialized: 更大的废料机器输入格 / Bigger Scrap Machine Input v1.0.6
+[ModLoader]   Registered (disabled, Local): 深空当铺:可能是60秒生存 / Probably Stolen: Maybe 60 Seconds Survival v3.0.0
+[ModLoader] Loading: UpperBlackGlove.dll
+[ModLoader]   Harmony: 79 method(s) patched
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 构建 2026-12-22 11:53（违禁品商人版）1.0.985｜游戏版本 0.46D
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼的委托已就绪（每周四，第 3 周起）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 扒手的资助已就绪（资助食物窃贼后一周上门）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 藏匿炸药已就绪（第 7 周后随机上门，一周后回来取）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 黑心商贩已就绪（第 11 周起，每周 25%）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [深空战争] 已装载（游戏内 IMGUI 覆盖层，零权限）。热键：F7
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册结局：upper.blackglove.gang_expelled。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册结局：upper.blackglove.retire（金盆洗手）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已在销赃人开局的“初始拥有”里追加“帮上层区销赃”。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: 上层区黑手套已启用：声望 0 起，第 1 天起奴仆上门。
+[ModLoader]   Initialized: 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion v1.0.985
+[ModLoader] Duplicate mod ID 'upper.blackglove' in 'D:\steam\steamapps\workshop\content\4348910\3833407098' (already loaded from 'D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data\..\Mods\xiaozang'), skipping: the local copy wins over the Workshop copy.
+[ModLoader]   Registered (disabled, Workshop): 原版化学扩展 / Vanilla Chemistry Expansion v1.12.0
+[ModLoader] Loading: BetterPerformance.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[深空当铺 · 更好的性能优化]: [优化] 读档无效槽位查询优化已提前挂接（覆盖首次读档）
+[ModLoader]   Initialized: 深空当铺 · 更好的性能优化 v1.3.31
+[ModLoader]   Registered (disabled, Workshop): 上层区 Upper Levels：可能是DLC v0.9.41.1
+[ModLoader] Loading: BetterCashier.dll
+[ModLoader]   Harmony: 35 method(s) patched
+[ModLoader]   Initialized: 更好的收银台 Better Cashier v1.8.9
+[ModLoader] Loading: ItemDurabilityBars.dll
+[ModLoader]   Harmony: 19 method(s) patched
+[ModLoader]   Initialized: Visible Item Durability / 物品耐久显示 v0.2.23
+[ModLoader]   Registered (disabled, Workshop): 众声 / Station Voices v1.0.8
+[ModLoader]   Registered (disabled, Workshop): 小窝后厨经营 / XIAOWO-KitchenBusiness v2.1.7
+[ModLoader]   Registered (disabled, Workshop): Prion Purge (清除朊病毒) v1.0.0
+[ModLoader]   Registered (disabled, Workshop): 卢：可能是结婚？|lou：Probably Wedding v1.1.7
+[ModLoader] Loading: ProbablyStolenDeskCompanions.dll
+[ModLoader]   Harmony: 7 method(s) patched
+[ModLoader]   Initialized: 桌边伙伴 / Desk Companions v0.4.10
+[ModLoader] Loading: ShowItemNames.dll
+[ModLoader]   Harmony: 6 method(s) patched
+[物品名称常显 / Show Item Names]: initialised (v2.5.1)
+[ModLoader]   Initialized: 物品名称常显 / Show Item Names v2.5.1
+[ModLoader] Loading: DuojiSpeed.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[多吉倍速] 游戏倍速：面板热键已注册到游戏「选项 → 按键绑定」（id=duoji_speed:open_panel）。
+[多吉倍速] 游戏倍速：[自检] 注册表回读成功：id=duoji_speed:open_panel kind=KeyBind 当前键=F3
+[多吉倍速] 多吉倍速 Duoji Speed v1.3.2（官方 mod 框架版）已加载，作者：多吉。当前倍速 1x（范围 0x~10x；0 = 暂停，超范围自动截断）。化学脱钩：关／面板守卫：关
+[多吉倍速] 多吉倍速：已启用。
+[ModLoader]   Initialized: 游戏倍速 (多吉) / Speed Up v1.3.2
+[ModLoader]   Registered (disabled, Workshop): 災變日 Disaster Day v2.0.5
+[ModLoader]   Registered (disabled, Workshop): 公司增强 CorpPresence 1.4.6 v1.4.6
+[ModLoader] Loading: SmartInventoryArrange.Mono.dll
+[ModLoader]   Harmony: 38 method(s) patched
+[Smart Inventory Arrange]: SmartInventoryArrange 3.17.89 initialized.
+[ModLoader]   Initialized: Smart Inventory Arrange v3.17.89
+[ModLoader]   Registered (disabled, Workshop): 小窝特性扩展 / XIAOWO-TradePerks v2.0.30
+[ModLoader] Loading: PureCommonChemicals.dll
+[ModLoader]   Harmony: 8 method(s) patched
+[化学用品纯净优化 / Pure Chemical Supplies]: 化学用品纯净优化 v1.4.0 已启用 / Pure Chemical Supplies v1.4.0 enabled: 化学用品（普通）+（管制）开出的瓶子只含设计内的化学品 / bottles from Chemical Supplies (Common) + (Restricted) contain only their intended chemicals.
+[ModLoader]   Initialized: 化学用品纯净优化 / Pure Chemical Supplies v1.4.0
+[ModLoader] Loading: ItemSpawner.Core.dll
+[ModLoader]   No IMod implementation found in ItemSpawner.Core.dll, skipping.
+[ModLoader] Loading: ItemSpawner.dll
+[ModLoader]   Harmony: 1 method(s) patched
+[ModLoader]   Initialized: [物品生成器] Item Spawner v2.26.3
+[ModLoader]   Registered (disabled, Workshop): 深空串门 | Probably Multiplayer v3.0.1
+[ModLoader] Loading: ProbablyMouseTweaks.dll
+[ModLoader]   Harmony: 43 method(s) patched
+[可能是鼠标手势]: [INIT] 初始化完成
+[ModLoader]   Initialized: 可能是鼠标手势 v4.0.2
+[ModLoader]   Registered (disabled, Workshop): DangpuPlus v0.3.346
+[ModLoader] Loading: RequestBoard.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[RequestBoard] 委托面板已载入
+[RequestBoard] 模组设置已注册：保底=False，上限=6
+[RequestBoard] 悬停明细面板=开
+[RequestBoard] 已挂接保底补位钩子
+[RequestBoard] 已挂接每日结算钩子
+[RequestBoard] 已订阅开关门事件
+[ModLoader]   Initialized: Request Board v0.8.0-mono.1
+[ModLoader] Loading: PurchaseStayCounter.dll
+[ModLoader]   Harmony: 6 method(s) patched
+[购买留柜] v1.0.2 已初始化（loader 会自动 PatchAll；开关见游戏内 mod 设置）。
+[ModLoader]   Initialized: Purchase Stay Counter v1.0.1
+[ModLoader] Loading: QuickScratch.dll
+[ModLoader]   Harmony: 22 method(s) patched
+[QuickScratch] 已加载：刮刮乐彩票一键刮开 QuickScratch v1.4.0（硬币一键刮开 + 叠放批量刮奖）
+[QuickScratch] enabled
+[ModLoader]   Initialized: 刮刮乐彩票一键刮开 QuickScratch v1.4.0
+[ModLoader] Loading: ReputationPop.dll
+[ModLoader]   Harmony: 1 method(s) patched
+[声望飘字 Reputation Pop]: Reputation Pop initialized.
+[ModLoader]   Initialized: 声望飘字 Reputation Pop v1.1.0
+[ModLoader] Loading: EnhancedTradeDisplay.dll
+[ModLoader]   Harmony: 17 method(s) patched
+[更好的交易显示]: [抄价] 更好的交易显示 v1.0 已启用。
+[ModLoader]   Initialized: 更好的交易显示 vv1.0
+[ModLoader] Loading: AutoBatterySwap.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[AutoBattery] 随时换电按键 F8
+[ModLoader]   Initialized: AutoBatterySwap v1.0.21
+[ModLoader]   Registered (disabled, Workshop): 更好的水商操作体验 v1.13.3
+[ModLoader] Loading: ShutterEvents.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[卷帘门今日事件 Shutter Events]: Shutter Events initialized.
+[ModLoader]   Initialized: 卷帘门今日事件 Shutter Events v1.3.4
+[ModLoader] Loading: AppraisalAssistant.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[Appraisal Assistant] Native inspector and explanation settings initialized.
+[Appraisal Assistant] Host enabled.
+[ModLoader]   Initialized: Appraisal Assistant（鉴定助手） v1.1.4
+[ModLoader]   Registered (disabled, Workshop): CS武器拓展 / CS Weapon Expansion v0.5.53
+[ModLoader] === 35 mod(s) registered, 21 enabled ===
+[ModLoader] Item sprite loaded: assassin_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_mixed_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_packing_guide (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_packing_machine (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bingbong (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: black_ledger (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: black_star (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: blank_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: burning_blood (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: chen_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: chen_treasure (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: cloth_fruit (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: cursed_pearl (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: dark_blood (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: dream_dust (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: flip_phone (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: forged_deed (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: forged_keycard (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: fried_chicken (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: gambling_chip (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: golden_bingbong (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: golden_pearl (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: gold_bag_sign (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: jade_sword (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: lucky_cookie (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: mentor_note (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: pasteur_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: peer_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: prayer_beads (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: purple_pheromone (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: rare_hat (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: red_skull (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: rev_badge (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: shape_block_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: shape_block_2x3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: shape_block_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: shell_fossil (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: shell_fossil_used (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: stone_sword (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: sudoku_note (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: sudoku_note_view (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: supply_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: supply_card_large (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: supply_card_u (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: white_star (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: wtrophy_broken (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: wtrophy_cracked (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: wtrophy_intact (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: btn_close (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: btn_left (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: btn_right (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: btn_zoom (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_mixed_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_packing_empty (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_packing_guide (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_packing_knife (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_packing_machine (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: mentor_note_bg (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 10 texture(s), 48 item sprite(s), 10 paper sprite(s) loaded
+[ModLoader] en.csv line 964: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] es.csv line 964: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] ko.csv line 901: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] zh.csv line 964: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 4 locale(s), 7108 localization entries loaded
+[PaperUI] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 2 book(s) loaded
+[ModLoader] 卷帘门今日事件 Shutter Events: 2 locale(s), 54 localization entries loaded
+[ModLoader] 声望飘字 Reputation Pop: 2 locale(s), 2 localization entries loaded
+[ModLoader] Request Board: 12 locale(s), 288 localization entries loaded
+[ModLoader] 可能是鼠标手势: 2 locale(s), 20 localization entries loaded
+[ModLoader] 物品名称常显 / Show Item Names: 2 locale(s), 88 localization entries loaded
+[ModLoader] Item sprite loaded: republic_coin_badge (刮刮乐彩票一键刮开 QuickScratch)
+[ModLoader] 刮刮乐彩票一键刮开 QuickScratch: 0 texture(s), 1 item sprite(s), 0 paper sprite(s) loaded
+[ModLoader] [物品生成器] Item Spawner: 8 locale(s), 3504 localization entries loaded
+[[物品生成器] Item Spawner]: [物品生成器] 载入 [物品生成器] Item Spawner
+[ModLoader] audit: game 1.0.1.5, trust list: issued 2026-11-16T19:03:25Z, 0 blocked, 0 blocked Workshop item(s), 138 blocked publisher(s), 2 blocked file(s), 2 blocked author(s), 0 verified, kill switch off
+[ModLoader] audit: upper.blackglove v1.0.985 source=Local workshop=0 owner=0 running=True trust=Updated caps=none hash=c873100395bfd4c341f7075b6b105ea6a19960852bb391870d63287e8835c66e
+[ModLoader] audit: dsh.zh_update_supplement v1.0.0 source=Local workshop=0 owner=0 running=True trust=Match caps=none hash=8fe25495a2c49711a038b576a6a1714efb637d48736ebadbc7050526df0640c6
+[ModLoader] audit: shutter_events v1.3.4 source=Workshop workshop=3829019153 owner=76561199237236549 running=True trust=Match caps=none hash=e547d1dcfb9fc70a3d94fdba045e15282b450d2b49d00280fa08fdf42295a3d0
+[ModLoader] audit: enhanced_trade_display vv1.0 source=Workshop workshop=3828924760 owner=76561198929944544 running=True trust=Match caps=none hash=c879ecde1b2902f54ef02117fbc78151b8741ea68cfa60f27e0fd4076384ce2b
+[ModLoader] audit: local.autobattery v1.0.21 source=Workshop workshop=3828963396 owner=76561198231352872 running=True trust=Match caps=none hash=23107a3d3429c1d239a219bc49c6f1299a9285aea64c15f71fb577e8e2210cc8
+[ModLoader] audit: reputation_pop v1.1.0 source=Workshop workshop=3829053332 owner=76561199237236549 running=True trust=Match caps=none hash=c8550306c5989059dbc05851ad8490e4bbcf0ee2cdeb106a703f74c64b28d15c
+[ModLoader] audit: purchase_stay_counter v1.0.1 source=Workshop workshop=3829360413 owner=76561198344723853 running=True trust=Match caps=none hash=52109b02742f1dc1e98409863709b27e157d7287804bb2e82ede7d4f8dcae5fd
+[ModLoader] audit: request_board v0.8.0-mono.1 source=Workshop workshop=3829327912 owner=76561198279469044 running=True trust=Match caps=none hash=ee9188b3ff1961a06a7e0671eb861e4e40597f6595da5d4b67a91584f7d3568b
+[ModLoader] audit: probably_mouse_tweaks v4.0.2 source=Workshop workshop=3828893176 owner=76561198929944544 running=True trust=Match caps=none hash=e66867b617db9157d9e2fc59143db6b92e58efefef62e89476059c542d81510d
+[ModLoader] audit: pure_common_chemicals v1.4.0 source=Workshop workshop=3829550188 owner=76561199041550645 running=True trust=Match caps=none hash=ac7c18cc58eb5fdfea7fefa5031a2d80d94747454e3c7baa0e3ab0df48cbf3dc
+[ModLoader] audit: kale.appraisal_assistant v1.1.4 source=Workshop workshop=3828921912 owner=76561198325245745 running=True trust=Match caps=none hash=c29e3c4ccc45756d21e6ed92d5e75a9c1a0d84d79920815fa12b7d391f385d8c
+[ModLoader] audit: smart_inventory_arrange v3.17.89 source=Workshop workshop=3829206666 owner=76561198166860494 running=True trust=Match caps=none hash=8bbdbe6206dc73ba62f77489c7f093ccb72638d0a4e831c11451ea611cd55041
+[ModLoader] audit: duoji_speed v1.3.2 source=Workshop workshop=3828935139 owner=76561198150258035 running=True trust=Match caps=none hash=4ca7a70308df9cf5d67a30b39bd2d18e9606481589e6de149e20b3d696b3d4f5
+[ModLoader] audit: ShowItemNames v2.5.1 source=Workshop workshop=3829415336 owner=76561199123516783 running=True trust=Match caps=none hash=98e609dfa9060d70ae4983ce80d95adde2dfdb434f4374bd610db201022eee13
+[ModLoader] audit: asteroid_desk_companions v0.4.10 source=Workshop workshop=3830960657 owner=76561198219881935 running=True trust=Match caps=none hash=2bb2b8dce7889a8b4f1f97602151ef2f12e700a17839a1df1ea745f8c45aecfd
+[ModLoader] audit: chiqingsan.BetterPerformance v1.3.31 source=Workshop workshop=3831227725 owner=76561198397880843 running=True trust=Match caps=none hash=7cb90ef1bbe606c68bfcd9691b8d8e117a3be65759af7a7a5fbc415122b62c6a
+[ModLoader] audit: better-cashier v1.8.9 source=Workshop workshop=3833978053 owner=76561198401712477 running=True trust=Match caps=none hash=9d827b72c48d9f97432d50c6a8d5d007fcbc9f5f76ce6f967c424a20726416ad
+[ModLoader] audit: item_durability_bars v0.2.23 source=Workshop workshop=3831464547 owner=76561198136354377 running=True trust=Match caps=none hash=9dd780a4ddb55b3fbbf099e4bcf5b943f8b0da57d61a48c80cbc454bc3d122cc
+[ModLoader] audit: QuickScratch v1.4.0 source=Workshop workshop=3829058693 owner=76561198371541819 running=True trust=Match caps=none hash=446964f9db8ce0fbf15746158cc5cf87ef5886e2865d4aafcf7baafd80b682de
+[ModLoader] audit: item_spawner v2.26.3 source=Workshop workshop=3829012791 owner=76561198858752295 running=True trust=Match caps=none hash=d716774666ceed15687681be9aa713417e098149a5ebf764636c699c38c9fa10
+[ModLoader] audit: container_resize v1.0.6 source=Local workshop=0 owner=0 running=True trust=Match caps=none hash=3cc96c27377431669854edbbd2caa68b41f63ab860821942e1093e1fa6b9244f
+[ModLoader] audit: chiqingsan.AquaSense v1.13.3 source=Workshop workshop=3828878417 owner=76561198397880843 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: dangpuplus v0.3.346 source=Workshop workshop=3828893950 owner=76561198116255734 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: CorpPresence v1.4.6 source=Workshop workshop=3828913695 owner=76561198391173820 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: xiaowo_trade_perks v2.0.30 source=Workshop workshop=3828949943 owner=76561198295301476 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: disaster_day v2.0.5 source=Workshop workshop=3829946713 owner=76561198839565485 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: loyce_lou_romance v1.1.7 source=Workshop workshop=3832595288 owner=76561199397348601 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: prionpurge v1.0.0 source=Workshop workshop=3829199593 owner=76561199194308545 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: xiaowo_kitchen_business v2.1.7 source=Workshop workshop=3830523891 owner=76561198295301476 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: asteroid_voice_lines v1.0.8 source=Workshop workshop=3831421056 owner=76561198219881935 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: upper_levels v0.9.41.1 source=Workshop workshop=3838944803 owner=76561199544104353 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: vanilla_chem_ext v1.12.0 source=Workshop workshop=3832077837 owner=76561198947857765 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: deepspace.pawn60s v3.0.0 source=Local workshop=0 owner=0 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: lemocuber_probablymultiplayer v3.0.1 source=Workshop workshop=3828909239 owner=76561199687284043 running=False trust=NotChecked caps=declared network, process, steam-auth hash=-
+[ModLoader] audit: cs_weapon_case v0.5.53 source=Workshop workshop=3834110482 owner=76561198290741150 running=False trust=NotChecked caps=declared steam hash=-
+[DevTools] Developer tools disabled: no dev.txt next to the executable (D:\steam\steamapps\common\Probably Stolen\dev.txt).
+[Desk Companions] Loaded 13 companions (0 external; atlases load on selection)
+[Desk Companions] Ready v0.4.10; game=1.0.1.5; Unity=2021.3.45f2
+[多吉倍速] [gs] 场景切换：EmporiumMenu → 主菜单（1x）
+[AchievementTracker] SteamManager.Initialized = True
+[ZhSupplement] 中文补全：本次写入 2 条（语言 zh）
+[深空当铺 · 更好的性能优化]: 已接管设置面板渲染：滑条数值显示（对所有模组生效）
+[Desk Companions] Display rebound after scene/save load
+[ModTrustList] Fetched list is not newer than the cached one; nothing to do.
+Unloading 6 Unused Serialized files (Serialized files now loaded: 3)
+UnloadTime: 6.403300 ms
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：导师笔记 bg_mentor_note
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册违禁品：bg_forged_keycard
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 爱人磁带音频已注册：bg_lover_tape（3144641 采样）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：刺客名片 bg_assassin_card
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：同行的名片 bg_peer_card
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：帕斯泰尔名片 bg_pasteur_card
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：补给箱 / 空白名片 / 数独纸条
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：bg_forged_deed
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：辰辰的名片 bg_chen_card（收藏品由 Contraband 注册）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册珍珠物品：诅咒珍珠 / 金色珍珠
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册血滴物品：燃烧之血 / 黑暗之血
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册剑类物品：石中剑 / 玉之剑
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册星辰物品：黑星 / 白星
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册赌博筹码物品：赌博筹码 / 质变后的赌博筹码
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册王尔德奖杯物品：完好的奖杯 / 很多裂缝的奖杯 / 布满裂缝的奖杯
+Invalid sprite entry. Ensure all keys and sprites are assigned.
+Invalid sprite entry. Ensure all keys and sprites are assigned.
+Invalid sprite entry. Ensure all keys and sprites are assigned.
+Invalid sprite entry. Ensure all keys and sprites are assigned.
+Invalid sprite entry. Ensure all keys and sprites are assigned.
+Invalid sprite entry. Ensure all keys and sprites are assigned.
+Duplicate key detected: retired_farmer. Entry skipped.
+Duplicate key detected: retired_farmer. Entry skipped.
+[多吉倍速] [gs] 场景切换：InventoryScene → 游戏内（倍速生效）
+Unloading 83 unused Assets to reduce memory usage. Loaded Objects now: 26001.
+Total: 8.567300 ms (FindLiveObjects: 0.619000 ms CreateObjectMapping: 0.319600 ms MarkObjects: 7.456000 ms  DeleteObjects: 0.172600 ms)
+
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 迁移检查：bossStage=0 warnDay=0 shootWarn=0 day=6
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘键不存在：RETIRED_FARMER（游戏版本可能变了）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘键不存在：scavFemale_7（游戏版本可能变了）
+SpriteDict pool farmer has no sprite
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 farmer：farmer1
+SpriteDict pool scav has no sprite
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 scav：scav1
+SpriteDict pool lady has no sprite
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 lady：lady1
+SpriteDict pool old has no sprite
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 old：old1
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 关键文案齐全（14 条）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 2 条未来日程（往后 14 天）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 黑账本已接入道具使用：可以抹掉一份罪证。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档恢复：day=6 rep=0 stage=1 cstate=1 assign=1 settle=8 bounty=500 target=13 astate=1 exec=6 cost=325 result=1 note=0/0 nextVisit=8 butcher=0/0 ok=0 fail=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帕斯泰尔热线对话函数已挂上（BgPasteurHotline）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自定义立绘 eleanor_farmer 已注入（ppu=100）。
+Mod sprite 'eng_box' from mod 'Items/items_container' not found. Loading dummy sprite.
+Mod sprite 'med_box' from mod 'Items/items_container' not found. Loading dummy sprite.
+[Appraisal Assistant] Save load observed; waiting for UI readiness.
+[Smart Inventory Arrange]: Smart menu injected: nativeRows=5, nativeRowsRetained=5, smartRows=2, modsOnly=False.
+[TabletUI] Measuring '声望倍率' under an inactive parent (Footer): the width will be wrong. Activate the host before building into it.
+[深空当铺 · 更好的性能优化]: [首错诊断] 已关闭，跳过挂接（可在设置中打开）
+[深空当铺 · 更好的性能优化]: [优化] 视觉与机器结算优化已挂接 5 项
+[深空当铺 · 更好的性能优化]: [优化] 查询优化已挂接 1 项
+[深空当铺 · 更好的性能优化]: [优化] 容器修复优化已挂接 2 项
+[深空当铺 · 更好的性能优化]: [优化] 压片校验优化已挂接 4 项
+[深空当铺 · 更好的性能优化]: [优化] 纸条四次写入已局部优化；不挂接公共 ModifyTag
+[深空当铺 · 更好的性能优化]: [优化] 化学反馈检测缓存已挂接 7 项
+[深空当铺 · 更好的性能优化]: [优化] 库存局部读取仅挂接售出清理；公共槽位查询保持原版
+[深空当铺 · 更好的性能优化]: [优化] 售出库存尾部清理加速已挂接
+[深空当铺 · 更好的性能优化]: [优化] 批量操作台面/售出库存视觉刷新合并已挂接
+[深空当铺 · 更好的性能优化]: [计时] 临时计时诊断已挂接 13 项
+[深空当铺 · 更好的性能优化]: [优化] 批量形状校验合并已挂接 2 项
+[深空当铺 · 更好的性能优化]: [优化] 售出库存视觉跳过已挂接 2 项
+[深空当铺 · 更好的性能优化]: 补丁安装完成：成功 9 个，失败/缺失 0 个
+[Desk Companions] Display rebound after scene/save load
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板快捷键：F9 → F9
+[RequestBoard] 字体来源：FontLoader.GetFontByRole(Noto_Sans)
+[RequestBoard] uiFont=NotoSansSC-VariableFont_wght
+[RequestBoard] 面板已挂到 PC 上，字体=NotoSansSC-VariableFont_wght
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：194ms（frame 2958，scene InventoryScene）
+[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 人脉网络注册完成：豁免=True，重掷=True，定义总数=62。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：103ms（frame 10937，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：59ms（frame 14488，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 本模组治安部线已关闭，原版塞尔皮科剧情线恢复。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，下层区公民 今天没敢进门（今天已吓跑 1 个，剩余 3 个）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 1 周周六：下层区毒药化学家上门（第 1 次）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=6 warnDay=0 bossStage=0 shootWarn=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [乔治奥] 生成乔治奥：day=6 talks=0 next=6
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [乔治奥] 创建完成：first=True talks=0 name=[乔治奥] helloLen=6 stockLen=12
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 乔治奥在柜台摆下废品，下次约第 19 天。
+[Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=chiqingsan.BetterPerformance; assembly=BetterPerformance; modId=chiqingsan.BetterPerformance; workshopId=3831227725; prefixes=priority=400 BetterPerformance.Hooks.Fix4Prefix(GameGridInventory,GameItem,Boolean,SlotMarker&,Int64&); frame=; exception=; possible relation only
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：65ms（frame 17546，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：103ms（frame 18718，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 76.2ms（第 19157 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：368ms（frame 19158，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：105ms（frame 21339，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：101ms（frame 22093，scene InventoryScene）
+[留柜诊断] ③' 上柜(按件) scrap_metal#-1542171136(x1) -> 成功  front=1件/canTake=T
+[留柜诊断] ③' 上柜(按件) scrap_metal#590224464(x1) -> 成功  front=2件/canTake=T
+[留柜诊断] ③' 上柜(按件) scrap_metal#2053006336(x1) -> 成功  front=3件/canTake=T
+[留柜诊断] ③' 上柜(按件) scrap_metal#1080061520(x1) -> 成功  front=4件/canTake=T
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：102ms（frame 23589，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：100ms（frame 24237，scene InventoryScene）
+[多吉倍速] [gs] 倍速面板已构建（±1 + 输入框版，范围 0x~10x，0 = 暂停，ESC 可关）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：101ms（frame 24874，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：112ms（frame 25530，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：100ms（frame 26739，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：100ms（frame 27789，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 77.6ms（第 28306 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：145ms（frame 28307，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：101ms（frame 28731，scene InventoryScene）
+Sprite Value not found for key in Dict: scavElder
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：99ms（frame 30599，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：101ms（frame 33112，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：116ms（frame 35119，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：105ms（frame 36568，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：102ms（frame 38039，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：102ms（frame 38980，scene InventoryScene）
+[更好的交易显示]: [抄价] 更好的交易显示 已停用。
+[化学用品纯净优化 / Pure Chemical Supplies]: 已停用 / Disabled（Harmony 补丁需重启游戏后完全卸载 / Harmony patches stay loaded until the game restarts）。
+[多吉倍速] 多吉倍速：已禁用。
+[CustomUI] Element 'speed_label' has no text component, call ignored
+[QuickScratch] disabled
+[ModLoader] The mod loader object was destroyed; blocks and tripwire hits can no longer stop mods this session.
+Memory Statistics:
+[ALLOC_TEMP_TLS] TLS Allocator
+  StackAllocators : 
+    [ALLOC_TEMP_MAIN]
+      Peak usage frame count: [2.0 KB-4.0 KB]: 37886 frames, [4.0 KB-8.0 KB]: 1922 frames, [8.0 KB-16.0 KB]: 8 frames, [16.0 KB-32.0 KB]: 16 frames, [32.0 KB-64.0 KB]: 1367 frames, [64.0 KB-128.0 KB]: 15 frames, [128.0 KB-256.0 KB]: 1 frames, [4.0 MB-8.0 MB]: 2 frames
+      Initial Block Size 4.0 MB
+      Current Block Size 5.2 MB
+      Peak Allocated Bytes 5.2 MB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 18]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.PreloadManager]
+      Initial Block Size 256.0 KB
+      Current Block Size 0.5 MB
+      Peak Allocated Bytes 430.4 KB
+      Overflow Count 134
+    [ALLOC_TEMP_Background Job.Worker 8]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 65 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 10]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 16]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 6]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 4]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 27]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 14]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 17]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 3]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 12]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 1]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 65 B
+      Overflow Count 0
+    [ALLOC_TEMP_AssetGarbageCollectorHelper] x 31
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 5]
+      Initial Block Size 32.0 KB
+      Current Block Size 36.0 KB
+      Peak Allocated Bytes 32.0 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 13]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 11]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 65 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 2]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 3]
+      Initial Block Size 32.0 KB
+      Current Block Size 36.0 KB
+      Peak Allocated Bytes 32.0 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 0]
+      Initial Block Size 32.0 KB
+      Current Block Size 36.0 KB
+      Peak Allocated Bytes 34.9 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 20]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 11]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 4]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 2.0 KB
+      Overflow Count 0
+    [ALLOC_TEMP_BatchDeleteObjects]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 30]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 6]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 0]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 21]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 26]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 5]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 9]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 25]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 95.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 14]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 29]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 13]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_EnlightenWorker] x 16
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 15]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 2]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 1.4 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 28]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 22]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_UnityGfxDeviceWorker]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.8 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 7]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 9]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 8]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 7]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 23]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 1]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 10]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_CloudJob.Worker 0]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 3.1 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 24]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 15]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 12]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 19]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 89.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.AsyncRead]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 267 B
+      Overflow Count 0
+[ALLOC_DEFAULT] Dual Thread Allocator
+  Peak main deferred allocation count 11478
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 4.0 MB
+      Failed Allocations. Bucket layout:
+        16B: 7 Subsections = 7168 buckets. Failed count: 269203
+        32B: 23 Subsections = 11776 buckets. Failed count: 1008589
+        48B: 29 Subsections = 9898 buckets. Failed count: 45155
+        64B: 129 Subsections = 33024 buckets. Failed count: 4144
+        80B: 35 Subsections = 7168 buckets. Failed count: 163808
+        96B: 12 Subsections = 2048 buckets. Failed count: 21717
+        112B: 6 Subsections = 877 buckets. Failed count: 50669
+        128B: 15 Subsections = 1920 buckets. Failed count: 83194
+    [ALLOC_DEFAULT_MAIN]
+      Peak usage frame count: [16.0 MB-32.0 MB]: 2956 frames, [32.0 MB-64.0 MB]: 38261 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 3
+      Peak Allocated memory 47.2 MB
+      Peak Large allocation bytes 12.0 MB
+    [ALLOC_DEFAULT_THREAD]
+      Peak usage frame count: [16.0 MB-32.0 MB]: 2956 frames, [128.0 MB-256.0 MB]: 38261 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 3
+      Peak Allocated memory 180.1 MB
+      Peak Large allocation bytes 134.0 MB
+[ALLOC_TEMP_JOB_1_FRAME]
+  Initial Block Size 2.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_2_FRAMES]
+  Initial Block Size 2.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_4_FRAMES (JobTemp)]
+  Initial Block Size 2.0 MB
+  Used Block Count 3
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_ASYNC (Background)]
+  Initial Block Size 1.0 MB
+  Used Block Count 4
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_GFX] Dual Thread Allocator
+  Peak main deferred allocation count 12
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 4.0 MB
+      Failed Allocations. Bucket layout:
+        16B: 7 Subsections = 7168 buckets. Failed count: 269203
+        32B: 23 Subsections = 11776 buckets. Failed count: 1008589
+        48B: 29 Subsections = 9898 buckets. Failed count: 45155
+        64B: 129 Subsections = 33024 buckets. Failed count: 4144
+        80B: 35 Subsections = 7168 buckets. Failed count: 163808
+        96B: 12 Subsections = 2048 buckets. Failed count: 21717
+        112B: 6 Subsections = 877 buckets. Failed count: 50669
+        128B: 15 Subsections = 1920 buckets. Failed count: 83194
+    [ALLOC_GFX_MAIN]
+      Peak usage frame count: [8.0 MB-16.0 MB]: 2956 frames, [32.0 MB-64.0 MB]: 38261 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 2
+      Peak Allocated memory 62.8 MB
+      Peak Large allocation bytes 42.7 MB
+    [ALLOC_GFX_THREAD]
+      Peak usage frame count: [128.0 MB-256.0 MB]: 41217 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 5
+      Peak Allocated memory 239.2 MB
+      Peak Large allocation bytes 160.0 MB
+[ALLOC_CACHEOBJECTS] Dual Thread Allocator
+  Peak main deferred allocation count 31
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 4.0 MB
+      Failed Allocations. Bucket layout:
+        16B: 7 Subsections = 7168 buckets. Failed count: 269203
+        32B: 23 Subsections = 11776 buckets. Failed count: 1008589
+        48B: 29 Subsections = 9898 buckets. Failed count: 45155
+        64B: 129 Subsections = 33024 buckets. Failed count: 4144
+        80B: 35 Subsections = 7168 buckets. Failed count: 163808
+        96B: 12 Subsections = 2048 buckets. Failed count: 21717
+        112B: 6 Subsections = 877 buckets. Failed count: 50669
+        128B: 15 Subsections = 1920 buckets. Failed count: 83194
+    [ALLOC_CACHEOBJECTS_MAIN]
+      Peak usage frame count: [4.0 MB-8.0 MB]: 41217 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 2
+      Peak Allocated memory 6.3 MB
+      Peak Large allocation bytes 0 B
+    [ALLOC_CACHEOBJECTS_THREAD]
+      Peak usage frame count: [64.0 MB-128.0 MB]: 41217 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 10
+      Peak Allocated memory 106.6 MB
+      Peak Large allocation bytes 77.4 MB
+[ALLOC_TYPETREE] Dual Thread Allocator
+  Peak main deferred allocation count 0
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 4.0 MB
+      Failed Allocations. Bucket layout:
+        16B: 7 Subsections = 7168 buckets. Failed count: 269203
+        32B: 23 Subsections = 11776 buckets. Failed count: 1008589
+        48B: 29 Subsections = 9898 buckets. Failed count: 45155
+        64B: 129 Subsections = 33024 buckets. Failed count: 4144
+        80B: 35 Subsections = 7168 buckets. Failed count: 163808
+        96B: 12 Subsections = 2048 buckets. Failed count: 21717
+        112B: 6 Subsections = 877 buckets. Failed count: 50669
+        128B: 15 Subsections = 1920 buckets. Failed count: 83194
+    [ALLOC_TYPETREE_MAIN]
+      Peak usage frame count: [16.0 KB-32.0 KB]: 41217 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 1
+      Peak Allocated memory 24.0 KB
+      Peak Large allocation bytes 0 B
+    [ALLOC_TYPETREE_THREAD]
+      Peak usage frame count: [32.0 KB-64.0 KB]: 41217 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 1
+      Peak Allocated memory 59.6 KB
+      Peak Large allocation bytes 0 B
