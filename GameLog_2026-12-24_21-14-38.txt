@@ -1,0 +1,1961 @@
+[21:14:41] [StallWatchdog] No frame finished for 5.1 s (frame 11780, scene InventoryScene, focused True, managed heap 301 MB, working set 0 MB). Last breadcrumbs, oldest first:
+    21:13:00.036 f0 focus True at 2560x1440
+    21:13:00.230 f0 display apply 2560x1440 FullScreenWindow
+    21:13:54.111 f5764 customui load_game
+    21:14:27.123 f10451 focus False at 2560x1440
+    21:14:31.438 f11073 focus True at 2560x1440
+    21:14:31.524 f11085 focus False at 2560x1440
+    21:14:33.770 f11409 focus True at 2560x1440
+    21:14:34.325 f11489 customui load_game
+    21:14:40.107 f11780 scene InventoryScene
+    21:14:40.184 f11780 window untitled
+    21:14:40.197 f11780 window untitled
+    21:14:40.203 f11780 window untitled
+    21:14:40.207 f11780 window untitled
+    21:14:40.213 f11780 window untitled
+    21:14:40.216 f11780 window untitled
+    21:14:40.217 f11780 window untitled
+    21:14:40.219 f11780 window untitled
+    21:14:40.225 f11780 window untitled
+    21:14:40.230 f11780 window untitled
+[21:15:04] [StallWatchdog] Main thread resumed after 28.1 s
+[21:14:38] [Log] [ProbablyDrinkers] items registered: 49
+[21:14:38] [Log] [BatteryCabinet][DIAG] hook.item_directory_init.enter | ok | f=11781 | scene=InventoryScene | t=1
+[21:14:38] [Log] [BatteryCabinet] [BatteryCabinet][DIAG] item factories registered
+[21:14:38] [Log] [BatteryCabinet][DIAG] hook.item_directory_init.done | f=11781 | scene=InventoryScene | t=1
+[21:14:38] [Log] [VisitorMod] item registered: spacediner_lease_agreement, spacediner_buyout_deed
+[21:14:38] [Log] [VisitorMod] item registered: gpt_metal_card
+[21:14:38] [Log] [VisitorMod] item registered: dsh1_firework_ticket
+[21:14:38] [Log] [VisitorMod] item registered: deepseek_card
+[21:14:38] [Log] [VisitorMod] item registered: gemini_card
+[21:14:38] [Log] [VisitorMod] item registered: qwen_card
+[21:14:38] [Log] [VisitorMod] item registered: doubao_card
+[21:14:38] [Log] [VisitorMod] item registered: kimi_card
+[21:14:38] [Log] [VisitorMod] item registered: diner_furniture_box, diner_warehouse_box, diner_fridge, diner_ice_cream_machine, diner_metal_stool, diner_metal_table (type=DINER_FURNITURE)
+[21:14:38] [Warning] [ModHelper] Localization key 'plant.diner_rice.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:38] [Warning] [ModHelper] Localization key 'plant.diner_cabbage.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:38] [Warning] [ModHelper] Localization key 'plant.diner_famine_yam.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:38] [Log] [VisitorMod] items registered: dishes + 4 cookware items
+[21:14:38] [Log] [VisitorMod] item registered: diner_whale_cookbook
+[21:14:38] [Log] [VisitorMod] DinerRecipeScav registered 44 recipe slip items
+[21:14:38] [Log] [VisitorMod] item registered: skyfeather_card
+[21:14:38] [Log] [VisitorMod] item registered: diner_whale_phone (2x3 TOOL)
+[21:14:38] [Log] [VisitorMod] item registered: deepseek_module, bloody_fountain_pen
+[21:14:38] [Log] [公司增强]: 公司独立物品目录：95/95 已注册
+[21:14:38] [Log] [GunsmithExpansion] registered 140 guns and 100 gun mods
+[21:14:38] [Log] [GunsmithExpansion] registered 3 blank chips and 134 frame recipes
+[21:14:38] [Log] [GunsmithExpansion] registered 5 ammunition families
+[21:14:38] [Log] [GunsmithExpansion] registered 4 repair certificates
+[21:14:38] [Log] [GunsmithExpansion] registered the gunsmith neon sign
+[21:14:38] [Log] [GunsmithExpansion] registered 2 gun cabinets
+[21:14:38] [Log] [GunsmithExpansion] registered 2 delivery packages
+[21:14:38] [Log] [GunsmithExpansion] registered the chip box
+[21:14:38] [Log] [GunsmithExpansion] registered 3 items of Lincoln Arms
+[21:14:39] [Log] [GunsmithExpansion] linked with CorpPresence: 73 guns on the Meridian form, made by MeridianCo.MakeNew, crates 17 x 10
+[21:14:39] [Log] [GunsmithExpansion] registered gse_manual
+[21:14:39] [Log] [GunsmithExpansion] registered gse_catalog
+[21:14:39] [Log] [水培塔] 物品工厂已注册：hydroponic_tower、hydroponic_tower_jug
+[21:14:39] [Log] [深空装机v1.6.0.1]: [PCExpansion] 正式物品工厂已注册：261
+[21:14:39] [Log] [酿酒拓展]: Registered formal catalogue: figurines, water containers, fruits, pulp, concentrator, barrel, both printers and transmission cable.
+[21:14:39] [Log] [ProbablySmokers] ????????? 82 ?
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：导师笔记 bg_mentor_note
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册违禁品：bg_forged_keycard
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 爱人磁带音频已注册：bg_lover_tape（3144641 采样）
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：刺客名片 bg_assassin_card
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：同行的名片 bg_peer_card
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：帕斯泰尔名片 bg_pasteur_card
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：补给箱 / 空白名片 / 数独纸条
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：bg_forged_deed
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：辰辰的名片 bg_chen_card（收藏品由 Contraband 注册）
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册珍珠物品：诅咒珍珠 / 金色珍珠
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册血滴物品：燃烧之血 / 黑暗之血
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册剑类物品：石中剑 / 玉之剑
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册星辰物品：黑星 / 白星
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册赌博筹码物品：赌博筹码 / 质变后的赌博筹码
+[21:14:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册王尔德奖杯物品：完好的奖杯 / 很多裂缝的奖杯 / 布满裂缝的奖杯
+[21:14:39] [Log] [Vanilla Food Expansion]: Item directory registration started
+[21:14:39] [Log] [Vanilla Food Expansion]: Item directory registration completed: 123 food/legacy definitions + 2 NPC readable cards
+[21:14:39] [Log] [HypertechStorageBayExpansion] registered item 'hypertech_storage_bay_expansion_kit': True
+[21:14:39] [Log] [DisasterDay] Registered items: white_med_box, disasterday_wanted_youda, disasterday_rage_guide, disasterday_unknown_blood, Lighthouse slips, disasterday_lighthouse_box, disasterday_lighthouse_med_box, disasterday_asimov, disasterday_serpico_note, disasterday_eod_bomb, Lighthouse controlled goods, disasterday_blue_needle, disasterday_mania_guide, disasterday_berserk_guide
+[21:14:39] [Log] [WildeNetwork] registered item rk_whisky_walker
+[21:14:39] [Log] [WildeNetwork] registered item rk_pastel_card
+[21:14:39] [Log] [机器升级] 注册物品 aug_capture：ok=True
+[21:14:39] [Log] [机器升级] 注册物品 aug_reprogrammer：ok=True
+[21:14:39] [Log] [机器升级] 注册物品 dr_favor_card：ok=True
+[21:14:39] [Log] [机器升级] 极富氧化水体：已注册 mdu_sturgeon_meat_large（鲟鱼肉（大）：3×3 / 2500kcal / $1450，mod 自绘圆形切面贴图）
+[21:14:39] [Log] [机器升级] [清道夫] 注册名片物品 mdu_scav_card：ok=True
+[21:14:39] [Log] [机器升级] 注册药盒物品 pharmabox_dream_dust：ok=True
+[21:14:39] [Log] [机器升级] 注册药盒物品 pharmabox_nightmare_dust：ok=True
+[21:14:39] [Log] [机器升级] 注册药盒物品 pharmabox_caffeine_pill：ok=True
+[21:14:39] [Log] [机器升级] 注册药盒物品 pharmabox_zyanide_pill：ok=True
+[21:14:39] [Log] [机器升级] 注册药盒物品 pharmabox_birth_control_pill：ok=True
+[21:14:39] [Log] [机器升级] 注册药盒物品 pharmabox_fanta_pill：ok=True
+[21:14:39] [Log] [机器升级] 注册药盒物品 pharmabox_pink_alt_injector：ok=True
+[21:14:39] [Log] [机器升级] 冰激凌物品注册完成（10 种）
+[21:14:39] [Log] [机器升级] 作物巨大/极巨物品注册完成：9 条（极巨营养果 + 8 种巨大作物）
+[21:14:39] [Log] [势力声望扩展 / Faction Reputation Expansion]: 物品已注册：fre_aug_core
+[21:14:39] [Log] [DisasterDay] Face maleLower_4 -> maleLower5
+[21:14:39] [Log] [DisasterDay] Face maleLower_9 -> maleLower10
+[21:14:39] [Log] [DisasterDay] Face maleLower_10 -> maleLower11
+[21:14:39] [Log] [DisasterDay] Face femaleLower_2 -> femaleLower3
+[21:14:39] [Log] [DisasterDay] Face femaleLower_5 -> femaleLower6
+[21:14:39] [Log] [DisasterDay] Face femaleLower_9 -> femaleLower10
+[21:14:39] [Log] [DisasterDay] Face femaleLower_12 -> femaleLower13
+[21:14:39] [Log] [DisasterDay] Face femaleLower_13 -> femaleLower14
+[21:14:39] [Log] [DisasterDay] Face maleLower_1 -> maleLower2
+[21:14:39] [Log] [DisasterDay] Face maleLower_6 -> maleLower7
+[21:14:39] [Log] [DisasterDay] Face maleLower_8 -> maleLower9
+[21:14:39] [Log] [DisasterDay] Face femaleLower_0 -> femaleLower1
+[21:14:39] [Log] [DisasterDay] Face femaleLower_3 -> femaleLower4
+[21:14:39] [Log] [DisasterDay] Face femaleLower_4 -> femaleLower5
+[21:14:39] [Log] [DisasterDay] Face femaleLower_7 -> femaleLower8
+[21:14:39] [Log] [DisasterDay] Face femaleLower_8 -> femaleLower9
+[21:14:39] [Log] [DisasterDay] Face femaleFarmer_0 -> femaleFarmer1
+[21:14:39] [Log] [DisasterDay] Face maleRev_1 -> maleRev2
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_upper_soldier
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_upper_soldier_b
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_upper_soldier_pair
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_suspicious_researcher
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_hazmat
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_lighthouse_a
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_lighthouse_b
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_white_hazmat
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_eod
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_aurora
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_shen
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_kyle
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_maleRev_1
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: npc_shen_jiang
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_maleLower_4
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_maleLower_4
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_maleLower_4
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_maleLower_4
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_maleLower_4
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_maleLower_9
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_maleLower_9
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_maleLower_9
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_maleLower_9
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_maleLower_9
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_maleLower_10
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_maleLower_10
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_maleLower_10
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_maleLower_10
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_maleLower_10
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleLower_2
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleLower_2
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleLower_2
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleLower_2
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleLower_2
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleLower_5
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleLower_5
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleLower_5
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleLower_5
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleLower_5
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleLower_9
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleLower_9
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleLower_9
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleLower_9
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleLower_9
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleLower_12
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleLower_12
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleLower_12
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleLower_12
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleLower_12
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleLower_13
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleLower_13
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleLower_13
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleLower_13
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleLower_13
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_maleLower_1
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_maleLower_1
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_maleLower_1
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_maleLower_1
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_maleLower_1
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_maleLower_6
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_maleLower_6
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_maleLower_6
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_maleLower_6
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_maleLower_6
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_maleLower_8
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_maleLower_8
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_maleLower_8
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_maleLower_8
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_maleLower_8
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleLower_0
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleLower_0
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleLower_0
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleLower_0
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleLower_0
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleLower_3
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleLower_3
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleLower_3
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleLower_3
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleLower_3
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleLower_4
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleLower_4
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleLower_4
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleLower_4
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleLower_4
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleLower_7
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleLower_7
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleLower_7
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleLower_7
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleLower_7
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleLower_8
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleLower_8
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleLower_8
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleLower_8
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleLower_8
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_rage_femaleFarmer_0
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_flush_femaleFarmer_0
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_redeye_femaleFarmer_0
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_mania_femaleFarmer_0
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_femaleFarmer_0
+[21:14:39] [Log] [DisasterDay] Registered custom portrait sprite: dd_berserk_maleRev_1
+[21:14:39] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 存在其他补丁 已保留原版遍历 HandleSoldItem
+[21:14:39] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 存在其他补丁 已保留原版遍历 EncodeNode
+[21:14:39] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 存在其他补丁 已保留原版遍历 DecodeSaveItem
+[21:14:39] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 存在其他补丁 已保留原版遍历 AcceptBarter
+[21:14:39] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 存在其他补丁 已保留原版遍历 ClearFrontInv
+[21:14:39] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 存在其他补丁 已保留原版遍历 ButcherContent
+[21:14:39] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 存在其他补丁 已保留原版遍历 TryFindOneValidInventorySlot
+[21:14:39] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 检测到相关补丁 保留原版 ComputeModifiedShapeState
+[21:14:40] [Warning] [Pa的全面性能优化包]: [窗口首开] 未匹配清除高亮查询
+[21:14:41] [Log] [店铺流畅优化 / Store Perf Tuner]: 搅拌机整量注入已生效（10 份拆分 → 1 次）
+[21:14:41] [Log] [机器升级] 博士栏目已注册 23 项服务（熔炉3 / 水培2 / 打印机2 / DNA1 / 警报3 / 化学2 / 水产1 / 极速制冷1 / 充能器3 / 批发商人1 / 鼠鼠2 / 机器维修1 / 高级改装1，同在博士 tab）
+[21:14:41] [Log] [机器升级] 困难模式：当前=关（本存档无快照 = 1.9.108 之前开的档 ⇒ 跟随设置实时生效）
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_GHOST_WATER_TAP cost=2500 subtitle=Water tab= icon=WildeNetwork:rk_icon_ghost_water
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_BASE_WATER_TAP cost=5500 subtitle=Water tab= icon=WildeNetwork:rk_icon_water_tap
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_CORE_RED_IMP cost=1800 subtitle=Introduction tab= icon=BREWER
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_CORE_GP_MINING cost=1200 subtitle=Introduction tab= icon=MINER
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_CORE_CHEMIST cost=1900 subtitle=Introduction tab= icon=CHEMIST
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_CORE_PHARMA cost=2500 subtitle=Introduction tab= icon=PHARMA
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_SCAVENGER_ALLIANCE cost=50 subtitle=Favor tab= icon=WildeNetwork:rk_icon_scavenger
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_HYDRO_MASTER cost=3000 subtitle=Hydroponic tab= icon=WildeNetwork:rk_icon_hydro
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_POWER_RECYCLING cost=2000 subtitle=Service tab= icon=WildeNetwork:rk_icon_power
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_EM_OVERCLOCK cost=2000 subtitle=Service tab= icon=WildeNetwork:rk_icon_overclock
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_AUTO_TRAP cost=1000 subtitle=Service tab= icon=WildeNetwork:rk_icon_trap
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_MASTER_BREWER cost=300 subtitle=Referral tab= icon=WildeNetwork:rk_icon_brewer
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_ALCOHOL_WHOLESALE cost=1200 subtitle=Service tab= icon=WildeNetwork:rk_icon_wholesale
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_WATER_RELIGION cost=1200 subtitle=Water tab= icon=WildeNetwork:rk_icon_water_religion
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_SELLING_DRONE cost=600 subtitle=Supplier tab= icon=WildeNetwork:rk_icon_drone
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_ULTIMATE_CUSTOMER cost=1500 subtitle=Supplier tab= icon=WildeNetwork:rk_icon_core_customer
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_RANCH_MASTER cost=1400 subtitle=Aquaculture tab= icon=WildeNetwork:rk_icon_ranch
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_FINANCING_GUARANTEE cost=550 subtitle=Referral tab= icon=WildeNetwork:rk_icon_finance
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_UNDERCURRENT cost=300 subtitle=Favor tab= icon=WildeNetwork:rk_icon_undercurrent
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_WILDE_BLESSING cost=600 subtitle=Store tab= icon=WildeNetwork:rk_icon_blessing
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_BM_SHAKEUP cost=250 subtitle=Favor tab= icon=WildeNetwork:rk_icon_bm_shakeup
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_HACKER_EMPIRE cost=600 subtitle=Service tab= icon=WildeNetwork:rk_icon_hacker
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_PARLIAMENT_VOTE cost=350 subtitle=Informant tab= icon=WildeNetwork:rk_icon_parliament
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_DOSSIER_2 cost=850 subtitle=Favor tab= icon=WildeNetwork:rk_icon_dossier_2
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_WILD_FIXER_4 cost=1200 subtitle=Informant tab= icon=WildeNetwork:rk_icon_fixer4
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_MILITARY_POWER cost=950 subtitle=Service tab= icon=WildeNetwork:rk_icon_military_power
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_PRED_HARMONY_1 cost=500 subtitle=Store tab= icon=WildeNetwork:rk_icon_harmony_1
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_PRED_HARMONY_2 cost=750 subtitle=Store tab= icon=WildeNetwork:rk_icon_harmony_2
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_PRED_HARMONY_3 cost=1000 subtitle=Store tab= icon=WildeNetwork:rk_icon_harmony_3
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_MASTER_BREWER_2 cost=550 subtitle=Referral tab= icon=WildeNetwork:rk_icon_brewer_2
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_MASTER_BREWER_3 cost=800 subtitle=Referral tab= icon=WildeNetwork:rk_icon_brewer_3
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_CYBER_BAY_1 cost=5500 subtitle=Supplier tab= icon=WildeNetwork:rk_icon_cyber_bay_1
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_CYBER_BAY_2 cost=8000 subtitle=Supplier tab= icon=WildeNetwork:rk_icon_cyber_bay_2
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_CONTRABAND_TRADE cost=2500 subtitle=Supplier tab= icon=WildeNetwork:rk_icon_contraband
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_MODERN_LOGISTICS cost=1500 subtitle=Special tab= icon=WildeNetwork:rk_icon_logistics
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_REGIONAL_PACT cost=2500 subtitle=Special tab= icon=WildeNetwork:rk_icon_pact
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_HEMINGWAY_CIGS cost=400 subtitle=Introduction tab= icon=WildeNetwork:rk_icon_cigarette
+[21:14:41] [Log] [WildeNetwork] registered upgrade RK_PASTEL_SHARE cost=2000 subtitle=Introduction tab= icon=WildeNetwork:rk_icon_pastel
+[21:14:41] [Log] [WildeNetwork] registered 38/38 upgrade(s)
+[21:14:41] [Log] [WildeNetwork] financing guarantee service registered
+[21:14:41] [Log] [Better Merchants]: PatchSafety: run start: 38 patches applied, 0 groups not live
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientManager.AddClient also patched by Enhanced_Secret_Admirers_And_More_News prefix p400, skilltree prefix p400 skips
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientListSpec.CreateRetiredWaterMerchant also patched by ps_random_portrait_library_03 prefix p400, ps_random_portrait_library_03 finalizer p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientListSpec.CreateRetiredJunker also patched by ps_random_portrait_library_03 prefix p400, ps_random_portrait_library_03 finalizer p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientListSpec.CreateRetiredFarmer also patched by basic_brewing_expansion postfix p400, ps_random_portrait_library_03 postfix p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientListSpec.CreateRetiredWinemaker also patched by ps_random_portrait_library_03 prefix p400, ps_random_portrait_library_03 finalizer p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientListSpec.CreateRetiredRancher also patched by ps_random_portrait_library_03 prefix p400, ps_random_portrait_library_03 finalizer p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientListSpec.CreateRetiredAquafarmer also patched by ps_random_portrait_library_03 postfix p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientListSpec.CreateRetiredChemist also patched by vanilla_gun_expansion postfix p400, ps_random_portrait_library_03 postfix p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientListSpec.CreateRetiredGunsmith also patched by ps_random_portrait_library_03 prefix p400, GunsmithExpansion postfix p200, GunsmithExpansion postfix p400, ps_random_portrait_library_03 finalizer p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap NetworkUpgradeLayout.Build also patched by basic_brewing_expansion postfix p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap PlayerStore.TryAddDirectSellingItemToTable also patched by cs_weapon_case prefix p400, skilltree prefix p400, GunsmithExpansion prefix p400, vanilla_gun_expansion prefix p400 skips, visual_probe_20261031_three prefix p400, more_device_upgrades prefix p400 skips, hxl.merchant.stockpager prefix p400, cs_weapon_case postfix p400, skilltree postfix p400, GunsmithExpansion postfix p400, vanilla_gun_expansion postfix p400, visual_probe_20261031_three postfix p400, skilltree finalizer p400, GunsmithExpansion finalizer p400, visual_probe_20261031_three finalizer p400, hxl.merchant.stockpager finalizer p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientList.PlaceInventorInventory also patched by cs_weapon_case prefix p400, phone_all_items_shop prefix p400 skips, faction_reputation_expansion prefix p400, GunsmithExpansion postfix p400, vanilla_gun_expansion postfix p400, PawnshopBillboards transpiler p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreClientList.PlaceInventorSpecialStock also patched by cs_weapon_case prefix p400, phone_all_items_shop prefix p400 skips, faction_reputation_expansion prefix p400, PawnshopBillboards transpiler p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap EndOfDayUIManager.BuildServiceRow also patched by faction_reputation_expansion postfix p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap MapUIManager.OnGoingOutside also patched by pcexpansion prefix p800, phone_all_items_shop prefix p400, WildeNetwork prefix p400, WildeNetwork postfix p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap MapUIManager.OnReturning also patched by phone_all_items_shop postfix p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap TransitUI.BuildCard also patched by brewing_expansion postfix p400, tobacco_expansion postfix p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap ItemMouseDoubleClickHandler.ClickAction also patched by SpaceDiner prefix p400 skips, erweixi.witch_escape prefix p400 skips, deep_space.auto_rat_ranch prefix p400, pcexpansion prefix p400 skips, AutoFishFarm prefix p400, artisan_workshop prefix p400, commissary_expansion prefix p400 skips
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap CustomUIManager.HandleEscape also patched by GunsmithExpansion prefix p400 skips, hollow.clientdemandhighlight prefix p400 skips
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap StoreUIManager.CheckRaycast also patched by cs_weapon_case prefix p400 skips, cs_weapon_case prefix p400 skips, CorpPresence prefix p400 skips, hollow.clientdemandhighlight postfix p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap CustomEventHandler.UpdateRayCast also patched by commissary_expansion postfix p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap ModConfigWindow.Open also patched by deep_space.auto_rat_ranch prefix p400, artisan_workshop prefix p400, ps_random_portrait_library_03 prefix p400, item_details prefix p400, cs_weapon_case postfix p400, cs_weapon_case postfix p0, SpaceDiner postfix p400, extra_visits postfix p400, traversal-optimizer postfix p400, traversal-optimizer-compat postfix p400, CorpPresence postfix p400, deep_space.auto_rat_ranch postfix p400, AutoFishFarm postfix p400, sfi.storageappearance postfix p400, sfi.vanillamachineanimations postfix p400, local.betterthiefsupplies postfix p400, item_durability_bars postfix p400, fence_case_expansion postfix p400, fence_case_expansion postfix p400, item_details postfix p400, cs_weapon_case transpiler p400, artisan_workshop finalizer p400
+[21:14:41] [Log] [Better Merchants]: PatchSafety: overlap scan: 22 of 28 targets shared with other mods
+[21:14:41] [Log] [水培塔] 已登记到王尔德的服务：HYDROPONIC_TOWER（前置=解锁水培，价格=1000）
+[21:14:41] [Log] [水培塔] 读档后补登记王尔德服务项成功：HYDROPONIC_TOWER
+[21:14:41] [Log] [BatteryCabinet][DIAG] hook.difficulty_applied.enter | difficulty=normal store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.reset | wasRegistered=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.ensure.enter | registered=False store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.store_check | exists=True mod=battery_cabinet ids=BATTERY_CABINET,BATTERY_CABINET_AUTORETURN | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.register.begin | mod=battery_cabinet id=BATTERY_CABINET cost=500 icon=battery_cabinet:cabinet36 group=Store | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.register.cabinet.returned | id=BATTERY_CABINET state=store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet] 网络升级已注册：BATTERY_CABINET（500）
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.register.cabinet.ok | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.register.autoreturn.returned | id=BATTERY_CABINET_AUTORETURN state=store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet] 网络升级已注册：BATTERY_CABINET_AUTORETURN（200）
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.register.autoreturn.ok | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.register.done | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet] 已修正运行时升级图标 key → battery_cabinet:cabinet36（BATTERY_CABINET）
+[21:14:41] [Log] [BatteryCabinet] 已修正运行时升级图标 key → battery_cabinet:cabinet36_36（BATTERY_CABINET_AUTORETURN）
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.ensure.done | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] scene.ensure.enter | store=True node=False store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.ensure.enter | registered=True store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] upgrade.ensure.done | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet] Spawn sprite= ppu=100
+[21:14:41] [Log] [BatteryCabinet] 自建摆件组件：Transform | SpriteRenderer | BoxCollider2D | Outlinable | TargetStateListener | TargetStateListener | Interactable | TooltipContainer | LocalizeStringEvent | BatteryCabinetView | 
+[21:14:41] [Log] [BatteryCabinet] 自建摆件坐标 (-1.14, 2.15, 0.00)（固定值）
+[21:14:41] [Log] [BatteryCabinet] 点击诊断： activeInHierarchy=True activeSelf=True layer=0 parent=--Interactable(active=True) eventSystem=True camera=Emporium_camera ray2D=True eventMask=51 interactablePaused=False collider=True screen=976,1293.3 ortho=True/2.7 spriteSize=64x64 overlap=
+[21:14:41] [Log] [BatteryCabinet] 摆件已挂到 VendingFountain，当前已解锁
+[21:14:41] [Log] [BatteryCabinet] 专属槽已创建（自建透明窗口）
+[21:14:41] [Log] [BatteryCabinet] 窗口已装配：6 列电池格（初始 3 行）+ 控制面板 + 核心槽
+[21:14:41] [Log] [BatteryCabinet] 专属槽已按存档恢复：mod_battery_cabinet
+[21:14:41] [Log] [BatteryCabinet][DIAG] scene.ensure.done | ok=True unlocked=True | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [BatteryCabinet][DIAG] hook.difficulty_applied.done | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 迁移检查：bossStage=0 warnDay=0 shootWarn=0 day=38
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 乔治奥和圣诞立绘：george=Georgio, georgio_space=georgio_space, georgio_santa=georgio_santa
+[21:14:41] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘键不存在：RETIRED_FARMER（游戏版本可能变了）
+[21:14:41] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘键不存在：scavFemale_7（游戏版本可能变了）
+[21:14:41] [Warning] SpriteDict pool farmer has no sprite
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 farmer：farmer1
+[21:14:41] [Warning] SpriteDict pool scav has no sprite
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 scav：scav1
+[21:14:41] [Warning] SpriteDict pool lady has no sprite
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 lady：lady1
+[21:14:41] [Warning] SpriteDict pool old has no sprite
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 old：old1
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 关键文案齐全（14 条）。
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 1 条未来日程（往后 14 天）。
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 黑账本已接入道具使用：可以抹掉一份罪证。
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档恢复：day=38 rep=50 stage=3 cstate=1 assign=36 settle=43 bounty=3500 target=16 astate=1 exec=1 cost=1750 result=1 note=0/0 nextVisit=43 butcher=1/1 ok=5 fail=0
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册电话对话构造函数：BgFriendlyPeer
+[21:14:41] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自定义立绘 eleanor_farmer 已注入（ppu=100）。
+[21:14:41] [Log] [Pen的移液枪]: patches: 16 applied, 0 skipped
+[21:14:41] [Log] [Pen的移液枪]: pipette rules loaded: 24
+[21:14:41] [Log] [Pen的移液枪]: patches applied at game load
+[21:14:42] [Warning] [ModHelper] Localization key 'item.diner_whale_phone.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:42] [Warning] [ModHelper] Localization key 'item.diner_whale_phone.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:42] [Log] [模组堆叠升级] 已给螺丝刀挂上反向拆解委托：#255537
+[21:14:42] [Warning] [ModHelper] Localization key 'item.diner_cabbage_seed.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:42] [Warning] [ModHelper] Localization key 'item.diner_cabbage_seed.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:42] [Warning] [ModHelper] Localization key 'item.diner_rice_seed.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:42] [Warning] [ModHelper] Localization key 'item.diner_rice_seed.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:42] [Warning] [ModHelper] Localization key 'item.doubao_lost_box.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:42] [Warning] [ModHelper] Localization key 'item.doubao_lost_box.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:42] [Warning] [ModHelper] Localization key 'seed.box.precious.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：布质果实｜贴图 48×48｜占格 9 格
+[21:14:42] [Warning] Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:14:44] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:14:45] [Log] [水培塔] 水培塔贴图就绪 像素=48x64 图集缓存=ok
+[21:14:45] [Log] [水培塔] 建塔完成 水培塔#256389 工作区=19x20
+[21:14:45] [Log] [水瓶打印机增强]: [打印 · BetterBottlePrinter] 打印机窗口已注入 4 个扩展打印按钮：微型 / 水桶 / 循环水箱 / 储水罐（原生三键 小/中/大 在前，微型启用时紧跟其后）。各按钮可在模组设置里独立显隐。
+[21:14:45] [Log] [化学制剂一键批量生产 / Chemical Batch Use]: Output button attached. Mode=Production
+[21:14:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：红头骨藏品｜贴图 32×32｜占格 4 格
+[21:14:45] [Log] [机器升级] 水培输出区：读档前置扩容完成（目标 12 行）
+[21:14:46] [Log] [机器升级] 水培输出区：读档前置扩容完成（目标 12 行）
+[21:14:46] [Log] [模组堆叠升级] 已给螺丝刀挂上反向拆解委托：#256549
+[21:14:46] [Log] [机器升级] mod 精灵兜底：fence_case_expansion/lv3_service_lock（物品图集指向 mod，读档后 useSpriteFromMod 丢失，已直接取自 mod Sprites）
+[21:14:47] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 奢侈品 tag 显示文本：奢侈品
+[21:14:47] [Warning] Mod sprite 'sec_box' from mod 'Items/items_container' not found. Loading dummy sprite.
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量47% 性能172% 效率148%
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量47% 性能172% 效率148%
+[21:14:47] [Log] [WildeNetwork] MoreDeviceUpgrades compatibility installed
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量56% 性能206% 效率177%
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量56% 性能206% 效率177%
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 1 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 1 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 2 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 2 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 3 件 → 质量212% 性能392% 效率149%
+[21:14:47] [Log] [机器升级] 模组统计：格内 3 件 → 质量212% 性能392% 效率149%
+[21:14:47] [Log] [机器升级] 模组统计：格内 4 件 → 质量242% 性能448% 效率170%
+[21:14:47] [Log] [机器升级] 模组统计：格内 4 件 → 质量242% 性能448% 效率170%
+[21:14:47] [Log] [机器升级] 模组统计：格内 5 件 → 质量272% 性能504% 效率191%
+[21:14:47] [Log] [机器升级] 模组统计：格内 5 件 → 质量272% 性能504% 效率191%
+[21:14:47] [Log] [机器升级] 模组统计：格内 6 件 → 质量302% 性能560% 效率212%
+[21:14:47] [Log] [机器升级] 模组统计：格内 6 件 → 质量302% 性能560% 效率212%
+[21:14:47] [Log] [机器升级] 模组统计：格内 7 件 → 质量332% 性能616% 效率233%
+[21:14:47] [Log] [机器升级] 模组统计：格内 7 件 → 质量332% 性能616% 效率233%
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 1 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 1 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量82% 性能285% 效率80%
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量82% 性能285% 效率80%
+[21:14:47] [Log] [机器升级] 模组统计：格内 3 件 → 质量98% 性能342% 效率96%
+[21:14:47] [Log] [机器升级] 模组统计：格内 3 件 → 质量98% 性能342% 效率96%
+[21:14:47] [Log] [机器升级] 模组统计：格内 4 件 → 质量114% 性能399% 效率112%
+[21:14:47] [Log] [机器升级] 模组统计：格内 4 件 → 质量114% 性能399% 效率112%
+[21:14:47] [Log] [机器升级] 模组统计：格内 5 件 → 质量130% 性能456% 效率128%
+[21:14:47] [Log] [机器升级] 模组统计：格内 5 件 → 质量130% 性能456% 效率128%
+[21:14:47] [Log] [机器升级] 模组统计：格内 6 件 → 质量146% 性能513% 效率144%
+[21:14:47] [Log] [机器升级] 模组统计：格内 6 件 → 质量146% 性能513% 效率144%
+[21:14:47] [Log] [机器升级] 模组统计：格内 7 件 → 质量162% 性能570% 效率160%
+[21:14:47] [Log] [机器升级] 模组统计：格内 7 件 → 质量162% 性能570% 效率160%
+[21:14:47] [Log] [机器升级] 模组统计：格内 8 件 → 质量162% 性能520% 效率110%
+[21:14:47] [Log] [机器升级] 模组统计：格内 8 件 → 质量162% 性能520% 效率110%
+[21:14:47] [Log] [机器升级] 模组统计：格内 9 件 → 质量178% 性能577% 效率126%
+[21:14:47] [Log] [机器升级] 模组统计：格内 9 件 → 质量178% 性能577% 效率126%
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 1 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 1 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量0% 性能0% 效率-45%
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量0% 性能0% 效率-45%
+[21:14:47] [Log] [机器升级] 模组统计：格内 3 件 → 质量164% 性能0% 效率27%
+[21:14:47] [Log] [机器升级] 模组统计：格内 3 件 → 质量164% 性能0% 效率27%
+[21:14:47] [Log] [机器升级] 模组统计：格内 4 件 → 质量191% 性能0% 效率39%
+[21:14:47] [Log] [机器升级] 模组统计：格内 4 件 → 质量191% 性能0% 效率39%
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量87% 性能271% 效率116%
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量87% 性能271% 效率116%
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 1 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 1 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量58% 性能240% 效率133%
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量58% 性能240% 效率133%
+[21:14:47] [Log] [机器升级] 模组统计：格内 3 件 → 质量72% 性能296% 效率163%
+[21:14:47] [Log] [机器升级] 模组统计：格内 3 件 → 质量72% 性能296% 效率163%
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 1 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 1 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 1 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 2 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 2 件 → 质量0% 性能0% 效率0%
+[21:14:47] [Warning] [机器升级] 模组统计异常：模组格有 2 件，但 TEMP 三项全 0（tag 未同步或全是无效模组）
+[21:14:47] [Log] [机器升级] 模组统计：格内 3 件 → 质量207% 性能331% 效率211%
+[21:14:47] [Log] [机器升级] 模组统计：格内 3 件 → 质量207% 性能331% 效率211%
+[21:14:47] [Log] [机器升级] 模组统计：格内 4 件 → 质量241% 性能386% 效率246%
+[21:14:47] [Log] [机器升级] 模组统计：格内 4 件 → 质量241% 性能386% 效率246%
+[21:14:47] [Log] [机器升级] 模组统计：格内 5 件 → 质量275% 性能441% 效率281%
+[21:14:47] [Log] [机器升级] 模组统计：格内 5 件 → 质量275% 性能441% 效率281%
+[21:14:48] [Log] [FenceCaseExpansion] Restored decoded modded crates: 1.
+[21:14:48] [Log] [FenceCaseExpansion] Restored decoded modded crates: 1.
+[21:14:48] [Log] [机器升级] 成型机产出区已翻倍（6×4 → 6×8）：完成任意高级模块
+[21:14:50] [Warning] Mod sprite 'evidence_box' from mod 'Items/items_container' not found. Loading dummy sprite.
+[21:14:50] [Warning] Mod sprite 'evidence_box' from mod 'Items/items_container' not found. Loading dummy sprite.
+[21:14:51] [Warning] [ModHelper] Localization key 'item.diner_buyout_deed.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:51] [Warning] [ModHelper] Localization key 'item.diner_buyout_deed.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:51] [Warning] [ModHelper] Localization key 'item.diner_lease.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:51] [Warning] [ModHelper] Localization key 'item.diner_lease.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:14:51] [Log] [BatteryCabinet] GetAllOwnedItems 已追加电池柜及其子树
+[21:15:01] [Log] [ProbablyDrinkers] ??????????
+[21:15:01] [Log] [ProbablyDrinkers] ???????????????
+[21:15:01] [Log] [ProbablyDrinkers] ?????????????????????
+[21:15:01] [Log] [ProbablyDrinkers] ? patch ????????????????
+[21:15:01] [Log] [BatteryCabinet][DIAG] hook.game_loaded.enter | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] group_patch.apply | applied=False harmony=mod.battery_cabinet | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] group_patch.applied | target=EndGroupDrag field=True | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.reset | wasRegistered=True | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet] 专属槽已创建（自建透明窗口）
+[21:15:01] [Log] [BatteryCabinet] 窗口已装配：6 列电池格（初始 3 行）+ 控制面板 + 核心槽
+[21:15:01] [Log] [BatteryCabinet] 专属槽已按存档恢复：mod_battery_cabinet
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.ensure.enter | registered=False store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.store_check | exists=True mod=battery_cabinet ids=BATTERY_CABINET,BATTERY_CABINET_AUTORETURN | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.register.begin | mod=battery_cabinet id=BATTERY_CABINET cost=500 icon=battery_cabinet:cabinet36 group=Store | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.register.cabinet.returned | id=BATTERY_CABINET state=store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet] 网络升级已注册：BATTERY_CABINET（500）
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.register.cabinet.ok | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.register.autoreturn.returned | id=BATTERY_CABINET_AUTORETURN state=store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet] 网络升级已注册：BATTERY_CABINET_AUTORETURN（200）
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.register.autoreturn.ok | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.register.done | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.ensure.done | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] scene.ensure.enter | store=True node=True store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.ensure.enter | registered=True store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] upgrade.ensure.done | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] scene.ensure.done | ok=True unlocked=True | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Log] [BatteryCabinet][DIAG] hook.game_loaded.done | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=11781 | scene=InventoryScene | t=1
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'keep_bag_open' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'pin_detail' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'pin_detail_night' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'any_time_extract' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'carry_storage_bay' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'start_burst' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'skip_reveal' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'reset_gear_window' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'screen_shake' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'flash_fx' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'night_music' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'hover_sound' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'intent_cards' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'intro_step' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'own_prizes' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'own_guns' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'ground_loss_pct' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'rep_gain_max' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'rep_loss_max' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'cartel_no_rep_loss' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'caliber_override' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'loot_mult_rat_storage' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'loot_count_rat_storage' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'loot_mult_scav_camp' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'loot_count_scav_camp' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'loot_mult_thieves_den' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'loot_count_thieves_den' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'loot_mult_cartel_stash' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'loot_count_cartel_stash' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'loot_mult_upper_storage' defined twice, the later definition wins
+[21:15:01] [Warning] [ModConfig] nightrun: entry 'loot_count_upper_storage' defined twice, the later definition wins
+[21:15:01] [Log] [BatteryCabinet] GetAllOwnedItems 已追加电池柜及其子树
+[21:15:01] [Log] [VisitorMod] portrait registered: portrait_wudi (1152x844)
+[21:15:01] [Log] [VisitorMod] portrait registered: portrait_deepseek_mod (1152x844)
+[21:15:01] [Log] [VisitorMod] portrait registered: portrait_gemini_mod (1152x844)
+[21:15:01] [Log] [VisitorMod] portrait registered: portrait_chatgpt (1152x844)
+[21:15:01] [Log] [VisitorMod] portrait registered: portrait_doubao_d (1152x844)
+[21:15:01] [Log] [VisitorMod] portrait registered: portrait_grok_d (1152x844)
+[21:15:01] [Log] [VisitorMod] portrait registered: portrait_qwen_d (1152x844)
+[21:15:01] [Log] [VisitorMod] portrait registered: portrait_seed_d (1152x844)
+[21:15:01] [Log] [VisitorMod] portrait registered: portrait_kimi_d (1152x844)
+[21:15:01] [Warning] [ModHelper] Localization key 'diner.faction.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:01] [Warning] [ModHelper] Localization key 'character.gemini.hajimi.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:01] [Warning] [ModHelper] Localization key 'character.doubao_d.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:01] [Warning] [ModHelper] Localization key 'character.skyfeather.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:01] [Log] [GunsmithExpansion] ItemShapes: repositioned handmade_pistol (sprite=handmade_pistol, uid=174133) in same container from (8,1) to (8,4) keeping orientation=0 flipped=False
+[21:15:01] [Log] [GunsmithExpansion] ItemShapes: repositioned gse_w127 (sprite=gse_w127, uid=187110) in same container from (5,0) to (5,7) keeping orientation=0 flipped=False
+[21:15:01] [Log] [GunsmithExpansion] ItemShapes: repositioned gse_w028 (sprite=gse_w028, uid=214873) in same container from (0,0) to (0,9) keeping orientation=0 flipped=False
+[21:15:01] [Log] [GunsmithExpansion] ItemShapes: repositioned gse_w070 (sprite=gse_w070, uid=229628) in same container from (2,0) to (2,12) keeping orientation=0 flipped=False
+[21:15:01] [Log] [GunsmithExpansion] ItemShapes: repositioned stun_gun (sprite=stun_gun, uid=172853) in same container from (9,1) to (12,4) keeping orientation=0 flipped=False
+[21:15:01] [Log] [GunsmithExpansion] ItemShapes: aligned 5 saved item(s) (0 in place, 5 repositioned, 0 relocated, 0 kept)
+[21:15:01] [Log] [深空装机v1.6.0.1]: [PCExpansion] 工作间已绑定实际存档会话；原物保管保持。
+[21:15:01] [Log] [ProbablySmokers] ???????: 1 ???? 2036
+[21:15:01] [Log] [ProbablySmokers] ??????? 5589
+[21:15:01] [Log] [ProbablySmokers] ????????????
+[21:15:02] [Log] [模组堆叠升级] 已给旧模组补挂拆解委托：49 件
+[21:15:02] [Log] [Vanilla Overhaul - Gunsmith]: Vex's Armory built from the game's sprites.
+[21:15:02] [Log] [Vanilla Overhaul - Gunsmith]: Marco's portrait rebuilt from the game's portraits.
+[21:15:02] [Log] [WildeNetwork] save sync: 38 existing, 0 re-added
+[21:15:02] [Log] [WildeNetwork] service toggles (loaded): 38 defined, 0 off
+[21:15:02] [Log] [机器升级] 模组统计：格内 2 件 → 质量56% 性能206% 效率177%
+[21:15:02] [Log] [机器升级] 模组统计：格内 7 件 → 质量332% 性能616% 效率233%
+[21:15:02] [Log] [机器升级] 模组统计：格内 9 件 → 质量178% 性能577% 效率126%
+[21:15:02] [Log] [机器升级] 模组统计：格内 4 件 → 质量191% 性能0% 效率39%
+[21:15:02] [Log] [机器升级] 模组统计：格内 1 件 → 质量87% 性能271% 效率116%
+[21:15:02] [Log] [机器升级] 模组统计：格内 3 件 → 质量72% 性能296% 效率163%
+[21:15:02] [Log] [机器升级] 模组统计：格内 5 件 → 质量275% 性能441% 效率281%
+[21:15:02] [Log] [WildeNetwork] machine boost refreshed 9 machine(s)
+[21:15:02] [Log] [WildeNetwork] logistics: pcrepair.collection.phone.0512 cooldown 1 -> 1
+[21:15:02] [Log] [WildeNetwork] water tap: purity 9800 (mode 0)
+[21:15:02] [Log] [WildeNetwork] hacker empire: three food stamps delivered for day 38
+[21:15:02] [Log] [WildeNetwork] compat: 酿酒拓展 detected — 大酿酒师 评分/售价/陈化 三项对其酒与流年酒柜同样生效
+[21:15:02] [Log] [WildeNetwork] compat: 共享电池柜 detected — 军用级供电单元的充电加速会作用到柜内电池
+[21:15:02] [Log] [DeepSpacePawn] Restored modded crate sprites after load: 1.
+[21:15:02] [Log] [机器升级] 模组统计：格内 2 件 → 质量56% 性能206% 效率177%
+[21:15:02] [Log] [机器升级] 模组统计：格内 7 件 → 质量332% 性能616% 效率233%
+[21:15:02] [Log] [机器升级] 模组统计：格内 9 件 → 质量178% 性能577% 效率126%
+[21:15:02] [Log] [机器升级] 模组统计：格内 4 件 → 质量191% 性能0% 效率39%
+[21:15:02] [Log] [机器升级] 模组统计：格内 1 件 → 质量87% 性能271% 效率116%
+[21:15:02] [Log] [机器升级] 模组统计：格内 3 件 → 质量72% 性能296% 效率163%
+[21:15:02] [Log] [机器升级] 模组统计：格内 5 件 → 质量275% 性能441% 效率281%
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Factory diagnostics: registered=123/123; all item IDs=4122; directories=MedsItemDirectory,ShipItemDirectory,MiscItemDirectory,GunsItemDirectory,FurnitureItemDirectory,ExplosiveItemDirectory,ContainerItemDirectory,MeleeWeaponItemDirectory,ConstructionItemDirectory,FoodItemDirectory,AmenitiesItemDirectory,HydroponicDirectory,ArmorItemDirectory,MaterialDirectory,ModuleDirectory,EquipmentDirectory,ShipSystemDirectory,StationMachinery,TechnicianBackpackDirectory,ToolDirectory,OrganDirectory,KeyItemDirectory,GunModDirectory,HusbandryDirectory,ModItemDirectory,WineDirectory,RuinedMachineDirectory,ReloadDirectory
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=WildeNetwork; assembly=WildeNetwork, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=fence_case_expansion; assembly=DeepSpacePawn, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=better_merchants; assembly=BetterMerchants, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=ps_random_portrait_library_03; assembly=RandomPortraitLibrary03, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=smart_inventory_arrange; assembly=SmartInventoryArrange.Mono, Version=3.17.89.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=faction_reputation_expansion; assembly=FactionReputationExpansion, Version=1.6.9.5, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=sfi.storageappearance; assembly=StorageAppearance, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=Pen_mod_pipette; assembly=Pen_mod_pipette, Version=1.2.1.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=local.betterthiefsupplies; assembly=BetterThiefSupplies, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=hxl.merchant.stockpager; assembly=MerchantStockPager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=local.station-events; assembly=StationEvents, Version=1.6.1.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=keycard_stack; assembly=KeycardStack, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=smart_storage_tabs; assembly=SmartStorageTabs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=item_details; assembly=ItemDetails, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=bottle.yeast.stay; assembly=YeastStayBox, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=gunsmith_expansion; assembly=GunsmithExpansion, Version=3.0.3.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=item_durability_bars; assembly=ItemDurabilityBars, Version=0.2.23.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=free_starting_perks; assembly=FreeStartingPerks, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=visual_probe_20261031_three; assembly=VisualTestDraft, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=more_device_upgrades; assembly=MoreDeviceUpgrades, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=asteroid_in_game_mod_settings; assembly=ProbablyStolenInGameModSettings, Version=1.0.2.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=local.better-box-selection; assembly=BetterBoxSelection, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=hypertech_storage_bay_expansion; assembly=HypertechStorageBayExpansion, Version=1.3.7.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=appraisal_trash; assembly=AppraisalTrash, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=chiqingsan.UndergroundExchangeAssistant; assembly=UndergroundExchangeAssistant, Version=1.2.3.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=better_bottle_printer; assembly=BetterBottlePrinter, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=sfi.vanillamachineanimations; assembly=VanillaMachineAnimations, Version=1.0.9.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=reputation_pop; assembly=ReputationPop, Version=1.1.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=hollow.clientdemandhighlight; assembly=ClientDemandHighlight, Version=1.4.3.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=shutter_events; assembly=ShutterEvents, Version=1.3.4.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=better_liquid_scanner; assembly=BetterLiquidScanner, Version=1.2.3.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=MachineStatusBadges; assembly=MachineStatusBadges, Version=1.0.28.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=PawnshopBillboards; assembly=PawnshopBillboards.Mod, Version=1.0.65.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=phone_all_items_shop; assembly=PhoneAllItemsMod, Version=1.9.11.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=upper.blackglove; assembly=UpperBlackGlove, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=piggy_skincare; assembly=PiggySkincare, Version=2.3.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=phonelayout; assembly=PhoneLayout, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=sdjybn.modulestack; assembly=ModuleStack, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=CorpPresence; assembly=CorpPresence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=commissary_expansion; assembly=CommissaryExpansion, Version=1.0.9.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=sfi.betterrecorder; assembly=BetterRecorder, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=vanilla_gun_expansion; assembly=VanillaGunExpansion, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=ProbablySmokers; assembly=ProbablySmokers, Version=0.5.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=artisan_workshop; assembly=ArtisanWorkshop, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=cirno9.reputation_interface_remake; assembly=ReputationInterfaceRemake, Version=1.2.1.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=Dream_Auto_Bag_Slot; assembly=AutoBagSlot, Version=1.1.3.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=brewing_expansion; assembly=BrewingExpansion, Version=3.6.8.8, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=tobacco_expansion; assembly=TobaccoExpansion, Version=0.5.4.4, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=basic_brewing_expansion; assembly=DawnVanillaExpansion, Version=0.2.80.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=AutoFishFarm; assembly=AutoFishFarm, Version=0.6.6.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=deep_space.auto_rat_ranch; assembly=AutoRatRanch, Version=0.17.1.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=pcexpansion; assembly=PCExpansion, Version=1.6.0.1, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=local.container.window.scale; assembly=ContainerWindowScale, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=hydroponic_tower; assembly=HydroponicTower, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=GunsmithExpansion; assembly=VVittgenstein.GunsmithExpansion, Version=0.8.11.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=chemical_batch_production; assembly=ChemicalBatchProduction, Version=2.2.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=chiqingsan.BetterPerformance; assembly=BetterPerformance, Version=1.3.31.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=deep_space_shop_lighting; assembly=ShopLighting, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=traversal-optimizer; assembly=TraversalOptimizer, Version=0.9.9.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=traversal-optimizer-compat; assembly=TraversalOptimizerCompat, Version=1.1.6.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=disaster_day; assembly=DisasterDayMod_build, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=erweixi.witch_escape; assembly=ThirteenStrangers, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=Enhanced_Secret_Admirers_And_More_News; assembly=PawnshopMod, Version=0.3.6.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=perf_tuner; assembly=PerfTuner, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=battery_cabinet; assembly=BatteryCabinet, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=better-cashier; assembly=BetterCashier, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=nightrun; assembly=NightRun, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=skilltree; assembly=SkillTree, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=SpaceDiner; assembly=VisitorMod, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=extra_visits; assembly=ExtraVisits, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=cs_weapon_case; assembly=CS Weapon Case, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Loaded mod: ID=ProbablyDrinkers; assembly=ProbablyDrinkers, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null; enabled=True
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Item resource diagnostics: locale=zh; matching mods=1
+[21:15:02] [Log] [Vanilla Food Expansion]: NPC: Folder=D:\Steam\steamapps\workshop\content\4348910\3830798369; enabled=True; sprites=125; locales=de,en,es,fr,ja,pl,ru,zh
+[21:15:02] [Log] [势力声望扩展 / Faction Reputation Expansion]: [ReputationInitPatch] 成功挂载 28 个扩展声望阶段，当前声望上限为 200 点！
+[21:15:02] [Log] [公司增强]: [读档核验] [维护信息] 未发现公司物品或存档数据受影响。仅记录读档现象，不代表故障由公司增强造成。 公司送货和来访暂停=False Late=已到达 库存恢复=完整解码
+[维护] 已核验跨库存转移的公司物品数量=1
+[21:15:03] [Log] [Smart Inventory Arrange]: Smart menu injected: nativeRows=5, nativeRowsRetained=5, smartRows=2, modsOnly=False.
+[21:15:03] [Warning] [TabletUI] Measuring '声望倍率' under an inactive parent (Footer): the width will be wrong. Activate the host before building into it.
+[21:15:03] [Log] [深空当铺 · 更好的性能优化]: [首错诊断] 已关闭，跳过挂接（可在设置中打开）
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [优化] 视觉与机器结算优化已挂接 5 项
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [优化] 查询优化已挂接 1 项
+[21:15:04] [Log] [店铺流畅优化 / Store Perf Tuner]: 搅拌机整量注入已生效（10 份拆分 → 1 次）
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [优化] 容器修复优化已挂接 2 项
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [优化] 压片校验优化已挂接 4 项
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [优化] 纸条四次写入已局部优化；不挂接公共 ModifyTag
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [优化] 化学反馈检测缓存已挂接 7 项
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [兼容] 库存列表 getter 已被其他补丁修改，跳过局部读取优化
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [优化] 售出库存尾部清理加速已挂接
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [优化] 批量操作台面/售出库存视觉刷新合并已挂接
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [计时] 临时计时诊断已挂接 13 项
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [优化] 批量形状校验合并已挂接 2 项
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: [优化] 售出库存视觉跳过已挂接 2 项
+[21:15:04] [Log] [深空当铺 · 更好的性能优化]: 补丁安装完成：成功 9 个，失败/缺失 0 个
+[21:15:04] [Log] [自动存包格] [读档] 背包已放进存包格：玉兔怀袖
+[21:15:04] [Warning] [StallWatchdog] Main thread resumed after 28.1 s
+[21:15:04] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 检测到相关补丁 保留原版 Hide
+[21:15:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板快捷键：F9 → F9
+[21:15:04] [Log] [深空当铺沉浸光影]: Bound Bloom and color grading to Emporium_camera on volume layer 6.
+[21:15:04] [Log] [深空当铺沉浸光影]: Bound Bloom and color grading to Shooting_camera on volume layer 6.
+[21:15:06] [Log] [深空当铺沉浸光影]: Bound 67 lighting layers to the original shop backdrop and camera.
+[21:15:06] [Warning] [PaperUI] No paper asset catalog in Resources/PaperUI; run Build > Collect Paper UI Assets. Vanilla sprite names will not resolve.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_7_1.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_7.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_6_1.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_6.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_5_3.2' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_5_2.7' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_5_1.3' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_5.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_4_1.8' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_4.9' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_3_1.2' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_3.9' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_2_1.9' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_2.9' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_1.9' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_0_2.8' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_0_1.8' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_3_0.8' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_2_2_3.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_2_2_2.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_2_2_1.4' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_2_2.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_2_1.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_2_0_1.4' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_2_0.7' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_1_8_1.4' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_1_8.7' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_1_7_1.4' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_1_7.7' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_1_6_1.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_1_6.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_1_5.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_1_4.6' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_1_3.3' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [ModHelper] Localization key 'nightrun.notice.0_1_0.5' not found for mod 'nightrun' (current locale or en). Returning the key itself.
+[21:15:06] [Warning] [PaperUI] No sprite found for key 'notebook_manual' (mod 'nightrun')
+[21:15:06] [Warning] [PaperUI] No sprite found for key 'blue_button_2x' (mod 'nightrun')
+[21:15:06] [Warning] [PaperUI] No sprite found for key 'paper_buttons_close1' (mod 'nightrun')
+[21:15:06] [Warning] [PaperUI] No sprite found for key 'paper_buttons_screen_0' (mod 'nightrun')
+[21:15:06] [Log] [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
+[21:15:06] [Log] [店铺流畅优化 / Store Perf Tuner]: [一致性自检] === 补丁健康 === | 安装: applied=30 skipped=2 failed=0 | 悬停缓存: 开关=开 作用域=可进入 | === tag 原地改写钩子 === | 化学 tag 钩子=生效 非化学 tag 过滤=未测（物品上无已启用非化学 tag） · 钩子调用 537 次 / 缓存条目 0→0 · 累计摘除 0 次 / 容量清空 0 次 | === 水质一致性 === | 作用域残留: 接水 depth=0 目标=无 | 批量 depth=0 累计合并=0 | 提示：标签低于实际（玩家自贴，不修） item=93349 实际=9809 标签=9800 曝光=False custom=9809 disabled=False | 提示：标签低于实际（玩家自贴，不修） item=255072 实际=9814 标签=9800 曝光=False custom=9814 disabled=False | 提示：标签低于实际（玩家自贴，不修） item=255105 实际=9820 标签=9800 曝光=False custom=9820 disabled=False | 提示：标签低于实际（玩家自贴，不修） item=190054 实际=9991 标签=9800 曝光=False custom=9800 disabled=False | 提示：标签低于实际（玩家自贴，不修） item=97609 实际=9829 标签=9800 曝光=False custom=9800 disabled=False | 液体容器 33 个：标签/水质不符 0 · 液体量视图差异 0 · 有水但特征禁用 0 · 标签低于实际 5（玩家自贴，不修） · 已自愈 0 | 不含水容器 9 个（药瓶/饮料/化学液体），还原 0 | === 自检结果: PASS · 对照 96 项 · 差异 0 · 异常 0 ===
+[21:15:06] [Log] [店铺流畅优化 / Store Perf Tuner]: [水质诊断] === 水质诊断 === | locale=zh | 串[纯水] 顾客比对="纯水"(len=2) 物品显示="纯水"(len=2) 一致=是 | 串[优质水] 顾客比对="优质水"(len=3) 物品显示="优质水"(len=3) 一致=是 | 串[基础水] 顾客比对="基础水"(len=3) 物品显示="基础水"(len=3) 一致=是 | 串[幽灵水] 顾客比对="幽灵水"(len=3) 物品显示="幽灵水"(len=3) 一致=是 | 串[锈水] 顾客比对="铁锈水"(len=3) 物品显示="铁锈水"(len=3) 一致=是 | 串[沟流水] 顾客比对="沟渠水"(len=3) 物品显示="沟渠水"(len=3) 一致=是 | #1 uid=44046 微量移液枪 空=True 纯度=0 容量=1000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=True |     液体量 state: 水=0 总=0 种类=0 | modified: 水=0 总=0 种类=0 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #2 uid=44045 移液枪 空=True 纯度=0 容量=100000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=True |     液体量 state: 水=0 总=0 种类=0 | modified: 水=0 总=0 种类=0 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #3 uid=23506 1毫升滴管 空=True 纯度=0 容量=1000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=True |     液体量 state: 水=0 总=0 种类=0 | modified: 水=0 总=0 种类=0 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #4 uid=23508 25毫升量筒 空=True 纯度=0 容量=25000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=True |     液体量 state: 水=0 总=0 种类=0 | modified: 水=0 总=0 种类=0 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #5 uid=23507 5毫升滴管 空=True 纯度=0 容量=5000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=True |     液体量 state: 水=0 总=0 种类=0 | modified: 水=0 总=0 种类=0 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #6 uid=44047 自动移液枪 空=True 纯度=0 容量=100000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=True |     液体量 state: 水=0 总=0 种类=0 | modified: 水=0 总=0 种类=0 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #7 uid=27680 水桶 空=False 纯度=0 容量=6000000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=False |     液体量 state: 水=0 总=4935717 种类=1 | modified: 水=0 总=4935717 种类=1 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #8 uid=24792 水桶 空=False 纯度=0 容量=6000000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=False |     液体量 state: 水=0 总=4000000 种类=1 | modified: 水=0 总=4000000 种类=1 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #9 uid=24783 水桶 空=False 纯度=0 容量=6000000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=False |     液体量 state: 水=0 总=3821880 种类=1 | modified: 水=0 总=3821880 种类=1 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #10 uid=42661 水桶 空=False 纯度=0 容量=6000000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=False |     液体量 state: 水=0 总=3787288 种类=1 | modified: 水=0 总=3787288 种类=1 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #11 uid=92961 水桶 空=False 纯度=0 容量=6000000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=False |     液体量 state: 水=0 总=1662007 种类=1 | modified: 水=0 总=1662007 种类=1 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | #12 uid=92962 水桶 空=False 纯度=0 容量=6000000 NPC看见="沟渠水"(len=3) 曝光=False 标签=3500 custom=0 匹配=True disabled=False |     液体量 state: 水=0 总=1653775 种类=1 | modified: 水=0 总=1653775 种类=1 |     条件 real=沟渠水 fake=沟渠水 · 会买的水客: 无 | 液体容器 33 个：液体量两侧不一致 0 · 缺水质特征 0 · 有水但取不到显示名 0 · 显示串不与任何水客匹配 20 · 标签未初始化(净水被记成沟渠水) 0 | === 诊断结束 ===
+[21:15:06] [Warning] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：Bg.TickRoutines 5.2ms（第 11784 帧）
+[21:15:07] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:07] [Warning] Could not find CombatAbility identifier 'flashbang' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:07] [Warning] Could not find CombatAbility identifier 'smoke_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:07] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:07] [Warning] Could not find CombatAbilityEffect identifier 'molotov_cocktail_burn' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:15:07] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:07] [Warning] Could not find CombatAbilityEffect identifier 'molotov_cocktail_burn' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:15:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 人脉网络注册完成：豁免=True，重掷=True，定义总数=179。
+[21:15:08] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:08] [Warning] Could not find CombatAbility identifier 'flashbang' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:08] [Warning] Could not find CombatAbility identifier 'smoke_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:08] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:08] [Warning] Could not find CombatAbilityEffect identifier 'molotov_cocktail_burn' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:15:08] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:08] [Warning] Could not find CombatAbilityEffect identifier 'molotov_cocktail_burn' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:15:12] [Log] [机器升级] 扩容尺寸读档重放完成：鱼缸 0 台、笼子 0 个、水培 2 台
+[21:15:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:31] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:31] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:31] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:31] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:32] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:32] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:33] [Warning] Sprite name 'cassette2' in atlas 'Items/items_amenities' was not found. Loading dummy sprite.
+[21:15:33] [Warning] Sprite name 'cassette2' in atlas 'Items/items_amenities' was not found. Loading dummy sprite.
+[21:15:33] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:33] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:33] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:33] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:33] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:33] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:33] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:33] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:33] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:33] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:33] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:33] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:33] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:33] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:34] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:34] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:34] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:34] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:34] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:34] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:34] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:34] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:34] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:34] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:34] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:34] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:34] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:34] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:34] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:34] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:34] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:34] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:35] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:35] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:35] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:35] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:35] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:35] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:35] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:35] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:35] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:35] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:35] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:35] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:35] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:35] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:35] [Log] [机器升级] 物品详情兼容：检测到 item_details ⇒ tooltip 追加改走 CreateTooltipLate Postfix（最后执行）
+[21:15:35] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 检测到相关补丁 保留原版 SetRichText
+[21:15:35] [Warning] [Pa的全面性能优化包]: [Pa的全面性能优化包] 检测到相关补丁 保留原版 ShowTooltip
+[21:15:36] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:36] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:36] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:36] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:36] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:36] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:36] [Warning] [Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=mod.chemical_batch_production; assembly=ChemicalBatchProduction; modId=chemical_batch_production; workshopId=3832083651; prefixes=priority=400 ChemicalBatchProduction.Patches.HopperSlotSearchPatch.Prefix(GameGridInventory,GameItem,SlotMarker&,Boolean&); frame=; exception=; possible relation only
+[21:15:36] [Warning] [Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=chiqingsan.BetterPerformance; assembly=BetterPerformance; modId=chiqingsan.BetterPerformance; workshopId=3831227725; prefixes=priority=400 BetterPerformance.Hooks.Fix4Prefix(GameGridInventory,GameItem,Boolean,SlotMarker&,Int64&); frame=; exception=; possible relation only
+[21:15:36] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:36] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:36] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:36] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:36] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:36] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:36] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:36] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:36] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:36] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:15:36] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 名片立绘：useSpriteFromMod=True｜spritePath=assassin_card｜atlas=upper.blackglove
+[21:15:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：辰辰压箱底的宝贝｜贴图 32×32｜占格 4 格
+[21:15:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：布质果实｜贴图 48×48｜占格 9 格
+[21:15:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：红头骨藏品｜贴图 32×32｜占格 4 格
+[21:15:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_night｜目标液体=nightmare_extract｜扫描器键=nightmare_extract｜写入=1｜体积=2000ml｜扫描器看到：梦魇帽菇萃取液=2000
+[21:15:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_oxy｜目标液体=nomore｜扫描器键=nomore｜写入=1｜体积=2000ml｜扫描器看到：奥克莫吸=2000
+[21:15:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：黄金宾邦｜贴图 48×48｜占格 9 格
+[21:15:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
+[21:15:37] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：幸运饼干｜贴图 32×32｜占格 4 格
+[21:15:38] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：稀有礼帽｜贴图 32×32｜占格 4 格
+[21:15:39] [Log] [机器升级] [整组松手] 机器=hypertech_bay 选中=3 命中=0 生效=0
+[21:15:39] [Log] [Smart Storage Tabs]: Smart Storage Tabs: packet_red_cigarette -> tab 2
+[21:15:39] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：螺类化石｜贴图 32×32｜占格 9 格
+[21:15:40] [Warning] [ModHelper] Localization key 'item.bloody_fountain_pen.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Warning] [ModHelper] Localization key 'item.bloody_fountain_pen.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Log] [机器升级] 已构建 coffee_bean_xl（占格 2x2，价值 112）
+[21:15:40] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:15:40] [Warning] [ModHelper] Localization key 'item.cookware_frying_pan.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Warning] [ModHelper] Localization key 'item.cookware_frying_pan.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Warning] [ModHelper] Localization key 'item.cookware_hand_table.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Warning] [ModHelper] Localization key 'item.cookware_hand_table.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Warning] [ModHelper] Localization key 'item.cookware_pressure_cooker.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Warning] [ModHelper] Localization key 'item.cookware_pressure_cooker.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Warning] [ModHelper] Localization key 'item.cookware_steamer.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Warning] [ModHelper] Localization key 'item.cookware_steamer.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Warning] [ModHelper] Localization key 'item.cookware_stew_pot.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:40] [Warning] [ModHelper] Localization key 'item.cookware_stew_pot.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:41] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:41] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:15:41] [Log] [BatteryCabinet] 窗口已装配：6 列电池格（初始 3 行）+ 控制面板 + 核心槽
+[21:15:42] [Log] [路人立绘扩展 Generic NPC Portrait Expansion]: Registered 619 extra portraits.
+[21:15:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼（已资助）：整批 75 折，补货多跑一趟。
+[21:15:43] [Warning] [ModHelper] Localization key 'item.gpt_metal_card.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.gpt_metal_card.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.dsh1_firework_ticket.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.dsh1_firework_ticket.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.deepseek_card.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.deepseek_card.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.gemini_card.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.gemini_card.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.qwen_card.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.qwen_card.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.doubao_card.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.doubao_card.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.kimi_card.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.kimi_card.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.diner_furniture_box.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.diner_furniture_box.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.diner_warehouse_stack_box.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.diner_warehouse_stack_box.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.cabinet.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.cabinet.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.diner_fridge.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.diner_fridge.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.diner_ice_cream_machine.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.diner_ice_cream_machine.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.diner_metal_stool.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:43] [Warning] [ModHelper] Localization key 'item.diner_metal_stool.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_metal_table.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_metal_table.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_hydroponic_machine.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_hydroponic_machine.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_rice.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_rice.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_rice_large.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_rice_large.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_cabbage_leaf.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_cabbage_leaf.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_cabbage_large.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_cabbage_large.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_famine_yam_seed.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_famine_yam_seed.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_famine_yam.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_famine_yam.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_famine_yam_large.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_famine_yam_large.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_cooked_dish.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_cooked_dish.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_pan_fried_nutrifruit.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_pan_fried_nutrifruit.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_stir_fried_fillerweed.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_stir_fried_fillerweed.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_sizzling_canned_meat.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_sizzling_canned_meat.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_small_fish_skewer.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_small_fish_skewer.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_small_meat_skewer.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_small_meat_skewer.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fillerweed_stir_fry_meat.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fillerweed_stir_fry_meat.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fillerweed_pork_stir_fry.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fillerweed_pork_stir_fry.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_pan_seared_steak.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_pan_seared_steak.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_pickled_fish.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_pickled_fish.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_purple_perilla_soup.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_purple_perilla_soup.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_braised_tilapia.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_braised_tilapia.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_grilled_eel.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_grilled_eel.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_small_eel_skewer.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_small_eel_skewer.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_galaxy_ciba.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_galaxy_ciba.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_bacon_meal.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_bacon_meal.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_meat_pilaf.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_meat_pilaf.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fish_gratin.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fish_gratin.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_egg_fried_rice.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_egg_fried_rice.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_steamed_rice.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_steamed_rice.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_purple_mash.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_purple_mash.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_famine_yam_mash.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_famine_yam_mash.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_lower_di_san_xian.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_lower_di_san_xian.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_homemade_fat.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_homemade_fat.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fat_scrap.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fat_scrap.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_stir_fried_fat_scrap.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_stir_fried_fat_scrap.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_golden_fortune_egg.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_golden_fortune_egg.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_nutrifruit_cheese_pizza.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_nutrifruit_cheese_pizza.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.transgenic_egg.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.transgenic_egg.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_choco_cotton.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_choco_cotton.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_choco_taro_icecream.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_choco_taro_icecream.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.handmade_icecream.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.handmade_icecream.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dark_chocolate.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dark_chocolate.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.fresh_milk.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.fresh_milk.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_upper_luxury_icecream.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_upper_luxury_icecream.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_chocolate_balls.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_chocolate_balls.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_juice_milkshake.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_juice_milkshake.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_nightmare_shot.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_nightmare_shot.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_five_mushroom_feast.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_five_mushroom_feast.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fried_sticky_cake.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fried_sticky_cake.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fish_honey_cake.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fish_honey_cake.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_purple_cloud_cake.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_purple_cloud_cake.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_purple_egg_soup.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_purple_egg_soup.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_chocolate_cake.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_chocolate_cake.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fried_fish_chips.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_fried_fish_chips.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_purple_steamed_bun.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_purple_steamed_bun.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_nutrient_bun.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_nutrient_bun.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_lucky_mushroom.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_lucky_mushroom.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_nightmare_soup.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_nightmare_soup.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_charred_mush.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.dish_charred_mush.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_whale_cookbook.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'item.diner_whale_cookbook.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'diner.recipe_slip.name_fmt.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:44] [Warning] [ModHelper] Localization key 'diner.recipe_slip.desc_fmt.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.skyfeather_card.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.skyfeather_card.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.seed_concert_box.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.seed_concert_box.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.seed_concert_ticket.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.seed_concert_ticket.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.seed_concert_ticket.limit.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.diner_water_tank.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.diner_water_tank.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.deepseek_module.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:45] [Warning] [ModHelper] Localization key 'item.deepseek_module.desc.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:15:47] [Log] [Smart Storage Tabs]: Smart Storage Tabs: rk_whisky_walker -> tab 3
+[21:15:48] [Log] [机器升级] [投放] 机器=hypertech_bay 材料=rk_whisky_walker 堆叠=1
+[21:15:53] [Log] [Smart Storage Tabs]: Smart Storage Tabs: gse_w130 -> tab 5
+[21:15:54] [Log] [机器升级] [投放] 机器=storage_bay_gun 材料=gse_w130 堆叠=1
+[21:15:56] [Log] [ContainerWindowScale] Added drag handle to: 多功能收纳仓
+[21:15:56] [Log] [ContainerWindowScale] Restored position: window_layout_v1/9307/be_multi_storage; screen=(628.00, 1240.00); canvas=(x:0.00, y:0.00, width:2560.00, height:1440.00); percent=79.78105
+[21:16:00] [Log] [ContainerWindowScale] Position captured: window_layout_v1/9307/be_multi_storage; normalized=0.2453125,0.8611111; canvas=2560x1440
+[21:16:00] [Log] [机器升级] [松手] 机器=- 材料=bg_pack_rack（没拿到落点机器 lastItem）
+[21:16:03] [Log] [ContainerWindowScale] Added drag handle to: 杂货箱置物架
+[21:16:04] [Log] [ContainerWindowScale] Restored position: window_layout_v1/221026/bg_pack_rack; screen=(-42.00, 952.00); canvas=(x:0.00, y:0.00, width:2560.00, height:1440.00); percent=100
+[21:16:07] [Log] [ProbablyDrinkers] ?????????? 38 ??
+[21:16:07] [Log] [ProbablySmokers] ??????? 5589
+[21:16:07] [Log] [ProbablySmokers] ? 38 ?????????=0 ???=-1 ????=214 ??????=False
+[21:16:07] [Log] [ProbablySmokers] ??????????????
+[21:16:07] [Log] [ProbablySmokers] ??????????ps_permit_3?????
+[21:16:07] [Warning] Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 本模组治安部线已关闭，原版塞尔皮科剧情线恢复。
+[21:16:07] [Log] [Vanilla Overhaul - Gunsmith]: The Patron comes today for piece 2 (circle 1).
+[21:16:07] [Log] [GunsmithExpansion] Security Tactical Officer comes: 我们特警队要添一把步枪。要靠得住，手续要干净。
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 原版小偷进店：BM_RELIABLE=True｜黑市备货倍数=2.5
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已挂上原版小偷的补货窗口（进货倍数加成期间生效）。
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼（已资助）：整批 75 折，补货多跑一趟。
+[21:16:07] [Log] [CSWeaponCase] 第38天安排顾客：荒坂三郎（cswc_agent_cp_g17）。
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 商人已生成：isOfferWholesale=True｜预算=1900｜收货折扣 -60%（原版批发 + 物品 Discount 特征双挂）
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 违禁品高级商人上门：第 38 天｜预算 1900｜第 6 次
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 展示柜灯牌生效 本日计划 2 位赌箱客
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=38 warnDay=0 bossStage=0 shootWarn=0
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[21:16:07] [Warning] Could not find GameItem identifier 'yes' when attempting to create GameItem! Creating dummy GameItem instead...
+[21:16:07] [Warning] [ModHelper] Localization key 'character.wudi.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:16:07] [Log] [VisitorMod] wudi queued on day 38, budget 334
+[21:16:07] [Warning] [ModHelper] Localization key 'character.deepseek.name.2' not found for mod 'SpaceDiner' (current locale or en). Returning the key itself.
+[21:16:07] [Log] [VisitorMod] deepseek queued on day 38, budget 400
+[21:16:07] [Log] [VisitorMod] gemini skip: not a weekly day (day 38, per week 2)
+[21:16:07] [Log] [VisitorMod] chatgpt skip: not a weekly day (day 38, per week 1)
+[21:16:07] [Log] [VisitorMod] DouBao_D skip: day 38 < MinDay 9999
+[21:16:07] [Log] [VisitorMod] grok_d skip: day 38 < MinDay 9999
+[21:16:07] [Log] [VisitorMod] Qwen_D skip: day 38 < MinDay 9999
+[21:16:07] [Log] [VisitorMod] seed_d skip: day 38 < MinDay 9999
+[21:16:07] [Log] [VisitorMod] kimi_d skip: not a weekly day (day 38, per week 1)
+[21:16:07] [Log] [NoahSatchel] Attach dead=False done=False clients=20
+[21:16:07] [Log] [公司增强]: 帕斯泰尔介绍来 1 位下层区顾客
+[21:16:07] [Log] [公司增强]: 街坊互助：今天多来 2 位星际客
+[21:16:07] [Warning] Sprite Value not found for key in Dict: femaleUpper_1
+[21:16:07] [Log] [公司增强]: 立绘 carmicheal_isa_t22 已生成：636x466，来自 carmicheal_isa_n2x.png，多级纹理 1 级
+[21:16:07] [Log] [公司增强]: 伊莎（daily）已排进今天的顾客队列，第 5/28 位
+[21:16:07] [Warning] Sprite Value not found for key in Dict: maleLower_0
+[21:16:07] [Log] [公司增强]: 立绘 pastel_milo_hemingway_t22 已生成：666x488，来自 pastel_milo_hemingway_n2x.png，多级纹理 1 级
+[21:16:07] [Log] [公司增强]: 米洛（daily）已排进今天的顾客队列，第 3/29 位
+[21:16:07] [Warning] Sprite Value not found for key in Dict: maleSecOff_0
+[21:16:07] [Log] [公司增强]: 立绘 meridian_rosen_t22 已生成：634x464，来自 meridian_rosen_n2x.png，多级纹理 1 级
+[21:16:07] [Log] [公司增强]: 罗森（daily）已排进今天的顾客队列，第 4/30 位
+[21:16:07] [Log] [公司增强]: 立绘 davre_doreen_t22 已生成：664x486，来自 davre_doreen_n2x.png，多级纹理 1 级
+[21:16:07] [Log] [公司增强]: 多琳（daily）已排进今天的顾客队列，第 15/31 位
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德使用原版立绘：joe
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
+[21:16:07] [Log] [FenceCaseExpansion] Dialogue selected: lv2 medical|d.
+[21:16:07] [Log] [DeepSpacePawn] Day 38: booked seller dsp_lv2_case_seller_medical at queue position 33.
+[21:16:07] [Warning] Could not find GameItem identifier 'yes' when attempting to create GameItem! Creating dummy GameItem instead...
+[21:16:07] [Log] [FenceCaseExpansion] Dialogue selected: lv3 security|b.
+[21:16:07] [Log] [DeepSpacePawn] Day 38: booked seller dsp_lv3_case_seller_security at queue position 34.
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 原版小偷进店：BM_RELIABLE=True｜黑市备货倍数=2.5
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已挂上原版小偷的补货窗口（进货倍数加成期间生效）。
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 卡特尔战利品：已放入 5 份「化学用品（管制）」。
+[21:16:07] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 卡特尔任务成功：纸条与 5 份化学用品已到，第 45 天接头人来结算。
+[21:16:07] [Log] [PawnshopMod] note created: tier=09 index=03 gift=True rep=200
+[21:16:07] [Log] [BatteryCabinet][DIAG] hook.ensure_upgrades.enter | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=12649 | scene=InventoryScene | t=1
+[21:16:07] [Log] [BatteryCabinet][DIAG] upgrade.ensure.enter | registered=True store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=12649 | scene=InventoryScene | t=1
+[21:16:07] [Log] [BatteryCabinet][DIAG] upgrade.ensure.done | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=12649 | scene=InventoryScene | t=1
+[21:16:07] [Log] [BatteryCabinet][DIAG] scene.ensure.enter | store=True node=True store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=12649 | scene=InventoryScene | t=1
+[21:16:07] [Log] [BatteryCabinet][DIAG] upgrade.ensure.enter | registered=True store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=12649 | scene=InventoryScene | t=1
+[21:16:07] [Log] [BatteryCabinet][DIAG] upgrade.ensure.done | store=yes networkUpgrade=181 hasCabinet=yes(state=2,cost=500,tab=,icon=battery_cabinet:cabinet36,hidden=False) hasAutoReturn=yes(state=1,cost=200,tab=,icon=battery_cabinet:cabinet36_36) unlocked=True autoUnlocked=False | f=12649 | scene=InventoryScene | t=1
+[21:16:07] [Log] [BatteryCabinet][DIAG] scene.ensure.done | ok=True unlocked=True | f=12649 | scene=InventoryScene | t=1
+[21:16:07] [Warning] Destroyed unplaced items: 'gift' x1 (front counter full);
+[21:16:17] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:16:18] [Log] [水培塔] 建塔完成 水培塔#263950 工作区=19x20
+[21:16:19] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:19] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:20] [Log] [BatteryCabinet] 窗口已装配：6 列电池格（初始 3 行）+ 控制面板 + 核心槽
+[21:16:20] [Log] [机器升级] [整组松手] 机器=trashcan 选中=9 命中=0 生效=0
+[21:16:24] [Warning] [DisasterDay] Clearing a leftover bell lock (1) with nobody at the window
+[21:16:27] [Warning] <color=green>ClientFlagDown</color> called at 0, clamping to 0
+[21:16:27] [Warning] Sprite name 'cassette2' in atlas 'Items/items_amenities' was not found. Loading dummy sprite.
+[21:16:27] [Warning] Sprite name 'cassette2' in atlas 'Items/items_amenities' was not found. Loading dummy sprite.
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:27] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:16:27] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:27] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:28] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:28] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:29] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:29] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:30] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:30] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:31] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:16:31] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:16:33] [Log] [ContainerWindowScale] Added drag handle to: 超科技储藏区
+[21:16:36] [Warning] Could not find CombatAbility identifier 'flashbang' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:16:36] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:16:36] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:16:36] [Warning] Could not find CombatAbilityEffect identifier 'molotov_cocktail_burn' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:16:36] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:16:36] [Warning] Could not find CombatAbilityEffect identifier 'molotov_cocktail_burn' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:16:36] [Warning] Could not find CombatAbility identifier 'smoke_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:16:37] [Log] [ContainerWindowScale] Added drag handle to: 超科技储藏区
+[21:16:38] [Log] [ContainerWindowScale] Restored position: window_layout_v1/75241/hypertech_bay; screen=(1997.00, 1231.00); canvas=(x:0.00, y:0.00, width:2560.00, height:1440.00); percent=69.81335
+[21:16:46] [Log] [机器升级] 已构建 dream_cap_xl（占格 3x3，价值 124）
+[21:16:48] [Log] [机器升级] 已构建 fillerweed_xl（占格 2x3，价值 44）
+[21:16:53] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：黄金宾邦｜贴图 48×48｜占格 9 格
+[21:16:53] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：稀有礼帽｜贴图 32×32｜占格 4 格
+[21:16:53] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：布质果实｜贴图 48×48｜占格 9 格
+[21:16:53] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：幸运饼干｜贴图 32×32｜占格 4 格
+[21:16:53] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：红头骨藏品｜贴图 32×32｜占格 4 格
+[21:16:53] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：辰辰压箱底的宝贝｜贴图 32×32｜占格 4 格
+[21:16:53] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：螺类化石｜贴图 32×32｜占格 9 格
+[21:16:54] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_oxy｜目标液体=nomore｜扫描器键=nomore｜写入=1｜体积=2000ml｜扫描器看到：奥克莫吸=2000
+[21:16:54] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_night｜目标液体=nightmare_extract｜扫描器键=nightmare_extract｜写入=1｜体积=2000ml｜扫描器看到：梦魇帽菇萃取液=2000
+[21:16:54] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
+[21:16:54] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 名片立绘：useSpriteFromMod=True｜spritePath=assassin_card｜atlas=upper.blackglove
+[21:16:58] [Warning] [Vanilla Overhaul - Gunsmith]: The game's poster has changed: the Nutrifruit poster item is made from it as it is.
+[21:16:59] [Warning] Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:16:59] [Warning] Could not find GameItem identifier 'wine_bloomberry' when attempting to create GameItem! Creating dummy GameItem instead...
+[21:16:59] [Warning] Could not find GameItem identifier 'wine_gloomberry' when attempting to create GameItem! Creating dummy GameItem instead...
+[21:16:59] [Log] [机器升级] 已构建 nutrifruit_xxl（占格 4x4，价值 128）
+[21:16:59] [Log] [机器升级] 已构建 dream_cap_xl（占格 3x3，价值 124）
+[21:16:59] [Log] [机器升级] 已构建 meal_cap_xl（占格 3x3，价值 108）
+[21:16:59] [Log] [机器升级] 已构建 nightmare_cap_xl（占格 2x3，价值 104）
+[21:16:59] [Log] [机器升级] 已构建 kotton_fiber_xl（占格 3x3，价值 240）
+[21:16:59] [Log] [机器升级] 已构建 coffee_bean_xl（占格 2x2，价值 112）
+[21:16:59] [Log] [机器升级] 已构建 fillerweed_xl（占格 2x3，价值 44）
+[21:16:59] [Log] [机器升级] 已构建 wine_berry_xl（占格 3x3，价值 56）
+[21:16:59] [Log] [机器升级] 已构建 hydroreed_filter_xl（占格 2x3，价值 80）
+[21:16:59] [Log] [Better Merchants]: auto-stock catalog: pooled 1835 of 3515 mod items from 30 mods in 43987 ms; excluded curated 5, unmapped 1003, type-off 1, mod-off 0, records 0, worthless 670, probed 3514, skipped 0
+[21:16:59] [Log] [Better Merchants]: item facts cache: auto-stock: cached 0, probed 3514, rolled 36; first miss: mod hollow.clientdemandhighlight changed
+[21:17:00] [Log] [化学制剂一键批量生产 / Chemical Batch Use]: Output button attached. Mode=Production
+[21:17:01] [Log] [Smart Storage Tabs]: Smart Storage Tabs: ve_zora_pistol -> tab 3
+[21:17:01] [Log] [机器升级] [投放] 机器=storage_bay_gun 材料=ve_zora_pistol 堆叠=1
+[21:17:02] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:02] [Log] [WildeNetwork] master brewer (finish): score 3 -> 5
+[21:17:02] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:02] [Warning] Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:17:02] [Log] [模组堆叠升级] 已给螺丝刀挂上反向拆解委托：#266971
+[21:17:03] [Log] [Pa的全面性能优化包]: [递归熔断] 游戏入口=1870 可达入口=1768 回调=5003 保护入口=5 分支超限=14564 无法读取=24 静态候选=7 枚举受限分量=0 动态补充=0 动态超限=0 无出口后置候选=0
+[21:17:03] [Log] [水瓶打印机增强]: [打印 · BetterBottlePrinter] 打印机窗口已注入 4 个扩展打印按钮：微型 / 水桶 / 循环水箱 / 储水罐（原生三键 小/中/大 在前，微型启用时紧跟其后）。各按钮可在模组设置里独立显隐。
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [水培塔] 建塔完成 水培塔#267224 工作区=19x20
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:05] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:05] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:06] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:06] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:06] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:06] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:06] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:06] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:06] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:06] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:06] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:06] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:06] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:06] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:06] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:06] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:06] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:06] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:06] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:06] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:07] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:07] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:08] [Log] [机器升级] 已构建 dream_cap_xl（占格 3x3，价值 124）
+[21:17:08] [Log] [机器升级] 已构建 nightmare_cap_xl（占格 2x3，价值 104）
+[21:17:08] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:17:08] [Warning] Could not find CombatAbility identifier 'flashbang' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:17:08] [Warning] Could not find CombatAbility identifier 'smoke_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:17:08] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:17:08] [Warning] Could not find CombatAbilityEffect identifier 'molotov_cocktail_burn' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:17:08] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:17:08] [Warning] Could not find CombatAbilityEffect identifier 'molotov_cocktail_burn' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:17:13] [Log] [机器升级] [投放] 机器=hypertech_bay 材料=corp_presence_crate_davre 堆叠=1
+[21:17:16] [Warning] Could not find CombatAbility identifier 'frag_grenade' when attempting to create CombatAbility! Creating dummy CombatAbility instead...
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：stock，应入箱 1，实增 0，源剩余 1（箱内对象 59）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：bipod，应入箱 1，实增 0，源剩余 1（箱内对象 60）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：bipod，应入箱 1，实增 0，源剩余 1（箱内对象 60）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：bipod，应入箱 1，实增 0，源剩余 1（箱内对象 60）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：bipod，应入箱 1，实增 0，源剩余 1（箱内对象 60）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：grip，应入箱 1，实增 0，源剩余 1（箱内对象 61）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：grip，应入箱 1，实增 0，源剩余 1（箱内对象 61）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：grip，应入箱 1，实增 0，源剩余 1（箱内对象 61）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：grip，应入箱 1，实增 0，源剩余 1（箱内对象 61）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：laser2，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：laser2，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：laser2，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：laser2，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：barrel，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：barrel，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：barrel，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：barrel，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：barrel，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：compensator，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：compensator，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：compensator，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：compensator，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：compensator，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：silencer2，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：silencer2，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：silencer2，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：silencer2，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：silencer2，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：rds，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：rds，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：rds，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：rds，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:18] [Warning] [公司增强]: 送货箱数量核验失败：rds，应入箱 1，实增 0，源剩余 1（箱内对象 62）
+[21:17:24] [Log] [机器升级] [松手] 机器=- 材料=corp_presence_crate_meridian（没拿到落点机器 lastItem）
+[21:17:29] [Log] [机器升级] [投放] 机器=hypertech_bay 材料=corp_presence_crate_meridian 堆叠=1
+[21:17:32] [Log] [Smart Storage Tabs]: Smart Storage Tabs: corp_presence_crate_meridian -> tab 1
+[21:17:33] [Log] [机器升级] [投放] 机器=hypertech_bay 材料=corp_presence_crate_meridian 堆叠=1
+[21:17:35] [Log] [公司增强]: 米洛日常到店已登记，下次日常最早第 43 天
+[21:17:37] [Warning] Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:17:37] [Warning] Sprite name 'cassette2' in atlas 'Items/items_amenities' was not found. Loading dummy sprite.
+[21:17:37] [Warning] Sprite name 'cassette2' in atlas 'Items/items_amenities' was not found. Loading dummy sprite.
+[21:17:37] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:37] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:37] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:37] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:37] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:37] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:37] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:37] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:37] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:37] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:37] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:37] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:37] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:37] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:37] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:37] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Warning] [DisasterDay] Clearing a leftover bell lock (1) with nobody at the window
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:38] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:38] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 已构建 hydroreed_filter_xl（占格 2x3，价值 80）
+[21:17:39] [Log] [Better Merchants]: night market index: built 1341 orderable, 27 locked, 9 stores
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:39] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:39] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:40] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:40] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:40] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:40] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:40] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:40] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:40] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:40] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:40] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:40] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:40] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:40] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:40] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:40] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:40] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:17:40] [Log] [WildeNetwork] master brewer (finish): score 2 -> 4
+[21:17:41] [Warning] <color=green>ClientFlagDown</color> called at 0, clamping to 0
+[21:17:41] [Log] [公司增强]: 罗森日常到店已登记，下次日常最早第 43 天
+[21:17:43] [Warning] [DisasterDay] Clearing a leftover bell lock (1) with nobody at the window
+[21:17:46] [Warning] <color=green>ClientFlagDown</color> called at 0, clamping to 0
+[21:17:48] [Log] [公司增强]: 改装盲盒：5 件，目标 723₵，实际 560₵（silencer2、gl、mag_10mm_smg_box、mag_10mm_smg_box、gl）
+[21:17:48] [Log] [公司增强]: 改装盲盒：5 件，目标 734₵，实际 510₵（mag_10mm_smg_box、silencer2、gl、laser2、mag_10mm_smg_box）
+[21:17:48] [Log] [公司增强]: 改装盲盒：4 件，目标 351₵，实际 340₵（mag_10mm_smg_box、barrel、mag_10mm_smg_box、silencer2）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_milk，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_milk，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_milk，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_milk，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_milk，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_milk，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_juice，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_juice，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_juice，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_juice，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_juice，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_juice，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_juice，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_juice，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_juice，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:48] [Warning] [公司增强]: 送货箱数量核验失败：processed_juice，应入箱 1，实增 0，源剩余 1（箱内对象 28）
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：黄金宾邦｜贴图 48×48｜占格 9 格
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：稀有礼帽｜贴图 32×32｜占格 4 格
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：布质果实｜贴图 48×48｜占格 9 格
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：幸运饼干｜贴图 32×32｜占格 4 格
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：红头骨藏品｜贴图 32×32｜占格 4 格
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：辰辰压箱底的宝贝｜贴图 32×32｜占格 4 格
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：螺类化石｜贴图 32×32｜占格 9 格
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_oxy｜目标液体=nomore｜扫描器键=nomore｜写入=1｜体积=2000ml｜扫描器看到：奥克莫吸=2000
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_night｜目标液体=nightmare_extract｜扫描器键=nightmare_extract｜写入=1｜体积=2000ml｜扫描器看到：梦魇帽菇萃取液=2000
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
+[21:17:50] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 名片立绘：useSpriteFromMod=True｜spritePath=assassin_card｜atlas=upper.blackglove
+[21:17:52] [Log] [机器升级] [整组松手] 机器=hypertech_bay 选中=2 命中=0 生效=0
+[21:17:58] [Log] [机器升级] [投放] 机器=hypertech_bay 材料=corp_presence_crate_pastel 堆叠=1
+[21:17:59] [Warning] Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:18:00] [Warning] Could not find GameItem identifier 'wine_bloomberry' when attempting to create GameItem! Creating dummy GameItem instead...
+[21:18:00] [Warning] Could not find GameItem identifier 'wine_gloomberry' when attempting to create GameItem! Creating dummy GameItem instead...
+[21:18:00] [Log] [机器升级] 已构建 nutrifruit_xxl（占格 4x4，价值 128）
+[21:18:00] [Log] [机器升级] 已构建 dream_cap_xl（占格 3x3，价值 124）
+[21:18:00] [Log] [机器升级] 已构建 meal_cap_xl（占格 3x3，价值 108）
+[21:18:00] [Log] [机器升级] 已构建 nightmare_cap_xl（占格 2x3，价值 104）
+[21:18:00] [Log] [机器升级] 已构建 kotton_fiber_xl（占格 3x3，价值 240）
+[21:18:00] [Log] [机器升级] 已构建 coffee_bean_xl（占格 2x2，价值 112）
+[21:18:00] [Log] [机器升级] 已构建 fillerweed_xl（占格 2x3，价值 44）
+[21:18:00] [Log] [机器升级] 已构建 wine_berry_xl（占格 3x3，价值 56）
+[21:18:00] [Log] [机器升级] 已构建 hydroreed_filter_xl（占格 2x3，价值 80）
+[21:18:00] [Log] [VisitorMod] Kimi tape index: checked=3381, eligible=41
+[21:18:01] [Log] [公司增强]: 伊莎日常到店已登记，下次日常最早第 42 天
+[21:18:12] [Log] [机器升级] [松手] 机器=- 材料=sign_medical（没拿到落点机器 lastItem）
+[21:18:17] [Log] [水培塔] 建塔完成 水培塔#270450 工作区=19x20
+[21:18:17] [Log] [机器升级] 已构建 hydroreed_filter_xl（占格 2x3，价值 80）
+[21:18:17] [Warning] Could not find GameItem identifier 'wine_bloomberry' when attempting to create GameItem! Creating dummy GameItem instead...
+[21:18:17] [Warning] Could not find GameItem identifier 'wine_gloomberry' when attempting to create GameItem! Creating dummy GameItem instead...
+[21:18:17] [Log] [机器升级] 已构建 kotton_fiber_xl（占格 3x3，价值 240）
+[21:18:17] [Log] [机器升级] 已构建 meal_cap_xl（占格 3x3，价值 108）
+[21:18:17] [Log] [BatteryCabinet] 窗口已装配：6 列电池格（初始 3 行）+ 控制面板 + 核心槽
+[21:18:17] [Log] [机器升级] 已构建 nightmare_cap_xl（占格 2x3，价值 104）
+[21:18:17] [Log] [机器升级] 已构建 nutrifruit_xxl（占格 4x4，价值 128）
+[21:18:23] [Warning] Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:18:24] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:18:24] [Log] [机器升级] 酒瓶原材料区已扩为 6×3（原 6×2）
+[21:18:32] [Log] [机器升级] 已构建 wine_berry_xl（占格 3x3，价值 56）
+[21:18:34] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_LOWER_LEVEL
+[21:18:34] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_UPPER_LEVEL
+[21:18:34] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_SECURITY
+[21:18:34] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_BLACK_MARKET
+[21:18:34] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_REVOLUTION
+[21:18:34] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：BE_FACTION_OUTER_RING
+[21:18:34] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行命中：rep=50 status字段=有 文本=有人推荐
+[21:18:34] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_SPACE_DINER
+[21:18:34] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_CARTEL
+[21:18:41] [Log] [机器升级] [松手] 机器=- 材料=bg_pack_sign（没拿到落点机器 lastItem）
+[21:18:45] [Log] [机器升级] [投放] 机器=trashcan 材料=sign_medical 堆叠=1
+[21:18:48] [Log] [机器升级] [投放] 机器=trashcan 材料=cert2 堆叠=1
+[21:18:49] [Log] [机器升级] [投放] 机器=trashcan 材料=ps_permit_3 堆叠=1
+[21:18:50] [Log] [机器升级] [投放] 机器=trashcan 材料=sign_ruined_machine 堆叠=1
+[21:18:52] [Log] [机器升级] [投放] 机器=trashcan 材料=gse_sign_gunsmith 堆叠=1
+[21:18:53] [Log] [机器升级] [投放] 机器=trashcan 材料=psd_space_restock_sign 堆叠=1
+[21:18:56] [Log] [机器升级] [投放] 机器=trashcan 材料=cswc_visitor_neon_sign 堆叠=1
+[21:18:57] [Log] [机器升级] [投放] 机器=trashcan 材料=ps_neon_sign 堆叠=1
+[21:18:58] [Log] [机器升级] [投放] 机器=trashcan 材料=gse_cert_repair1 堆叠=1
+[21:19:02] [Log] [机器升级] [投放] 机器=trashcan 材料=corp_presence_sign 堆叠=1
+[21:19:04] [Log] [机器升级] [投放] 机器=trashcan 材料=permit_gun_2 堆叠=1
+[21:19:05] [Log] [机器升级] [投放] 机器=trashcan 材料=permit_gun_3 堆叠=1
+[21:19:07] [Log] [机器升级] [投放] 机器=trashcan 材料=permit_gun_1 堆叠=1
+[21:19:08] [Log] [机器升级] [投放] 机器=trashcan 材料=sign_food 堆叠=1
+[21:19:09] [Log] [机器升级] [投放] 机器=trashcan 材料=sign_material 堆叠=1
+[21:19:10] [Log] [机器升级] [投放] 机器=trashcan 材料=sign_firearm_heavy 堆叠=1
+[21:19:14] [Log] [机器升级] [松手] 机器=- 材料=bg_pack_sign（没拿到落点机器 lastItem）
+[21:19:15] [Log] [机器升级] [投放] 机器=trashcan 材料=sign_firearm 堆叠=1
+[21:19:32] [Log] [机器升级] [松手] 机器=- 材料=bg_pack_rack（没拿到落点机器 lastItem）
+[21:19:54] [Warning] Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
+[21:19:58] [Log] [机器升级] [投放] 机器=dossier 材料=business_permit 堆叠=1
+[21:20:08] [Log] [机器升级] [整组松手] 机器=hypertech_bay 选中=4 命中=0 生效=0
+[21:20:09] [Log] [Smart Storage Tabs]: Smart Storage Tabs: gsx_fries -> tab 5
+[21:20:10] [Log] [机器升级] [投放] 机器=hypertech_bay 材料=gsx_fries 堆叠=1
+[21:20:10] [Log] [公司增强]: 多琳日常到店已登记，下次日常最早第 41 天
+[21:20:12] [Log] [机器升级] [投放] 机器=hypertech_bay 材料=internal_springs 堆叠=1
+[21:20:16] [Log] [机器升级] [投放] 机器=trashcan 材料=diner_whale_phone 堆叠=1
+[21:20:19] [Log] [机器升级] [整组松手] 机器=trashcan 选中=4 命中=0 生效=0
+[21:20:21] [Log] [机器升级] [松手] 机器=- 材料=be_xuxu_mini_storage（没拿到落点机器 lastItem）
+[21:20:22] [Log] [机器升级] [松手] 机器=- 材料=be_xuxu_mini_storage（没拿到落点机器 lastItem）
+[21:20:29] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.51 秒）。
+[21:20:31] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 原版小偷进店：BM_RELIABLE=True｜黑市备货倍数=2.5
+[21:20:31] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已挂上原版小偷的补货窗口（进货倍数加成期间生效）。
+[21:20:31] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 预期买家 杂货箱买家 · 今日已排 2 位　矿工、老太太
+[21:20:50] [Log] Upgrading sprite asset [item_details_bar] to version 1.1.0.
+[21:21:34] [Log] [VisitorMod] rig visitormod_wudi: neutral=True smile=False frown=True hurt=True anger=False fight=False wish=False query=False dislike=False sigh=False cry=False cryw=False crys=False guard=True blink=True
+[21:21:34] [Log] [VisitorMod] rig visitormod_deepseek: neutral=True smile=True frown=True hurt=True anger=True fight=True wish=True query=True dislike=True sigh=True cry=True cryw=True crys=True guard=False blink=True
+[21:21:34] [Log] [VisitorMod] rig visitormod_gemini: neutral=True smile=True frown=True hurt=True anger=False fight=False wish=False query=False dislike=False sigh=False cry=False cryw=False crys=False guard=False blink=True
+[21:21:34] [Log] [VisitorMod] rig visitormod_chatgpt: neutral=True smile=True frown=True hurt=True anger=False fight=False wish=False query=False dislike=False sigh=False cry=False cryw=False crys=False guard=False blink=True
+[21:21:34] [Log] [VisitorMod] rig visitormod_DouBao_D: neutral=True smile=True frown=True hurt=True anger=False fight=False wish=False query=False dislike=False sigh=False cry=False cryw=False crys=False guard=False blink=True
+[21:21:34] [Log] [VisitorMod] rig visitormod_grok_d: neutral=True smile=True frown=True hurt=True anger=False fight=False wish=False query=False dislike=False sigh=False cry=False cryw=False crys=False guard=False blink=True
+[21:21:34] [Log] [VisitorMod] rig visitormod_Qwen_D: neutral=True smile=True frown=True hurt=True anger=False fight=False wish=False query=False dislike=False sigh=False cry=False cryw=False crys=False guard=False blink=True
+[21:21:34] [Log] [VisitorMod] rig visitormod_seed_d: neutral=True smile=True frown=True hurt=True anger=False fight=False wish=False query=False dislike=False sigh=False cry=False cryw=False crys=False guard=False blink=True
+[21:21:34] [Log] [VisitorMod] rig visitormod_kimi_d: neutral=True smile=True frown=True hurt=True anger=False fight=False wish=False query=False dislike=False sigh=False cry=False cryw=False crys=False guard=False blink=True
+[21:21:34] [Log] [VisitorMod] portrait animation ready: 9 rig(s)
+[21:21:38] [Log] [ContainerWindowScale] Added drag handle to: 化学师储藏区
+[21:21:38] [Log] [ContainerWindowScale] Restored position: window_layout_v1/24600/storage_bay_chem; screen=(1179.00, 1436.00); canvas=(x:0.00, y:0.00, width:2560.00, height:1440.00); percent=80.06282
+[21:21:39] [Log] [ContainerWindowScale] Added drag handle to: 枪械师储藏区
+[21:21:39] [Log] [ContainerWindowScale] Restored position: window_layout_v1/55361/storage_bay_gun; screen=(546.00, 897.00); canvas=(x:0.00, y:0.00, width:2560.00, height:1440.00); percent=70.05966
+[21:21:48] [Log] [机器升级] [松手] 机器=- 材料=be_xuxu_mini_storage（没拿到落点机器 lastItem）
+[21:21:51] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 原版小偷进货倍数：2.5 → 4
+[21:21:51] [Warning] Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:21:51] [Warning] Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:21:51] [Warning] Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:21:51] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 柜台上桌：med_box（自有=False 赃物=True）
+[21:21:51] [Log] [GunsmithExpansion] thief brings damaged gse_w015: Wiring=Hidden,Barrel=Hidden,PartWear=Hidden
+[21:21:51] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 原版小偷进货倍数：2.5 → 4
+[21:21:52] [Log] [势力声望扩展 / Faction Reputation Expansion]: [到货] 小偷：nudka, neuroactive_perfume
+[21:21:53] [Log] [ContainerWindowScale] Added drag handle to: xuxu迷你储存区
+[21:21:53] [Log] [ContainerWindowScale] Restored position: window_layout_v1/9153/be_xuxu_mini_storage; screen=(316.00, 815.00); canvas=(x:0.00, y:0.00, width:2560.00, height:1440.00); percent=80.33038
+[21:21:54] [Log] [ContainerWindowScale] Position captured: window_layout_v1/9153/be_xuxu_mini_storage; normalized=0.1234375,0.5659722; canvas=2560x1440
+[21:21:54] [Log] [GunsmithExpansion] Hypertech Storage Bay Expansion is enabled: its screwdriver fallback is kept off this mod's guns in a use that took the place of the game's
+[21:21:54] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=common_medical 堆叠=1
+[21:21:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼进货倍数：2.5 → 4
+[21:21:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼进货倍数：2.5 → 4
+[21:21:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼（已资助）：原版补货跑了两趟。
+[21:21:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼进货倍数：2.5 → 4
+[21:21:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼进货倍数：2.5 → 4
+[21:21:58] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼进货倍数：2.5 → 4
+[21:22:01] [Log] [ContainerWindowScale] Restored position: window_layout_v1/94674/hypertech_bay; screen=(1314.00, 1276.00); canvas=(x:0.00, y:0.00, width:2560.00, height:1440.00); percent=70.15427
+[21:22:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可卖列表诊断：件数=0｜客户=upper.blackglove.broker｜批发=-60｜阵营=FACTION_BLACK_MARKET｜已判定=bgBrokerDiscount
+[21:22:02] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可卖列表诊断：件数=0｜客户=upper.blackglove.broker｜批发=-60｜阵营=FACTION_BLACK_MARKET｜已判定=bgBrokerDiscount
+[21:22:03] [Log] [ContainerWindowScale] Position captured: window_layout_v1/94674/hypertech_bay; normalized=0.5132812,0.8861111; canvas=2560x1440
+[21:22:03] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=bottled_water_premium 堆叠=1
+[21:22:04] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可卖列表诊断：件数=0｜客户=upper.blackglove.broker｜批发=-60｜阵营=FACTION_BLACK_MARKET｜已判定=bgBrokerDiscount
+[21:22:08] [Log] [ContainerWindowScale] Position captured: window_layout_v1/75241/hypertech_bay; normalized=0.7800781,0.8548611; canvas=2560x1440
+[21:22:08] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=bottled_water 堆叠=1
+[21:22:11] [Log] [ContainerWindowScale] Position captured: window_layout_v1/75241/hypertech_bay; normalized=0.7800781,0.8548611; canvas=2560x1440
+[21:22:11] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=bottled_water 堆叠=1
+[21:22:17] [Log] [ContainerWindowScale] Position captured: window_layout_v1/75241/hypertech_bay; normalized=0.7800781,0.8548611; canvas=2560x1440
+[21:22:17] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=visual_probe_20261031_three.06_curry_tofu_bar 堆叠=1
+[21:22:19] [Log] [ContainerWindowScale] Position captured: window_layout_v1/75241/hypertech_bay; normalized=0.7800781,0.8548611; canvas=2560x1440
+[21:22:19] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=processed_cheese 堆叠=1
+[21:22:21] [Log] [ContainerWindowScale] Position captured: window_layout_v1/75241/hypertech_bay; normalized=0.7800781,0.8548611; canvas=2560x1440
+[21:22:22] [Log] [ContainerWindowScale] Position captured: window_layout_v1/75241/hypertech_bay; normalized=0.7800781,0.8548611; canvas=2560x1440
+[21:22:24] [Log] [机器升级] [整组松手] 机器=erweixi.witch_escape.nanoka_hiding 选中=3 命中=0 生效=0
+[21:22:25] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=energy_drink 堆叠=1
+[21:22:27] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=visual_probe_20261031_three.ingredient_orbital_seasoning 堆叠=1
+[21:22:28] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=visual_probe_20261031_three.18_kangtao_matcha 堆叠=1
+[21:22:31] [Log] [ContainerWindowScale] Added drag handle to: 达夫雷送货箱
+[21:22:32] [Log] [ContainerWindowScale] Position captured: window_layout_v1/267291/corp_presence_crate_davre; normalized=0.6996094,0.7944444; canvas=2560x1440
+[21:22:32] [Log] [ContainerWindowScale] Position captured: window_layout_v1/267291/corp_presence_crate_davre; normalized=0.6996094,0.7944444; canvas=2560x1440
+[21:22:35] [Log] [ContainerWindowScale] Position captured: window_layout_v1/75241/hypertech_bay; normalized=0.7800781,0.8548611; canvas=2560x1440
+[21:22:35] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=cup_noodle 堆叠=1
+[21:22:36] [Log] [ContainerWindowScale] Position captured: window_layout_v1/75241/hypertech_bay; normalized=0.7800781,0.8548611; canvas=2560x1440
+[21:22:36] [Log] [机器升级] [投放] 机器=erweixi.witch_escape.nanoka_hiding 材料=processed_meat 堆叠=1
+[21:22:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 原版交易已开启：upper.blackglove.pack.38.0 买家 Miner 预算 1098
+[21:22:59] [Log] [ContainerWindowScale] Position captured: window_layout_v1/221026/bg_pack_rack; normalized=-0.01640625,0.6611111; canvas=2560x1440
+[21:22:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 请求降价 柜台合计 12028 请求 1098
+[21:22:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 上柜 167344 起价 6853 预算 1098
+[21:22:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 布质果实诊断：可卖列表 1 件，其中食物 0 件。
+[21:22:59] [Log] [机器升级] [松手] 机器=- 材料=bg_mixed_box（没拿到落点机器 lastItem）
+[21:22:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 布质果实诊断：可卖列表 1 件，其中食物 0 件。
+[21:22:59] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 布质果实诊断：可卖列表 1 件，其中食物 0 件。
+[21:23:03] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 原版成交 167344 起价 6853 实收 1098 货值 6853 累计 1098 余额 0
+[21:25:07] [StallWatchdog] No frame finished for 5.2 s (frame 60823, scene InventoryScene, focused True, managed heap 2097 MB, working set 0 MB). Last breadcrumbs, oldest first:
+    21:24:28.978 f56567 window untitled
+    21:24:28.988 f56568 window untitled
+    21:24:28.999 f56569 window untitled
+    21:24:29.008 f56570 window untitled
+    21:24:29.020 f56571 window untitled
+    21:24:29.031 f56572 window untitled
+    21:24:29.041 f56573 window untitled
+    21:24:29.052 f56574 window untitled
+    21:24:29.062 f56575 window untitled
+    21:24:29.072 f56576 window untitled
+    21:24:29.083 f56577 window untitled
+    21:24:29.092 f56578 window untitled
+    21:24:29.102 f56579 window untitled
+    21:24:29.111 f56580 window untitled
+    21:24:29.121 f56581 window untitled
+    21:24:29.131 f56582 window untitled
+    21:24:29.140 f56583 window untitled
+    21:24:29.149 f56584 window untitled
+    21:24:29.160 f56585 window untitled
+    21:24:29.170 f56586 window untitled
+    21:24:41.767 f58242 window untitled
+    21:24:41.783 f58243 window untitled
+    21:24:41.792 f58244 window untitled
+    21:24:59.571 f60512 focus True at 2560x1440
+[21:25:37] [StallWatchdog] No frame finished for 35.3 s (frame 60823, scene InventoryScene, focused True, managed heap 1772 MB, working set 0 MB). Last breadcrumbs, oldest first:
+    21:24:28.978 f56567 window untitled
+    21:24:28.988 f56568 window untitled
+    21:24:28.999 f56569 window untitled
+    21:24:29.008 f56570 window untitled
+    21:24:29.020 f56571 window untitled
+    21:24:29.031 f56572 window untitled
+    21:24:29.041 f56573 window untitled
+    21:24:29.052 f56574 window untitled
+    21:24:29.062 f56575 window untitled
+    21:24:29.072 f56576 window untitled
+    21:24:29.083 f56577 window untitled
+    21:24:29.092 f56578 window untitled
+    21:24:29.102 f56579 window untitled
+    21:24:29.111 f56580 window untitled
+    21:24:29.121 f56581 window untitled
+    21:24:29.131 f56582 window untitled
+    21:24:29.140 f56583 window untitled
+    21:24:29.149 f56584 window untitled
+    21:24:29.160 f56585 window untitled
+    21:24:29.170 f56586 window untitled
+    21:24:41.767 f58242 window untitled
+    21:24:41.783 f58243 window untitled
+    21:24:41.792 f58244 window untitled
+    21:24:59.571 f60512 focus True at 2560x1440
+[21:26:07] [StallWatchdog] No frame finished for 65.5 s (frame 60823, scene InventoryScene, focused True, managed heap 1305 MB, working set 0 MB). Last breadcrumbs, oldest first:
+    21:24:28.978 f56567 window untitled
+    21:24:28.988 f56568 window untitled
+    21:24:28.999 f56569 window untitled
+    21:24:29.008 f56570 window untitled
+    21:24:29.020 f56571 window untitled
+    21:24:29.031 f56572 window untitled
+    21:24:29.041 f56573 window untitled
+    21:24:29.052 f56574 window untitled
+    21:24:29.062 f56575 window untitled
+    21:24:29.072 f56576 window untitled
+    21:24:29.083 f56577 window untitled
+    21:24:29.092 f56578 window untitled
+    21:24:29.102 f56579 window untitled
+    21:24:29.111 f56580 window untitled
+    21:24:29.121 f56581 window untitled
+    21:24:29.131 f56582 window untitled
+    21:24:29.140 f56583 window untitled
+    21:24:29.149 f56584 window untitled
+    21:24:29.160 f56585 window untitled
+    21:24:29.170 f56586 window untitled
+    21:24:41.767 f58242 window untitled
+    21:24:41.783 f58243 window untitled
+    21:24:41.792 f58244 window untitled
+    21:24:59.571 f60512 focus True at 2560x1440
+[21:25:02] [Log] [WildeNetwork] disabled, removed 38 upgrade(s)
+[21:25:02] [Log] [Better Merchants]: debug: removed 0 transit test cards
+[21:25:08] [Log] [Pen的移液枪]: disabled
+[21:25:10] [Log] [Item Details / 物品详情]: unsubscribed
+[21:25:10] [Log] [酵母今晚留下来] 补丁已卸载。
+[21:25:12] [Log] [店铺流畅优化 / Store Perf Tuner]: 搅拌机整量注入已生效（10 份拆分 → 1 次）
+[21:25:12] [Log] [店铺流畅优化 / Store Perf Tuner]: 搅拌机整量注入已生效（10 份拆分 → 1 次）
+[21:25:13] [Log] [HypertechStorageBayExpansion] disabled
+[21:25:13] [Log] [水瓶打印机增强]: [打印 · BetterBottlePrinter] 已停用（Harmony 补丁需重启游戏后完全卸载）。
+[21:25:14] [Warning] [Pa的全面性能优化包]: [窗口首开] 未匹配清除高亮查询
+[21:25:14] [Warning] [Pa的全面性能优化包]: [窗口首开] 未匹配清除高亮查询
+[21:25:27] [Log] [店铺流畅优化 / Store Perf Tuner]: 搅拌机整量注入已生效（10 份拆分 → 1 次）
+[21:25:31] [Log] [自动存包格] MOD 停用：存包格里的背包已放回柜台。
+[21:25:31] [Warning] [Pa的全面性能优化包]: [窗口首开] 未匹配清除高亮查询
+[21:25:31] [Log] [酿酒拓展]: Formal foundation disabled; subscriptions and debug actions removed.
+[21:25:37] [Warning] [Pa的全面性能优化包]: [窗口首开] 未匹配清除高亮查询
+[21:25:44] [Log] [水培塔] 已从王尔德的服务摘掉：HYDROPONIC_TOWER
+[21:25:45] [Log] [店铺流畅优化 / Store Perf Tuner]: 读档槽位改写已生效（2 处调用）
+[21:25:45] [Warning] [深空当铺 · 更好的性能优化]: 读档修饰槽位 IL 已变化，跳过该优化: 读档修饰槽位 IL 已变化：期望 2 处，实际 0 处
+[21:25:48] [Log] [店铺流畅优化 / Store Perf Tuner]: 读档槽位改写已生效（2 处调用）
+[21:25:49] [Log] [店铺流畅优化 / Store Perf Tuner]: 搅拌机整量注入已生效（10 份拆分 → 1 次）
+[21:25:50] [Log] [店铺流畅优化 / Store Perf Tuner]: 读档槽位改写已生效（2 处调用）
+[21:25:59] [Log] [DisasterDay] OnDisable
+[21:26:00] [Log] [店铺流畅优化 / Store Perf Tuner]: 搅拌机整量注入已生效（10 份拆分 → 1 次）
+[21:26:01] [Log] [更好的神秘仰慕者和更多新闻]: Disabled.
+[21:26:02] [Log] [店铺流畅优化 / Store Perf Tuner]: disabled
+[21:26:02] [Log] [店铺流畅优化 / Store Perf Tuner]: 搅拌机整量注入已生效（10 份拆分 → 1 次）
+[21:26:02] [Log] [BatteryCabinet][DIAG] disable.enter | inited=True | f=60824 | scene=InventoryScene | t=1
+[21:26:02] [Log] [BatteryCabinet][DIAG] group_patch.release | wasApplied=True | f=60824 | scene=InventoryScene | t=1
+[21:26:02] [Log] [BatteryCabinet] 离店：已清空专属槽静态引用
+[21:26:02] [Log] [BatteryCabinet][DIAG] disable.done | f=60824 | scene=InventoryScene | t=1
+[21:26:02] [Log] [BatteryCabinet][DIAG] shutdown | f=60824 | scene=InventoryScene | t=1
+[21:26:05] [Log] [VisitorMod] disabled
+[21:26:06] [Log] [出门次数+1 / Extra Visits]: Disabled.
+[21:26:08] [Log] [BatteryCabinet][DIAG] ticker.destroy | name=BatteryCabinetTicker | f=60824 | scene=InventoryScene | t=1
