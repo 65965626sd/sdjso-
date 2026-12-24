@@ -11,22 +11,21 @@ Direct3D:
     VRAM:     11944 MB
     Driver:   32.0.16.2140
 Begin MonoManager ReloadAssembly
-- Completed reload, in  0.599 seconds
+- Completed reload, in  0.102 seconds
 <RI> Initializing input.
 <RI> Input initialized.
-dxgi: swapchain SetFullscreenState failed (887a0022).
 <RI> Initialized touch support.
-UnloadTime: 0.866300 ms
+UnloadTime: 0.906500 ms
 [ModTrustList] Cached list issued 2026-11-16T19:03:25Z: 0 blocked, 0 verified
 [ModLoader] 23 mod(s) enabled
 [ModTrustList] Fetched list is not newer than the cached one; nothing to do.
-[ModLoader] Trust list refreshed before loading mods: no newer list (2994 ms)
+[ModLoader] Trust list refreshed before loading mods: no newer list (2151 ms)
 [ModLoader] Found 4 mod folder(s) in D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data\..\Mods
 [ModLoader] Found 32 installed Workshop item(s), 0 still downloading
 [ModLoader] Loading: ZhUpdateSupplement.dll
-Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-0000027A1792A050.dll
-Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-0000027A17BA7130.dll
-[ModSteamGuard] 85 Steam method(s), 6 Process.Start overload(s) and 1 console entry point(s) guarded in 307 ms
+Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-00000256E4CB3030.dll
+Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-00000257B421A170.dll
+[ModSteamGuard] 85 Steam method(s), 6 Process.Start overload(s) and 1 console entry point(s) guarded in 311 ms
 [ModLoader]   Harmony: 0 method(s) patched
 [ZhSupplement] 更新中文补全 v1.0.0 已加载
 [ModLoader]   Initialized: 测试版汉化 v1.0.0 / Beta Chinese Localization v1.0.0
@@ -34,7 +33,7 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ModLoader]   Registered (disabled, Local): 深空当铺:可能是60秒生存 / Probably Stolen: Maybe 60 Seconds Survival v3.0.0
 [ModLoader] Loading: UpperBlackGlove.dll
 [ModLoader]   Harmony: 79 method(s) patched
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 构建 2026-12-24 19:18（违禁品商人版）1.0.1023｜游戏版本 0.46D
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 构建 2026-12-24 19:23（违禁品商人版）1.0.1024｜游戏版本 0.46D
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼的委托已就绪（每周四，第 3 周起）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 扒手的资助已就绪（资助食物窃贼后一周上门）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 藏匿炸药已就绪（第 7 周后随机上门，一周后回来取）。
@@ -45,7 +44,7 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册结局：upper.blackglove.retire（金盆洗手）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已在销赃人开局的“初始拥有”里追加“帮上层区销赃”。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: 上层区黑手套已启用：声望 0 起，第 1 天起奴仆上门。
-[ModLoader]   Initialized: 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion v1.0.1023
+[ModLoader]   Initialized: 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion v1.0.1024
 [ModLoader] Duplicate mod ID 'upper.blackglove' in 'D:\steam\steamapps\workshop\content\4348910\3833407098' (already loaded from 'D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data\..\Mods\xiaozang'), skipping: the local copy wins over the Workshop copy.
 [ModLoader]   Registered (disabled, Workshop): 原版化学扩展 / Vanilla Chemistry Expansion v1.12.0
 [ModLoader] Loading: BetterPerformance.dll
@@ -321,7 +320,7 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ModLoader] [物品生成器] Item Spawner: 8 locale(s), 3536 localization entries loaded
 [[物品生成器] Item Spawner]: [物品生成器] 载入 [物品生成器] Item Spawner
 [ModLoader] audit: game 1.0.2.2, trust list: issued 2026-11-16T19:03:25Z, 0 blocked, 0 blocked Workshop item(s), 138 blocked publisher(s), 2 blocked file(s), 2 blocked author(s), 0 verified, kill switch off
-[ModLoader] audit: upper.blackglove v1.0.1023 source=Local workshop=0 owner=0 running=True trust=Updated caps=none hash=3cfd7efeee56fa9ec60fe8b1007877a758a5c1a8d17e991e8369906798ce208f
+[ModLoader] audit: upper.blackglove v1.0.1024 source=Local workshop=0 owner=0 running=True trust=Updated caps=none hash=2e10f08a41246b98a1bdb3ea56ded6af70a5d612ca3a1dc145f7d47d9cf36fd3
 [ModLoader] audit: dsh.zh_update_supplement v1.0.0 source=Local workshop=0 owner=0 running=True trust=Match caps=none hash=8fe25495a2c49711a038b576a6a1714efb637d48736ebadbc7050526df0640c6
 [ModLoader] audit: shutter_events v1.3.4 source=Workshop workshop=3829019153 owner=76561199237236549 running=True trust=Match caps=none hash=e547d1dcfb9fc70a3d94fdba045e15282b450d2b49d00280fa08fdf42295a3d0
 [ModLoader] audit: enhanced_trade_display vv1.0 source=Workshop workshop=3828924760 owner=76561198929944544 running=True trust=Match caps=none hash=c879ecde1b2902f54ef02117fbc78151b8741ea68cfa60f27e0fd4076384ce2b
@@ -364,11 +363,9 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ZhSupplement] 中文补全：本次写入 8 条（语言 zh）
 [深空当铺 · 更好的性能优化]: 已接管设置面板渲染：滑条数值显示（对所有模组生效）
 [Desk Companions] Display rebound after scene/save load
-dxgi: swapchain SetFullscreenState failed (887a0022).
 [ModTrustList] Fetched list is not newer than the cached one; nothing to do.
-Failed to change display to ExclusiveFullscreen...reverting to FullscreenWindow
 Unloading 6 Unused Serialized files (Serialized files now loaded: 3)
-UnloadTime: 6.134100 ms
+UnloadTime: 5.861300 ms
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：导师笔记 bg_mentor_note
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册违禁品：bg_forged_keycard
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 爱人磁带音频已注册：bg_lover_tape（3144641 采样）
@@ -393,8 +390,8 @@ Invalid sprite entry. Ensure all keys and sprites are assigned.
 Duplicate key detected: retired_farmer. Entry skipped.
 Duplicate key detected: retired_farmer. Entry skipped.
 [多吉倍速] [gs] 场景切换：InventoryScene → 游戏内（倍速生效）
-Unloading 83 unused Assets to reduce memory usage. Loaded Objects now: 26303.
-Total: 9.391600 ms (FindLiveObjects: 0.735900 ms CreateObjectMapping: 0.345700 ms MarkObjects: 7.979200 ms  DeleteObjects: 0.330500 ms)
+Unloading 83 unused Assets to reduce memory usage. Loaded Objects now: 26289.
+Total: 8.238100 ms (FindLiveObjects: 0.743300 ms CreateObjectMapping: 0.304400 ms MarkObjects: 6.811800 ms  DeleteObjects: 0.378100 ms)
 
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 迁移检查：bossStage=0 warnDay=0 shootWarn=0 day=13
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
@@ -443,62 +440,354 @@ Mod sprite 'med_box' from mod 'Items/items_container' not found. Loading dummy s
 [RequestBoard] 字体来源：FontLoader.GetFontByRole(Noto_Sans)
 [RequestBoard] uiFont=NotoSansSC-VariableFont_wght
 [RequestBoard] 面板已挂到 PC 上，字体=NotoSansSC-VariableFont_wght
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：76ms（frame 1628，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：72ms（frame 2532，scene InventoryScene）
 [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 人脉网络注册完成：豁免=True，重掷=True，定义总数=64。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 旧存档重绑名片：给 1 张名片接上双击查看。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 本模组治安部线已关闭，原版塞尔皮科剧情线恢复。
-Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 展示柜灯牌生效 本日计划 0 位赌箱客
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，圣诞老人 今天没敢进门（今天已吓跑 1 个，剩余 5 个）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 展示柜灯牌生效 本日计划 1 位赌箱客
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，杰克逊博士 今天没敢进门（今天已吓跑 1 个，剩余 4 个）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 2 周周六：下层区毒药化学家上门（第 2 次）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=13 warnDay=0 bossStage=0 shootWarn=0
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
 [Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=chiqingsan.BetterPerformance; assembly=BetterPerformance; modId=chiqingsan.BetterPerformance; workshopId=3831227725; prefixes=priority=400 BetterPerformance.Hooks.Fix4Prefix(GameGridInventory,GameItem,Boolean,SlotMarker&,Int64&); frame=; exception=; possible relation only
-[留柜诊断] ③' 上柜(按件) gift_large#-2046352384(x1) -> 成功  front=1件/canTake=T
+[留柜诊断] ③' 上柜(按件) gift_large#32305232(x1) -> 成功  front=1件/canTake=T
 [Xmas] XMAS Eve: estimated total wealth 65545, 3277 to spend, gift 'gift_large'
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：62ms（frame 3662，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 93.7ms（第 4041 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：220ms（frame 4042，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：68ms（frame 4174，scene InventoryScene）
+[多吉倍速] 游戏倍速：面板热键已在游戏「选项 → 按键绑定」里改为 F3。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：359ms（frame 8709，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 81.1ms（第 9666 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：331ms（frame 9667，scene InventoryScene）
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德使用原版立绘：joe
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已排到下一位，本次按真实委托结算。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：78ms（frame 7846，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 81.7ms（第 14771 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：154ms（frame 14772，scene InventoryScene）
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 领取三个普通成品：3/3 已放下。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 84.9ms（第 14050 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：165ms（frame 14051，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 81.2ms（第 17364 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：160ms（frame 17365，scene InventoryScene）
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已排到下一位，本次按真实委托结算。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 80.5ms（第 17986 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：159ms（frame 17987，scene InventoryScene）
-NullReferenceException: Object reference not set to an instance of an object
-  at DialogUIManager.DisplayChoice () [0x000d1] in <9a0cb3933abf4db78770234a4933cd52>:0 
-  at DialogUIManager+<>c__DisplayClass26_0.<ScheduleFlow>b__0 () [0x00014] in <9a0cb3933abf4db78770234a4933cd52>:0 
-  at MetaHelper+<WaitAndDo>d__16.MoveNext () [0x00038] in <9a0cb3933abf4db78770234a4933cd52>:0 
-  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00026] in <806021f955ec43bb97cd1adca41e00da>:0 
-
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已经在柜台或队列里。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：54ms（frame 20065，scene InventoryScene）
-Unloading 4 Unused Serialized files (Serialized files now loaded: 3)
-UnloadTime: 34.022600 ms
-[Smart Inventory Arrange]: Scene menu reset: 
-[多吉倍速] [gs] 场景切换：EmporiumMenu → 主菜单（1x）
-Unloading 956 unused Assets to reduce memory usage. Loaded Objects now: 10987.
-Total: 33.405300 ms (FindLiveObjects: 0.387400 ms CreateObjectMapping: 0.177000 ms MarkObjects: 24.712100 ms  DeleteObjects: 8.128100 ms)
-
-[Desk Companions] Display rebound after scene/save load
+[ProbablyMouseTweaks][SlowGroup] 数量=3 准备=0.0ms 两次补丁之间=58.7ms 批量交互收尾=0.0ms 落点检查=0.0ms 转移=55.2ms 窗口查找=0.0ms 置顶=0.0ms 层级内部=0.0ms 匹配窗口=1 省略置顶=0 跨层或无层级=0 清理=0.6ms 悬停=0.0 高亮=0.0 拖影=0.2 选择=0.4 子调用独占ms[寻位=0.0 移出=0.9 接收=53.1 重量=1.0 刷新=0.0 合堆=0.0]
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：61ms（frame 22303，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德委托] 接受，阶段 13
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 78.5ms（第 36417 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：150ms（frame 36418，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已排到下一位，本次按真实委托结算。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 80.3ms（第 40220 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：149ms（frame 40221，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 领取三个稀有成品：3/3 已放下。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德委托] 接受，阶段 13
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 74.7ms（第 49136 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：145ms（frame 49137，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已排到下一位，本次按真实委托结算。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 领取三个超科技成品：3/3 已放下。
+[多吉倍速] [gs] 倍速面板已构建（±1 + 输入框版，范围 0x~10x，0 = 暂停，ESC 可关）。
+[Appraisal Assistant] Opened kale.appraisal_assistant.wanted
+[Appraisal Assistant] UI geometry kale.appraisal_assistant.wanted screen=2560x1600 canvasScale=1.333333 window=(300.00, 236.00) localScale=(1.00, 1.00, 1.00) titleFont=22
+[留柜诊断] ③' 上柜(按件) stun_baton#312216064(x1) -> 成功  front=1件/canTake=T
+[留柜诊断] ③ 上柜(按 id) stun_baton -> 成功  front=1件/canTake=T
+[留柜诊断] ③' 上柜(按件) flashbang_grenade#779200040(x1) -> 成功  front=2件/canTake=T
+[留柜诊断] ③ 上柜(按 id) flashbang_grenade -> 成功  front=2件/canTake=T
+[留柜诊断] ③' 上柜(按件) smoke_grenade#838562816(x1) -> 成功  front=3件/canTake=T
+[留柜诊断] ③ 上柜(按 id) smoke_grenade -> 成功  front=3件/canTake=T
+[留柜诊断] ③' 上柜(按件) heavy_pistol_ammo#455193168(x1) -> 成功  front=4件/canTake=T
+[留柜诊断] ③ 上柜(按 id) heavy_pistol_ammo -> 成功  front=4件/canTake=T
+[留柜诊断] ③' 上柜(按件) heavy_pistol_ammo#1917975040(x1) -> 成功  front=5件/canTake=T
+[留柜诊断] ③ 上柜(按 id) heavy_pistol_ammo -> 成功  front=5件/canTake=T
+[Appraisal Assistant] Opened kale.appraisal_assistant.augmented
+[Appraisal Assistant] UI geometry kale.appraisal_assistant.augmented screen=2560x1600 canvasScale=1.333333 window=(440.00, 176.00) localScale=(1.00, 1.00, 1.00) titleFont=22
+The character used for Underline is not available in font asset [LcdPhone-wgZ2 SDF].
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册电话对话构造函数：bg_chen_phone
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 打开电话簿：已按名片状态重新登记号码。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 原版交易已开启：upper.blackglove.pack.13.0 买家 Keeper 预算 725
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 上柜 587 起价 450 预算 725
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 原版成交 587 起价 450 实收 450 货值 313 累计 450 余额 275
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家到店（OnArrival），开始摆货。
+[留柜诊断] ③' 上柜(按件) nightmare_dust#714177104(x1) -> 成功  front=1件/canTake=T
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 1 份：TryAddDirectSellingItemToTable=True｜柜台件数=1
+[留柜诊断] ③' 上柜(按件) nightmare_dust#1445568040(x1) -> 成功  front=2件/canTake=T
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 2 份：TryAddDirectSellingItemToTable=True｜柜台件数=2
+[留柜诊断] ③' 上柜(按件) nightmare_dust#-2118008320(x1) -> 成功  front=3件/canTake=T
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 3 份：TryAddDirectSellingItemToTable=True｜柜台件数=3
+[留柜诊断] ③' 上柜(按件) nightmare_dust#-316309424(x1) -> 成功  front=4件/canTake=T
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 4 份：TryAddDirectSellingItemToTable=True｜柜台件数=4
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家的货已摆上前柜台（四格独立）：4 / 4 份。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家的对话结束了，开始摆货。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家摆货：这次上门已经摆过，跳过重复调用。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 13 天｜委托 1｜行动 1｜判定 1｜派遣日 11｜结算日 15
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 13 天｜结算日 15｜赏金 750｜目标 8
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 目标立绘：id 8 → 无（黑色剪影）（替上层区维护监控系统的工程师）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 13 天｜目标 替上层区维护监控系统的工程师｜赏金 750｜结算日 15
+[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：96ms（frame 78742，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 13 天）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 13 天），按 F9 可再打开。
+[更好的交易显示]: [抄价] 夜间报告已写入当日收益。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=18｜state=0｜officerPending=False｜合计罪额=187｜明细=CARD_TRAFFICKING=0;BG_MURDER=187;WEAPON_TRAFFICKING=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：122ms（frame 79659，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
+[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=2
+Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=14 warnDay=0 bossStage=0 shootWarn=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶上门出货（已付 0/3000）。
+[留柜诊断] ③' 上柜(按件) bandage_item#838562816(x1) -> 成功  front=1件/canTake=T
+[留柜诊断] ③ 上柜(按 id) bandage_item -> 成功  front=1件/canTake=T
+[留柜诊断] ③' 上柜(按件) bandage_item#1389398608(x1) -> 成功  front=2件/canTake=T
+[留柜诊断] ③ 上柜(按 id) bandage_item -> 成功  front=2件/canTake=T
+[留柜诊断] ③' 上柜(按件) energy_credit#2120789544(x1) -> 成功  front=3件/canTake=T
+[留柜诊断] ③' 上柜(按件) module_extractor#455193168(x1) -> 成功  front=4件/canTake=T
+[留柜诊断] ③ 上柜(按 id) module_extractor -> 成功  front=4件/canTake=T
+[留柜诊断] ③' 上柜(按件) flux_agent#1917975040(x1) -> 成功  front=5件/canTake=T
+[留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=5件/canTake=T
+[留柜诊断] ③' 上柜(按件) flux_agent#699676712(x1) -> 成功  front=6件/canTake=T
+[留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=6件/canTake=T
+[留柜诊断] ③' 上柜(按件) flux_agent#1431067648(x1) -> 成功  front=7件/canTake=T
+[留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=7件/canTake=T
+[留柜诊断] ③' 上柜(按件) flux_agent#273793104(x1) -> 成功  front=8件/canTake=T
+[留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=8件/canTake=T
+[留柜诊断] ③' 上柜(按件) printer_plastic#1005184040(x1) -> 成功  front=9件/canTake=T
+[留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=9件/canTake=T
+[留柜诊断] ③' 上柜(按件) printer_plastic#1736574976(x1) -> 成功  front=10件/canTake=T
+[留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=10件/canTake=T
+[留柜诊断] ③' 上柜(按件) printer_plastic#-123378096(x1) -> 成功  front=11件/canTake=T
+[留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=11件/canTake=T
+[留柜诊断] ③' 上柜(按件) printer_plastic#608012840(x1) -> 成功  front=12件/canTake=T
+[留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=12件/canTake=T
+[留柜诊断] ③' 上柜(按件) kotton_fabric#1339403776(x1) -> 成功  front=13件/canTake=T
+[留柜诊断] ③ 上柜(按 id) kotton_fabric -> 成功  front=13件/canTake=T
+[留柜诊断] ③' 上柜(按件) large_bottled_water#-35950512(x1) -> 成功  front=14件/canTake=T
+[留柜诊断] ③' 上柜(按件) cassette11d#695440424(x1) -> 成功  front=15件/canTake=T
+[留柜诊断] ③ 上柜(按 id) cassette11d -> 成功  front=15件/canTake=T
+[Xmas] Santa collected donations worth 0 (real value): 1 gift(s), 0 Lower Levels reputation.
+[留柜诊断] ③' 上柜(按件) processed_cheese#1736574976(x1) -> 成功  front=1件/canTake=T
+[留柜诊断] ③ 上柜(按 id) processed_cheese -> 成功  front=1件/canTake=T
+[留柜诊断] ③' 上柜(按件) water_ration_small#-858740144(x1) -> 成功  front=2件/canTake=T
+[留柜诊断] ③ 上柜(按 id) water_ration_small -> 成功  front=2件/canTake=T
+[留柜诊断] ③' 上柜(按件) common_electronic#-127349208(x1) -> 成功  front=3件/canTake=T
+[留柜诊断] ③ 上柜(按 id) common_electronic -> 成功  front=3件/canTake=T
+[留柜诊断] ③' 上柜(按件) wire#604041728(x1) -> 成功  front=4件/canTake=T
+[留柜诊断] ③ 上柜(按 id) wire -> 成功  front=4件/canTake=T
+[留柜诊断] ③' 上柜(按件) toothpaste#-533240752(x1) -> 成功  front=5件/canTake=T
+[留柜诊断] ③ 上柜(按 id) toothpaste -> 成功  front=5件/canTake=T
+[留柜诊断] ③' 上柜(按件) water_pitcher#198150184(x1) -> 成功  front=6件/canTake=T
+[留柜诊断] ③ 上柜(按 id) water_pitcher -> 成功  front=6件/canTake=T
+[留柜诊断] ③' 上柜(按件) common_chemical#929541120(x1) -> 成功  front=7件/canTake=T
+[留柜诊断] ③ 上柜(按 id) common_chemical -> 成功  front=7件/canTake=T
+[留柜诊断] ③' 上柜(按件) system_module_corrupt#-1556063152(x1) -> 成功  front=8件/canTake=T
+[留柜诊断] ③ 上柜(按 id) system_module_corrupt -> 成功  front=8件/canTake=T
+[留柜诊断] ③' 上柜(按件) hemostatic_bandage_item#-824672216(x1) -> 成功  front=9件/canTake=T
+[留柜诊断] ③ 上柜(按 id) hemostatic_bandage_item -> 成功  front=9件/canTake=T
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶交易基准：钱包 82462。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 revolver：估价 240。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 smg：估价 280。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 handmade_pistol：估价 120。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶的货已摆上前柜台：3 把枪。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶交易基准：钱包 82462。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_LOWER_LEVEL
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_UPPER_LEVEL
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_SECURITY
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_BLACK_MARKET
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_REVOLUTION
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行命中：rep=10 status字段=有 文本=小有名气
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 14 天｜委托 1｜行动 1｜判定 1｜派遣日 11｜结算日 15
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 14 天｜结算日 15｜赏金 750｜目标 8
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 14 天｜目标 替上层区维护监控系统的工程师｜赏金 750｜结算日 15
+[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：67ms（frame 97447，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 14 天）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 14 天），按 F9 可再打开。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=21｜state=0｜officerPending=False｜合计罪额=167｜明细=CARD_TRAFFICKING=0;BG_MURDER=167;WEAPON_TRAFFICKING=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：72ms（frame 98512，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 2 条未来日程（往后 14 天）。
+[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=2
+Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
+Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 3 周周一：欠债的房客进店（买水 / 买食物）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 房客进门，柜台上放了一张提示纸条。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=15 warnDay=0 bossStage=0 shootWarn=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 奴仆上门：第 15 天｜来意 结算｜结算日第 15 天｜判定 成功｜警告过 0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 结算读取：判定 成功｜派遣状态 已派｜按成功结算
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第15天 奴仆上门：结算成功并派新单；赏金=1600；目标=18
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上级条件核对：单据模式=0｜点名=-1｜实际执行者=6｜实时模式=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 结算发放：+750 信用点（存档赏金 750，钱包 82450 → 83200）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 结算成功：赏金+750，声望+10（当前 20，阶段 2）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 贫民这一单已登记：王尔德明天会为这事上门。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已登记待处理目标：手无寸铁的贫民；赏金 800；第 22 天结算
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 奴仆对话结束。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.13 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 15 天｜委托 1｜行动 0｜判定 0｜派遣日 0｜结算日 22
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 15 天｜结算日 22｜赏金 800｜目标 18
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 佣兵立绘：maleMerc1
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 目标立绘：id 18 → 无（黑色剪影）（手无寸铁的贫民）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 15 天｜目标 手无寸铁的贫民｜赏金 800｜结算日 22
+[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 照片处理 198x213 用时 7 ms（之后走缓存）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 立绘纹理不可读（未勾 Read/Write），照片效果回退：Texture2D.GetPixels32: texture data is either not readable, corrupted or does not exist. (Texture 'wild')
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：83ms（frame 101147，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 15 天）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 15 天），按 F9 可再打开。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=24｜state=0｜officerPending=False｜合计罪额=147｜明细=CARD_TRAFFICKING=0;BG_MURDER=147;WEAPON_TRAFFICKING=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：68ms（frame 101792，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 1 条未来日程（往后 14 天）。
+[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=2
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人上门开箱（第 16 天，周二，首访）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 友善的同行本次货：物资箱 2 件（第 3 次上门）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 友善的同行上门：第 3 次，带 2 件（物资箱）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 杰克逊博士上门谈测试委托（第 16 天）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 周二：杰克逊博士按「没见到就每周再来」的规则出现。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 房客还没拿到水，第 16 天又来了（第 2 次）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=16 warnDay=0 bossStage=0 shootWarn=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德本人上门。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.16 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: 王尔德给了你三天 第 19 天之前往垃圾场送满 2000 千卡。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.18 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.32 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.47 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.65 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.81 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.13 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.28 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人首访已交谈，标记完成（下次起为返场）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.54 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.72 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.88 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.70 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.85 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.29 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 16 天｜委托 3｜行动 0｜判定 0｜派遣日 0｜结算日 22
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 3）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 16 天｜结算日 22｜赏金 800｜目标 18
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 16 天｜目标 手无寸铁的贫民｜赏金 800｜结算日 22
+[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：67ms（frame 107567，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 16 天）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 3）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 16 天），按 F9 可再打开。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=27｜state=0｜officerPending=False｜合计罪额=127｜明细=CARD_TRAFFICKING=0;BG_MURDER=127;WEAPON_TRAFFICKING=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：64ms（frame 108453，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 1 条未来日程（往后 14 天）。
+[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 商人已生成：isOfferWholesale=True｜预算=550｜收货折扣 -60%（原版批发 + 物品 Discount 特征双挂）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 违禁品高级商人上门：第 17 天｜预算 550｜第 3 次
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 敌对的同行上门（第 3 次），要 1000 信用点。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 房客还没拿到水，第 17 天又来了（第 3 次）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=17 warnDay=0 bossStage=0 shootWarn=0
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶上门出货（已付 0/3000）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 声望到 20，治安官会在第 20 天找上门。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [乔治奥] 生成乔治奥（代送食物）：day=17 food=0/2000 现金=83188
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 农夫1 今天（第 17 天）回访送礼。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 拒交保护费：接下来 3 天客人变少、雇人成功率 -10%。
+[Appraisal Assistant] Opened kale.appraisal_assistant.wanted
+[Appraisal Assistant] UI geometry kale.appraisal_assistant.wanted screen=2560x1600 canvasScale=1.333333 window=(300.00, 236.00) localScale=(1.00, 1.00, 1.00) titleFont=22
+[[物品生成器] Item Spawner]: [物品生成器] 窗口 1600x900, 内容 1584x852, 主体 1560x828, 左栏 1090x828, 右栏 460x828, 网格 1070x764, 9列x7行, 共 701 项
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：68ms（frame 118579，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 名片立绘：useSpriteFromMod=True｜spritePath=assassin_card｜atlas=upper.blackglove
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：辰辰压箱底的宝贝｜贴图 32×32｜占格 4 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：布质果实｜贴图 48×48｜占格 9 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：红头骨藏品｜贴图 32×32｜占格 4 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_night｜目标液体=nightmare_extract｜扫描器键=nightmare_extract｜写入=1｜体积=2000ml｜扫描器看到：梦魇帽菇萃取液=2000
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_oxy｜目标液体=nomore｜扫描器键=nomore｜写入=1｜体积=2000ml｜扫描器看到：奥克莫吸=2000
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：黄金宾邦｜贴图 48×48｜占格 9 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：幸运饼干｜贴图 32×32｜占格 4 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：稀有礼帽｜贴图 32×32｜占格 4 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：螺类化石｜贴图 32×32｜占格 9 格
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_title', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_value_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_value_input', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_stolen_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_title', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_add', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_title', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_value_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_value_input', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_stolen_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_title', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_add', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_title', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_value_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_value_input', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_stolen_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_title', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_add', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_title', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_value_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_value_input', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_stolen_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_title', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real_label', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real', overwriting
+[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_add', overwriting
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可卖列表诊断：件数=1｜客户=upper.blackglove.broker｜批发=-60｜阵营=FACTION_BLACK_MARKET｜已判定=bgBrokerDiscount
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 收货折扣：给 塑性炸药 挂上原版 Discount 特征 -60%，报价 843 → 618
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可卖列表诊断：件数=1｜客户=upper.blackglove.broker｜批发=-60｜阵营=FACTION_BLACK_MARKET｜已判定=bgBrokerDiscount
+[[物品生成器] Item Spawner]: [物品生成器] 生成完成 1/1 件
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可卖列表诊断：件数=1｜客户=upper.blackglove.broker｜批发=-60｜阵营=FACTION_BLACK_MARKET｜已判定=bgBrokerDiscount
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 收货折扣：给 塑性炸药 挂上原版 Discount 特征 -60%，报价 843 → 618
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 收货折扣：给 塑性炸药 挂上原版 Discount 特征 -60%，报价 843 → 618
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：142ms（frame 132548，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：301ms（frame 138783，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：95ms（frame 139356，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：206ms（frame 141734，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 商人验货（成交）：这件对得上 — 塑性炸药
 [更好的交易显示]: [抄价] 更好的交易显示 已停用。
 [化学用品纯净优化 / Pure Chemical Supplies]: 已停用 / Disabled（Harmony 补丁需重启游戏后完全卸载 / Harmony patches stay loaded until the game restarts）。
 [多吉倍速] 多吉倍速：已禁用。
+[CustomUI] Element 'speed_label' has no text component, call ignored
 [QuickScratch] disabled
 [ModLoader] The mod loader object was destroyed; blocks and tripwire hits can no longer stop mods this session.
 Memory Statistics:
 [ALLOC_TEMP_TLS] TLS Allocator
   StackAllocators : 
     [ALLOC_TEMP_MAIN]
-      Peak usage frame count: [2.0 KB-4.0 KB]: 21989 frames, [4.0 KB-8.0 KB]: 2484 frames, [8.0 KB-16.0 KB]: 4 frames, [16.0 KB-32.0 KB]: 9 frames, [32.0 KB-64.0 KB]: 887 frames, [64.0 KB-128.0 KB]: 158 frames, [128.0 KB-256.0 KB]: 6 frames, [2.0 MB-4.0 MB]: 1 frames, [4.0 MB-8.0 MB]: 2 frames
+      Peak usage frame count: [2.0 KB-4.0 KB]: 123034 frames, [4.0 KB-8.0 KB]: 16415 frames, [8.0 KB-16.0 KB]: 92 frames, [16.0 KB-32.0 KB]: 51 frames, [32.0 KB-64.0 KB]: 5411 frames, [64.0 KB-128.0 KB]: 336 frames, [128.0 KB-256.0 KB]: 11 frames, [256.0 KB-0.5 MB]: 1 frames, [0.5 MB-1.0 MB]: 4 frames, [4.0 MB-8.0 MB]: 2 frames
       Initial Block Size 4.0 MB
       Current Block Size 5.3 MB
       Peak Allocated Bytes 5.3 MB
@@ -506,13 +795,13 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 18]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 95.6 KB
       Overflow Count 0
     [ALLOC_TEMP_Loading.PreloadManager]
       Initial Block Size 256.0 KB
       Current Block Size 0.5 MB
-      Peak Allocated Bytes 439.2 KB
-      Overflow Count 141
+      Peak Allocated Bytes 438.9 KB
+      Overflow Count 137
     [ALLOC_TEMP_Background Job.Worker 8]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
@@ -526,12 +815,12 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 16]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 94.6 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 6]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
+      Peak Allocated Bytes 2.0 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 4]
       Initial Block Size 256.0 KB
@@ -543,12 +832,12 @@ Memory Statistics:
       Current Block Size 256.0 KB
       Peak Allocated Bytes 95.8 KB
       Overflow Count 0
-    [ALLOC_TEMP_Job.Worker 17]
+    [ALLOC_TEMP_Job.Worker 14]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
       Peak Allocated Bytes 95.8 KB
       Overflow Count 0
-    [ALLOC_TEMP_Job.Worker 14]
+    [ALLOC_TEMP_Job.Worker 17]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
       Peak Allocated Bytes 95.8 KB
@@ -576,7 +865,7 @@ Memory Statistics:
     [ALLOC_TEMP_Background Job.Worker 5]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 2.0 KB
+      Peak Allocated Bytes 54 B
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 13]
       Initial Block Size 32.0 KB
@@ -591,7 +880,7 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 2]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 95.6 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 3]
       Initial Block Size 32.0 KB
@@ -631,19 +920,19 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 6]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 95.6 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 0]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
       Peak Allocated Bytes 95.8 KB
       Overflow Count 0
-    [ALLOC_TEMP_Job.Worker 21]
+    [ALLOC_TEMP_Job.Worker 26]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 95.6 KB
       Overflow Count 0
-    [ALLOC_TEMP_Job.Worker 26]
+    [ALLOC_TEMP_Job.Worker 21]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
       Peak Allocated Bytes 95.8 KB
@@ -676,7 +965,7 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 13]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 95.6 KB
       Overflow Count 0
     [ALLOC_TEMP_EnlightenWorker] x 16
       Initial Block Size 64.0 KB
@@ -696,7 +985,7 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 28]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 94.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 22]
       Initial Block Size 256.0 KB
@@ -726,7 +1015,7 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 7]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 94.8 KB
+      Peak Allocated Bytes 95.6 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 23]
       Initial Block Size 256.0 KB
@@ -741,7 +1030,7 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 10]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 94.8 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_CloudJob.Worker 0]
       Initial Block Size 32.0 KB
@@ -756,17 +1045,17 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 15]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 95.6 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 12]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 94.5 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 19]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
       Peak Allocated Bytes 95.8 KB
-      Overflow Count 0
-    [ALLOC_TEMP_Job.Worker 12]
-      Initial Block Size 256.0 KB
-      Current Block Size 256.0 KB
-      Peak Allocated Bytes 94.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Loading.AsyncRead]
       Initial Block Size 64.0 KB
@@ -774,28 +1063,28 @@ Memory Statistics:
       Peak Allocated Bytes 267 B
       Overflow Count 0
 [ALLOC_DEFAULT] Dual Thread Allocator
-  Peak main deferred allocation count 12369
+  Peak main deferred allocation count 12358
     [ALLOC_BUCKET]
       Large Block size 4.0 MB
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 188622
-        32B: 23 Subsections = 11776 buckets. Failed count: 353078
-        48B: 29 Subsections = 9898 buckets. Failed count: 205999
-        64B: 130 Subsections = 33280 buckets. Failed count: 4042
-        80B: 36 Subsections = 7372 buckets. Failed count: 173938
-        96B: 12 Subsections = 2048 buckets. Failed count: 22071
-        112B: 6 Subsections = 877 buckets. Failed count: 47662
-        128B: 15 Subsections = 1920 buckets. Failed count: 103762
+        16B: 5 Subsections = 5120 buckets. Failed count: 1605956
+        32B: 23 Subsections = 11776 buckets. Failed count: 2120420
+        48B: 29 Subsections = 9898 buckets. Failed count: 742709
+        64B: 130 Subsections = 33280 buckets. Failed count: 4038
+        80B: 36 Subsections = 7372 buckets. Failed count: 1018098
+        96B: 12 Subsections = 2048 buckets. Failed count: 23112
+        112B: 6 Subsections = 877 buckets. Failed count: 174509
+        128B: 15 Subsections = 1920 buckets. Failed count: 771028
     [ALLOC_DEFAULT_MAIN]
-      Peak usage frame count: [16.0 MB-32.0 MB]: 1949 frames, [32.0 MB-64.0 MB]: 23591 frames
+      Peak usage frame count: [16.0 MB-32.0 MB]: 2530 frames, [32.0 MB-64.0 MB]: 142827 frames
       Requested Block Size 16.0 MB
-      Peak Block count 3
-      Peak Allocated memory 48.6 MB
+      Peak Block count 4
+      Peak Allocated memory 55.0 MB
       Peak Large allocation bytes 12.0 MB
     [ALLOC_DEFAULT_THREAD]
-      Peak usage frame count: [16.0 MB-32.0 MB]: 1626 frames, [32.0 MB-64.0 MB]: 323 frames, [128.0 MB-256.0 MB]: 23591 frames
+      Peak usage frame count: [16.0 MB-32.0 MB]: 2530 frames, [128.0 MB-256.0 MB]: 142827 frames
       Requested Block Size 16.0 MB
       Peak Block count 3
       Peak Allocated memory 180.2 MB
@@ -827,52 +1116,52 @@ Memory Statistics:
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 188622
-        32B: 23 Subsections = 11776 buckets. Failed count: 353078
-        48B: 29 Subsections = 9898 buckets. Failed count: 205999
-        64B: 130 Subsections = 33280 buckets. Failed count: 4042
-        80B: 36 Subsections = 7372 buckets. Failed count: 173938
-        96B: 12 Subsections = 2048 buckets. Failed count: 22071
-        112B: 6 Subsections = 877 buckets. Failed count: 47662
-        128B: 15 Subsections = 1920 buckets. Failed count: 103762
+        16B: 5 Subsections = 5120 buckets. Failed count: 1605956
+        32B: 23 Subsections = 11776 buckets. Failed count: 2120420
+        48B: 29 Subsections = 9898 buckets. Failed count: 742709
+        64B: 130 Subsections = 33280 buckets. Failed count: 4038
+        80B: 36 Subsections = 7372 buckets. Failed count: 1018098
+        96B: 12 Subsections = 2048 buckets. Failed count: 23112
+        112B: 6 Subsections = 877 buckets. Failed count: 174509
+        128B: 15 Subsections = 1920 buckets. Failed count: 771028
     [ALLOC_GFX_MAIN]
-      Peak usage frame count: [8.0 MB-16.0 MB]: 1626 frames, [32.0 MB-64.0 MB]: 13282 frames, [64.0 MB-128.0 MB]: 10632 frames
+      Peak usage frame count: [8.0 MB-16.0 MB]: 2530 frames, [32.0 MB-64.0 MB]: 50978 frames, [64.0 MB-128.0 MB]: 91849 frames
       Requested Block Size 16.0 MB
-      Peak Block count 2
-      Peak Allocated memory 65.6 MB
+      Peak Block count 3
+      Peak Allocated memory 78.7 MB
       Peak Large allocation bytes 42.7 MB
     [ALLOC_GFX_THREAD]
-      Peak usage frame count: [128.0 MB-256.0 MB]: 25540 frames
+      Peak usage frame count: [128.0 MB-256.0 MB]: 145357 frames
       Requested Block Size 16.0 MB
       Peak Block count 5
       Peak Allocated memory 239.2 MB
       Peak Large allocation bytes 160.0 MB
 [ALLOC_CACHEOBJECTS] Dual Thread Allocator
-  Peak main deferred allocation count 113
+  Peak main deferred allocation count 31
     [ALLOC_BUCKET]
       Large Block size 4.0 MB
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 188622
-        32B: 23 Subsections = 11776 buckets. Failed count: 353078
-        48B: 29 Subsections = 9898 buckets. Failed count: 205999
-        64B: 130 Subsections = 33280 buckets. Failed count: 4042
-        80B: 36 Subsections = 7372 buckets. Failed count: 173938
-        96B: 12 Subsections = 2048 buckets. Failed count: 22071
-        112B: 6 Subsections = 877 buckets. Failed count: 47662
-        128B: 15 Subsections = 1920 buckets. Failed count: 103762
+        16B: 5 Subsections = 5120 buckets. Failed count: 1605956
+        32B: 23 Subsections = 11776 buckets. Failed count: 2120420
+        48B: 29 Subsections = 9898 buckets. Failed count: 742709
+        64B: 130 Subsections = 33280 buckets. Failed count: 4038
+        80B: 36 Subsections = 7372 buckets. Failed count: 1018098
+        96B: 12 Subsections = 2048 buckets. Failed count: 23112
+        112B: 6 Subsections = 877 buckets. Failed count: 174509
+        128B: 15 Subsections = 1920 buckets. Failed count: 771028
     [ALLOC_CACHEOBJECTS_MAIN]
-      Peak usage frame count: [4.0 MB-8.0 MB]: 25540 frames
+      Peak usage frame count: [4.0 MB-8.0 MB]: 145357 frames
       Requested Block Size 4.0 MB
       Peak Block count 2
-      Peak Allocated memory 6.8 MB
+      Peak Allocated memory 7.0 MB
       Peak Large allocation bytes 0 B
     [ALLOC_CACHEOBJECTS_THREAD]
-      Peak usage frame count: [64.0 MB-128.0 MB]: 25540 frames
+      Peak usage frame count: [64.0 MB-128.0 MB]: 145357 frames
       Requested Block Size 4.0 MB
       Peak Block count 10
-      Peak Allocated memory 106.6 MB
+      Peak Allocated memory 107.1 MB
       Peak Large allocation bytes 77.4 MB
 [ALLOC_TYPETREE] Dual Thread Allocator
   Peak main deferred allocation count 0
@@ -881,22 +1170,22 @@ Memory Statistics:
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 188622
-        32B: 23 Subsections = 11776 buckets. Failed count: 353078
-        48B: 29 Subsections = 9898 buckets. Failed count: 205999
-        64B: 130 Subsections = 33280 buckets. Failed count: 4042
-        80B: 36 Subsections = 7372 buckets. Failed count: 173938
-        96B: 12 Subsections = 2048 buckets. Failed count: 22071
-        112B: 6 Subsections = 877 buckets. Failed count: 47662
-        128B: 15 Subsections = 1920 buckets. Failed count: 103762
+        16B: 5 Subsections = 5120 buckets. Failed count: 1605956
+        32B: 23 Subsections = 11776 buckets. Failed count: 2120420
+        48B: 29 Subsections = 9898 buckets. Failed count: 742709
+        64B: 130 Subsections = 33280 buckets. Failed count: 4038
+        80B: 36 Subsections = 7372 buckets. Failed count: 1018098
+        96B: 12 Subsections = 2048 buckets. Failed count: 23112
+        112B: 6 Subsections = 877 buckets. Failed count: 174509
+        128B: 15 Subsections = 1920 buckets. Failed count: 771028
     [ALLOC_TYPETREE_MAIN]
-      Peak usage frame count: [16.0 KB-32.0 KB]: 25540 frames
+      Peak usage frame count: [16.0 KB-32.0 KB]: 145357 frames
       Requested Block Size 2.0 MB
       Peak Block count 1
-      Peak Allocated memory 24.0 KB
+      Peak Allocated memory 25.9 KB
       Peak Large allocation bytes 0 B
     [ALLOC_TYPETREE_THREAD]
-      Peak usage frame count: [32.0 KB-64.0 KB]: 25540 frames
+      Peak usage frame count: [32.0 KB-64.0 KB]: 145357 frames
       Requested Block Size 2.0 MB
       Peak Block count 1
       Peak Allocated memory 60.0 KB
