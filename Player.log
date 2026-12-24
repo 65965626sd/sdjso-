@@ -11,21 +11,22 @@ Direct3D:
     VRAM:     11944 MB
     Driver:   32.0.16.2140
 Begin MonoManager ReloadAssembly
-- Completed reload, in  0.098 seconds
+- Completed reload, in  0.599 seconds
 <RI> Initializing input.
 <RI> Input initialized.
+dxgi: swapchain SetFullscreenState failed (887a0022).
 <RI> Initialized touch support.
-UnloadTime: 0.737800 ms
+UnloadTime: 0.866300 ms
 [ModTrustList] Cached list issued 2026-11-16T19:03:25Z: 0 blocked, 0 verified
 [ModLoader] 23 mod(s) enabled
 [ModTrustList] Fetched list is not newer than the cached one; nothing to do.
-[ModLoader] Trust list refreshed before loading mods: no newer list (1956 ms)
+[ModLoader] Trust list refreshed before loading mods: no newer list (2994 ms)
 [ModLoader] Found 4 mod folder(s) in D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data\..\Mods
 [ModLoader] Found 32 installed Workshop item(s), 0 still downloading
 [ModLoader] Loading: ZhUpdateSupplement.dll
-Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-0000028139D95ED0.dll
-Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-0000028139F9DCA0.dll
-[ModSteamGuard] 85 Steam method(s), 6 Process.Start overload(s) and 1 console entry point(s) guarded in 291 ms
+Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-0000027A1792A050.dll
+Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-0000027A17BA7130.dll
+[ModSteamGuard] 85 Steam method(s), 6 Process.Start overload(s) and 1 console entry point(s) guarded in 307 ms
 [ModLoader]   Harmony: 0 method(s) patched
 [ZhSupplement] 更新中文补全 v1.0.0 已加载
 [ModLoader]   Initialized: 测试版汉化 v1.0.0 / Beta Chinese Localization v1.0.0
@@ -33,7 +34,7 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ModLoader]   Registered (disabled, Local): 深空当铺:可能是60秒生存 / Probably Stolen: Maybe 60 Seconds Survival v3.0.0
 [ModLoader] Loading: UpperBlackGlove.dll
 [ModLoader]   Harmony: 79 method(s) patched
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 构建 2026-12-24 19:08（违禁品商人版）1.0.1022｜游戏版本 0.46D
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 构建 2026-12-24 19:18（违禁品商人版）1.0.1023｜游戏版本 0.46D
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼的委托已就绪（每周四，第 3 周起）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 扒手的资助已就绪（资助食物窃贼后一周上门）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 藏匿炸药已就绪（第 7 周后随机上门，一周后回来取）。
@@ -44,7 +45,7 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册结局：upper.blackglove.retire（金盆洗手）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已在销赃人开局的“初始拥有”里追加“帮上层区销赃”。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: 上层区黑手套已启用：声望 0 起，第 1 天起奴仆上门。
-[ModLoader]   Initialized: 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion v1.0.1022
+[ModLoader]   Initialized: 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion v1.0.1023
 [ModLoader] Duplicate mod ID 'upper.blackglove' in 'D:\steam\steamapps\workshop\content\4348910\3833407098' (already loaded from 'D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data\..\Mods\xiaozang'), skipping: the local copy wins over the Workshop copy.
 [ModLoader]   Registered (disabled, Workshop): 原版化学扩展 / Vanilla Chemistry Expansion v1.12.0
 [ModLoader] Loading: BetterPerformance.dll
@@ -320,7 +321,7 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ModLoader] [物品生成器] Item Spawner: 8 locale(s), 3536 localization entries loaded
 [[物品生成器] Item Spawner]: [物品生成器] 载入 [物品生成器] Item Spawner
 [ModLoader] audit: game 1.0.2.2, trust list: issued 2026-11-16T19:03:25Z, 0 blocked, 0 blocked Workshop item(s), 138 blocked publisher(s), 2 blocked file(s), 2 blocked author(s), 0 verified, kill switch off
-[ModLoader] audit: upper.blackglove v1.0.1022 source=Local workshop=0 owner=0 running=True trust=Updated caps=none hash=fa047f5bdbad20e2714e1457b9e974f8c69db2b5621e35e629cc730cb824c3dc
+[ModLoader] audit: upper.blackglove v1.0.1023 source=Local workshop=0 owner=0 running=True trust=Updated caps=none hash=3cfd7efeee56fa9ec60fe8b1007877a758a5c1a8d17e991e8369906798ce208f
 [ModLoader] audit: dsh.zh_update_supplement v1.0.0 source=Local workshop=0 owner=0 running=True trust=Match caps=none hash=8fe25495a2c49711a038b576a6a1714efb637d48736ebadbc7050526df0640c6
 [ModLoader] audit: shutter_events v1.3.4 source=Workshop workshop=3829019153 owner=76561199237236549 running=True trust=Match caps=none hash=e547d1dcfb9fc70a3d94fdba045e15282b450d2b49d00280fa08fdf42295a3d0
 [ModLoader] audit: enhanced_trade_display vv1.0 source=Workshop workshop=3828924760 owner=76561198929944544 running=True trust=Match caps=none hash=c879ecde1b2902f54ef02117fbc78151b8741ea68cfa60f27e0fd4076384ce2b
@@ -363,9 +364,11 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ZhSupplement] 中文补全：本次写入 8 条（语言 zh）
 [深空当铺 · 更好的性能优化]: 已接管设置面板渲染：滑条数值显示（对所有模组生效）
 [Desk Companions] Display rebound after scene/save load
+dxgi: swapchain SetFullscreenState failed (887a0022).
 [ModTrustList] Fetched list is not newer than the cached one; nothing to do.
+Failed to change display to ExclusiveFullscreen...reverting to FullscreenWindow
 Unloading 6 Unused Serialized files (Serialized files now loaded: 3)
-UnloadTime: 6.215600 ms
+UnloadTime: 6.134100 ms
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：导师笔记 bg_mentor_note
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册违禁品：bg_forged_keycard
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 爱人磁带音频已注册：bg_lover_tape（3144641 采样）
@@ -390,8 +393,8 @@ Invalid sprite entry. Ensure all keys and sprites are assigned.
 Duplicate key detected: retired_farmer. Entry skipped.
 Duplicate key detected: retired_farmer. Entry skipped.
 [多吉倍速] [gs] 场景切换：InventoryScene → 游戏内（倍速生效）
-Unloading 83 unused Assets to reduce memory usage. Loaded Objects now: 26289.
-Total: 8.073600 ms (FindLiveObjects: 0.641600 ms CreateObjectMapping: 0.286600 ms MarkObjects: 6.750000 ms  DeleteObjects: 0.395100 ms)
+Unloading 83 unused Assets to reduce memory usage. Loaded Objects now: 26303.
+Total: 9.391600 ms (FindLiveObjects: 0.735900 ms CreateObjectMapping: 0.345700 ms MarkObjects: 7.979200 ms  DeleteObjects: 0.330500 ms)
 
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 迁移检查：bossStage=0 warnDay=0 shootWarn=0 day=13
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
@@ -440,99 +443,62 @@ Mod sprite 'med_box' from mod 'Items/items_container' not found. Loading dummy s
 [RequestBoard] 字体来源：FontLoader.GetFontByRole(Noto_Sans)
 [RequestBoard] uiFont=NotoSansSC-VariableFont_wght
 [RequestBoard] 面板已挂到 PC 上，字体=NotoSansSC-VariableFont_wght
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：68ms（frame 10177，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：76ms（frame 1628，scene InventoryScene）
 [卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 人脉网络注册完成：豁免=True，重掷=True，定义总数=64。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 旧存档重绑名片：给 1 张名片接上双击查看。
-[[物品生成器] Item Spawner]: [物品生成器] 窗口 1600x900, 内容 1584x852, 主体 1560x828, 左栏 1090x828, 右栏 460x828, 网格 1070x764, 9列x7行, 共 701 项
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：120ms（frame 12468，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 名片立绘：useSpriteFromMod=True｜spritePath=assassin_card｜atlas=upper.blackglove
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：辰辰压箱底的宝贝｜贴图 32×32｜占格 4 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：布质果实｜贴图 48×48｜占格 9 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：红头骨藏品｜贴图 32×32｜占格 4 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_night｜目标液体=nightmare_extract｜扫描器键=nightmare_extract｜写入=1｜体积=2000ml｜扫描器看到：梦魇帽菇萃取液=2000
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_oxy｜目标液体=nomore｜扫描器键=nomore｜写入=1｜体积=2000ml｜扫描器看到：奥克莫吸=2000
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：黄金宾邦｜贴图 48×48｜占格 9 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：幸运饼干｜贴图 32×32｜占格 4 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：稀有礼帽｜贴图 32×32｜占格 4 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：螺类化石｜贴图 32×32｜占格 9 格
-Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
-[Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=chiqingsan.BetterPerformance; assembly=BetterPerformance; modId=chiqingsan.BetterPerformance; workshopId=3831227725; prefixes=priority=400 BetterPerformance.Hooks.Fix4Prefix(GameGridInventory,GameItem,Boolean,SlotMarker&,Int64&); frame=; exception=; possible relation only
-[[物品生成器] Item Spawner]: [物品生成器] 生成完成 1/1 件
-[PaperUI] No paper asset catalog in Resources/PaperUI; run Build > Collect Paper UI Assets. Vanilla sprite names will not resolve.
-[PaperUI] No sprite found for key 'notebook_manual' (mod 'upper.blackglove')
-[PaperUI] No sprite found for key 'paper_buttons_close1' (mod 'upper.blackglove')
-[PaperUI] No sprite found for key 'paper_buttons_l_1' (mod 'upper.blackglove')
-[PaperUI] No sprite found for key 'paper_buttons1' (mod 'upper.blackglove')
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 82.3ms（第 41343 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：195ms（frame 41344，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 请开店后再叫王尔德。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 本模组治安部线已关闭，原版塞尔皮科剧情线恢复。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 展示柜灯牌生效 本日计划 1 位赌箱客
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，下层区公民 今天没敢进门（今天已吓跑 1 个，剩余 6 个）。
+Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 展示柜灯牌生效 本日计划 0 位赌箱客
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，圣诞老人 今天没敢进门（今天已吓跑 1 个，剩余 5 个）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 2 周周六：下层区毒药化学家上门（第 2 次）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=13 warnDay=0 bossStage=0 shootWarn=0
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
-[留柜诊断] ③' 上柜(按件) gift_large#1021531216(x1) -> 成功  front=1件/canTake=T
+[Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=chiqingsan.BetterPerformance; assembly=BetterPerformance; modId=chiqingsan.BetterPerformance; workshopId=3831227725; prefixes=priority=400 BetterPerformance.Hooks.Fix4Prefix(GameGridInventory,GameItem,Boolean,SlotMarker&,Int64&); frame=; exception=; possible relation only
+[留柜诊断] ③' 上柜(按件) gift_large#-2046352384(x1) -> 成功  front=1件/canTake=T
 [Xmas] XMAS Eve: estimated total wealth 65545, 3277 to spend, gift 'gift_large'
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：53ms（frame 48249，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 87.6ms（第 50051 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：171ms（frame 50052，scene InventoryScene）
-[Appraisal Assistant] Opened kale.appraisal_assistant.wanted
-[Appraisal Assistant] UI geometry kale.appraisal_assistant.wanted screen=2560x1600 canvasScale=1.333333 window=(300.00, 236.00) localScale=(1.00, 1.00, 1.00) titleFont=22
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：62ms（frame 3662，scene InventoryScene）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 93.7ms（第 4041 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：220ms（frame 4042，scene InventoryScene）
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德使用原版立绘：joe
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已排到下一位，本次按真实委托结算。
-[留柜诊断] ③' 上柜(按件) stun_baton#2122068008(x1) -> 成功  front=1件/canTake=T
-[留柜诊断] ③ 上柜(按 id) stun_baton -> 成功  front=1件/canTake=T
-[留柜诊断] ③' 上柜(按件) flashbang_grenade#297344552(x1) -> 成功  front=2件/canTake=T
-[留柜诊断] ③ 上柜(按 id) flashbang_grenade -> 成功  front=2件/canTake=T
-[留柜诊断] ③' 上柜(按件) smoke_grenade#2036434944(x1) -> 成功  front=3件/canTake=T
-[留柜诊断] ③ 上柜(按 id) smoke_grenade -> 成功  front=3件/canTake=T
-[留柜诊断] ③' 上柜(按件) heavy_pistol_ammo#661027920(x1) -> 成功  front=4件/canTake=T
-[留柜诊断] ③ 上柜(按 id) heavy_pistol_ammo -> 成功  front=4件/canTake=T
-[留柜诊断] ③' 上柜(按件) heavy_pistol_ammo#2123809792(x1) -> 成功  front=5件/canTake=T
-[留柜诊断] ③ 上柜(按 id) heavy_pistol_ammo -> 成功  front=5件/canTake=T
-[多吉倍速] [gs] 倍速面板已构建（±1 + 输入框版，范围 0x~10x，0 = 暂停，ESC 可关）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 86.4ms（第 59665 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：171ms（frame 59666，scene InventoryScene）
-[留柜诊断] ③' 上柜(按件) storage_bay_large#-1642554880(x1) -> 成功  front=1件/canTake=T
-[留柜诊断] ③ 上柜(按 id) storage_bay_large -> 成功  front=1件/canTake=T
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：78ms（frame 7846，scene InventoryScene）
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 领取三个普通成品：3/3 已放下。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 84.9ms（第 14050 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：165ms（frame 14051，scene InventoryScene）
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
-Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
-Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已排到下一位，本次按真实委托结算。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：51ms（frame 68970，scene InventoryScene）
-Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
-Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.16 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.30 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.45 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.43 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.57 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.70 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.85 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.15 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.31 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.15 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.30 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.14 秒）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 80.5ms（第 17986 帧）
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：159ms（frame 17987，scene InventoryScene）
+NullReferenceException: Object reference not set to an instance of an object
+  at DialogUIManager.DisplayChoice () [0x000d1] in <9a0cb3933abf4db78770234a4933cd52>:0 
+  at DialogUIManager+<>c__DisplayClass26_0.<ScheduleFlow>b__0 () [0x00014] in <9a0cb3933abf4db78770234a4933cd52>:0 
+  at MetaHelper+<WaitAndDo>d__16.MoveNext () [0x00038] in <9a0cb3933abf4db78770234a4933cd52>:0 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00026] in <806021f955ec43bb97cd1adca41e00da>:0 
+
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已经在柜台或队列里。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：54ms（frame 20065，scene InventoryScene）
+Unloading 4 Unused Serialized files (Serialized files now loaded: 3)
+UnloadTime: 34.022600 ms
+[Smart Inventory Arrange]: Scene menu reset: 
+[多吉倍速] [gs] 场景切换：EmporiumMenu → 主菜单（1x）
+Unloading 956 unused Assets to reduce memory usage. Loaded Objects now: 10987.
+Total: 33.405300 ms (FindLiveObjects: 0.387400 ms CreateObjectMapping: 0.177000 ms MarkObjects: 24.712100 ms  DeleteObjects: 8.128100 ms)
+
+[Desk Companions] Display rebound after scene/save load
 [更好的交易显示]: [抄价] 更好的交易显示 已停用。
 [化学用品纯净优化 / Pure Chemical Supplies]: 已停用 / Disabled（Harmony 补丁需重启游戏后完全卸载 / Harmony patches stay loaded until the game restarts）。
 [多吉倍速] 多吉倍速：已禁用。
-[CustomUI] Element 'speed_label' has no text component, call ignored
 [QuickScratch] disabled
 [ModLoader] The mod loader object was destroyed; blocks and tripwire hits can no longer stop mods this session.
 Memory Statistics:
 [ALLOC_TEMP_TLS] TLS Allocator
   StackAllocators : 
     [ALLOC_TEMP_MAIN]
-      Peak usage frame count: [2.0 KB-4.0 KB]: 72882 frames, [4.0 KB-8.0 KB]: 5624 frames, [8.0 KB-16.0 KB]: 16 frames, [16.0 KB-32.0 KB]: 7 frames, [32.0 KB-64.0 KB]: 1591 frames, [64.0 KB-128.0 KB]: 138 frames, [128.0 KB-256.0 KB]: 7 frames, [4.0 MB-8.0 MB]: 2 frames
+      Peak usage frame count: [2.0 KB-4.0 KB]: 21989 frames, [4.0 KB-8.0 KB]: 2484 frames, [8.0 KB-16.0 KB]: 4 frames, [16.0 KB-32.0 KB]: 9 frames, [32.0 KB-64.0 KB]: 887 frames, [64.0 KB-128.0 KB]: 158 frames, [128.0 KB-256.0 KB]: 6 frames, [2.0 MB-4.0 MB]: 1 frames, [4.0 MB-8.0 MB]: 2 frames
       Initial Block Size 4.0 MB
       Current Block Size 5.3 MB
       Peak Allocated Bytes 5.3 MB
@@ -540,17 +506,17 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 18]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Loading.PreloadManager]
       Initial Block Size 256.0 KB
       Current Block Size 0.5 MB
-      Peak Allocated Bytes 439.7 KB
-      Overflow Count 148
+      Peak Allocated Bytes 439.2 KB
+      Overflow Count 141
     [ALLOC_TEMP_Background Job.Worker 8]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
+      Peak Allocated Bytes 65 B
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 10]
       Initial Block Size 32.0 KB
@@ -565,32 +531,32 @@ Memory Statistics:
     [ALLOC_TEMP_Background Job.Worker 6]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 2.0 KB
+      Peak Allocated Bytes 54 B
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 4]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 27]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 17]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 14]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 3]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 94.3 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 12]
       Initial Block Size 32.0 KB
@@ -610,7 +576,7 @@ Memory Statistics:
     [ALLOC_TEMP_Background Job.Worker 5]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
+      Peak Allocated Bytes 2.0 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 13]
       Initial Block Size 32.0 KB
@@ -625,7 +591,7 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 2]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 3]
       Initial Block Size 32.0 KB
@@ -640,12 +606,12 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 20]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 11]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 4]
       Initial Block Size 32.0 KB
@@ -660,44 +626,44 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 30]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 6]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 0]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
-      Overflow Count 0
-    [ALLOC_TEMP_Job.Worker 26]
-      Initial Block Size 256.0 KB
-      Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 21]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.3 KB
+      Peak Allocated Bytes 95.8 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 26]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 5]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
-    [ALLOC_TEMP_Background Job.Worker 14]
+    [ALLOC_TEMP_Background Job.Worker 9]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 65 B
+      Peak Allocated Bytes 54 B
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 25]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
-    [ALLOC_TEMP_Background Job.Worker 9]
+    [ALLOC_TEMP_Background Job.Worker 14]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
       Peak Allocated Bytes 65 B
@@ -705,12 +671,12 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 29]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 13]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_EnlightenWorker] x 16
       Initial Block Size 64.0 KB
@@ -730,12 +696,12 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 28]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 22]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_UnityGfxDeviceWorker]
       Initial Block Size 256.0 KB
@@ -750,57 +716,57 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 9]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 8]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 7]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 94.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 23]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.3 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 1]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 10]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 94.8 KB
       Overflow Count 0
     [ALLOC_TEMP_CloudJob.Worker 0]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
       Peak Allocated Bytes 3.1 KB
       Overflow Count 0
-    [ALLOC_TEMP_Job.Worker 15]
-      Initial Block Size 256.0 KB
-      Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
-      Overflow Count 0
     [ALLOC_TEMP_Job.Worker 24]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 15]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 19]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 95.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 12]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 97.1 KB
+      Peak Allocated Bytes 94.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Loading.AsyncRead]
       Initial Block Size 64.0 KB
@@ -808,28 +774,28 @@ Memory Statistics:
       Peak Allocated Bytes 267 B
       Overflow Count 0
 [ALLOC_DEFAULT] Dual Thread Allocator
-  Peak main deferred allocation count 16573
+  Peak main deferred allocation count 12369
     [ALLOC_BUCKET]
       Large Block size 4.0 MB
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 508828
-        32B: 23 Subsections = 11776 buckets. Failed count: 1175596
-        48B: 29 Subsections = 9898 buckets. Failed count: 886269
-        64B: 130 Subsections = 33280 buckets. Failed count: 4032
-        80B: 36 Subsections = 7372 buckets. Failed count: 412907
-        96B: 12 Subsections = 2048 buckets. Failed count: 22176
-        112B: 6 Subsections = 877 buckets. Failed count: 69274
-        128B: 15 Subsections = 1920 buckets. Failed count: 408152
+        16B: 5 Subsections = 5120 buckets. Failed count: 188622
+        32B: 23 Subsections = 11776 buckets. Failed count: 353078
+        48B: 29 Subsections = 9898 buckets. Failed count: 205999
+        64B: 130 Subsections = 33280 buckets. Failed count: 4042
+        80B: 36 Subsections = 7372 buckets. Failed count: 173938
+        96B: 12 Subsections = 2048 buckets. Failed count: 22071
+        112B: 6 Subsections = 877 buckets. Failed count: 47662
+        128B: 15 Subsections = 1920 buckets. Failed count: 103762
     [ALLOC_DEFAULT_MAIN]
-      Peak usage frame count: [16.0 MB-32.0 MB]: 10175 frames, [32.0 MB-64.0 MB]: 70092 frames
+      Peak usage frame count: [16.0 MB-32.0 MB]: 1949 frames, [32.0 MB-64.0 MB]: 23591 frames
       Requested Block Size 16.0 MB
       Peak Block count 3
-      Peak Allocated memory 52.7 MB
+      Peak Allocated memory 48.6 MB
       Peak Large allocation bytes 12.0 MB
     [ALLOC_DEFAULT_THREAD]
-      Peak usage frame count: [16.0 MB-32.0 MB]: 10175 frames, [128.0 MB-256.0 MB]: 70092 frames
+      Peak usage frame count: [16.0 MB-32.0 MB]: 1626 frames, [32.0 MB-64.0 MB]: 323 frames, [128.0 MB-256.0 MB]: 23591 frames
       Requested Block Size 16.0 MB
       Peak Block count 3
       Peak Allocated memory 180.2 MB
@@ -861,52 +827,52 @@ Memory Statistics:
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 508828
-        32B: 23 Subsections = 11776 buckets. Failed count: 1175596
-        48B: 29 Subsections = 9898 buckets. Failed count: 886269
-        64B: 130 Subsections = 33280 buckets. Failed count: 4032
-        80B: 36 Subsections = 7372 buckets. Failed count: 412907
-        96B: 12 Subsections = 2048 buckets. Failed count: 22176
-        112B: 6 Subsections = 877 buckets. Failed count: 69274
-        128B: 15 Subsections = 1920 buckets. Failed count: 408152
+        16B: 5 Subsections = 5120 buckets. Failed count: 188622
+        32B: 23 Subsections = 11776 buckets. Failed count: 353078
+        48B: 29 Subsections = 9898 buckets. Failed count: 205999
+        64B: 130 Subsections = 33280 buckets. Failed count: 4042
+        80B: 36 Subsections = 7372 buckets. Failed count: 173938
+        96B: 12 Subsections = 2048 buckets. Failed count: 22071
+        112B: 6 Subsections = 877 buckets. Failed count: 47662
+        128B: 15 Subsections = 1920 buckets. Failed count: 103762
     [ALLOC_GFX_MAIN]
-      Peak usage frame count: [8.0 MB-16.0 MB]: 10175 frames, [32.0 MB-64.0 MB]: 2292 frames, [64.0 MB-128.0 MB]: 67800 frames
+      Peak usage frame count: [8.0 MB-16.0 MB]: 1626 frames, [32.0 MB-64.0 MB]: 13282 frames, [64.0 MB-128.0 MB]: 10632 frames
       Requested Block Size 16.0 MB
-      Peak Block count 3
-      Peak Allocated memory 76.6 MB
+      Peak Block count 2
+      Peak Allocated memory 65.6 MB
       Peak Large allocation bytes 42.7 MB
     [ALLOC_GFX_THREAD]
-      Peak usage frame count: [128.0 MB-256.0 MB]: 80267 frames
+      Peak usage frame count: [128.0 MB-256.0 MB]: 25540 frames
       Requested Block Size 16.0 MB
       Peak Block count 5
       Peak Allocated memory 239.2 MB
       Peak Large allocation bytes 160.0 MB
 [ALLOC_CACHEOBJECTS] Dual Thread Allocator
-  Peak main deferred allocation count 31
+  Peak main deferred allocation count 113
     [ALLOC_BUCKET]
       Large Block size 4.0 MB
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 508828
-        32B: 23 Subsections = 11776 buckets. Failed count: 1175596
-        48B: 29 Subsections = 9898 buckets. Failed count: 886269
-        64B: 130 Subsections = 33280 buckets. Failed count: 4032
-        80B: 36 Subsections = 7372 buckets. Failed count: 412907
-        96B: 12 Subsections = 2048 buckets. Failed count: 22176
-        112B: 6 Subsections = 877 buckets. Failed count: 69274
-        128B: 15 Subsections = 1920 buckets. Failed count: 408152
+        16B: 5 Subsections = 5120 buckets. Failed count: 188622
+        32B: 23 Subsections = 11776 buckets. Failed count: 353078
+        48B: 29 Subsections = 9898 buckets. Failed count: 205999
+        64B: 130 Subsections = 33280 buckets. Failed count: 4042
+        80B: 36 Subsections = 7372 buckets. Failed count: 173938
+        96B: 12 Subsections = 2048 buckets. Failed count: 22071
+        112B: 6 Subsections = 877 buckets. Failed count: 47662
+        128B: 15 Subsections = 1920 buckets. Failed count: 103762
     [ALLOC_CACHEOBJECTS_MAIN]
-      Peak usage frame count: [4.0 MB-8.0 MB]: 80267 frames
+      Peak usage frame count: [4.0 MB-8.0 MB]: 25540 frames
       Requested Block Size 4.0 MB
       Peak Block count 2
-      Peak Allocated memory 6.9 MB
+      Peak Allocated memory 6.8 MB
       Peak Large allocation bytes 0 B
     [ALLOC_CACHEOBJECTS_THREAD]
-      Peak usage frame count: [64.0 MB-128.0 MB]: 80267 frames
+      Peak usage frame count: [64.0 MB-128.0 MB]: 25540 frames
       Requested Block Size 4.0 MB
       Peak Block count 10
-      Peak Allocated memory 108.4 MB
+      Peak Allocated memory 106.6 MB
       Peak Large allocation bytes 77.4 MB
 [ALLOC_TYPETREE] Dual Thread Allocator
   Peak main deferred allocation count 0
@@ -915,22 +881,22 @@ Memory Statistics:
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 508828
-        32B: 23 Subsections = 11776 buckets. Failed count: 1175596
-        48B: 29 Subsections = 9898 buckets. Failed count: 886269
-        64B: 130 Subsections = 33280 buckets. Failed count: 4032
-        80B: 36 Subsections = 7372 buckets. Failed count: 412907
-        96B: 12 Subsections = 2048 buckets. Failed count: 22176
-        112B: 6 Subsections = 877 buckets. Failed count: 69274
-        128B: 15 Subsections = 1920 buckets. Failed count: 408152
+        16B: 5 Subsections = 5120 buckets. Failed count: 188622
+        32B: 23 Subsections = 11776 buckets. Failed count: 353078
+        48B: 29 Subsections = 9898 buckets. Failed count: 205999
+        64B: 130 Subsections = 33280 buckets. Failed count: 4042
+        80B: 36 Subsections = 7372 buckets. Failed count: 173938
+        96B: 12 Subsections = 2048 buckets. Failed count: 22071
+        112B: 6 Subsections = 877 buckets. Failed count: 47662
+        128B: 15 Subsections = 1920 buckets. Failed count: 103762
     [ALLOC_TYPETREE_MAIN]
-      Peak usage frame count: [16.0 KB-32.0 KB]: 80267 frames
+      Peak usage frame count: [16.0 KB-32.0 KB]: 25540 frames
       Requested Block Size 2.0 MB
       Peak Block count 1
-      Peak Allocated memory 25.9 KB
+      Peak Allocated memory 24.0 KB
       Peak Large allocation bytes 0 B
     [ALLOC_TYPETREE_THREAD]
-      Peak usage frame count: [32.0 KB-64.0 KB]: 80267 frames
+      Peak usage frame count: [32.0 KB-64.0 KB]: 25540 frames
       Requested Block Size 2.0 MB
       Peak Block count 1
       Peak Allocated memory 60.0 KB
