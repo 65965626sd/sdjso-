@@ -1,0 +1,100 @@
+[21:57:46] [StallWatchdog] No frame finished for 5.2 s (frame 864, scene InventoryScene, focused True, managed heap 145 MB, working set 0 MB). Last breadcrumbs, oldest first:
+    21:57:25.651 f0 focus True at 2560x1600
+    21:57:25.740 f0 display apply 2560x1600 ExclusiveFullScreen
+    21:57:29.547 f178 customui new_game_specialization
+    21:57:40.282 f822 customui new_game_difficulty
+    21:57:42.840 f864 scene InventoryScene
+    21:57:42.865 f864 window untitled
+    21:57:42.868 f864 window untitled
+    21:57:42.869 f864 window untitled
+    21:57:42.871 f864 window untitled
+    21:57:42.873 f864 window untitled
+    21:57:42.874 f864 window untitled
+    21:57:42.875 f864 window untitled
+    21:57:42.876 f864 window untitled
+    21:57:42.877 f864 window untitled
+    21:57:42.878 f864 window untitled
+    21:57:43.497 f864 customui negotiation_tablet
+    21:57:43.518 f864 customui end_of_day_tablet
+    21:57:43.582 f864 customui bargain_panel
+[21:57:46] [StallWatchdog] Main thread resumed after 5.8 s
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：导师笔记 bg_mentor_note
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册违禁品：bg_forged_keycard
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 爱人磁带音频已注册：bg_lover_tape（3144641 采样）
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：刺客名片 bg_assassin_card
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：同行的名片 bg_peer_card
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：帕斯泰尔名片 bg_pasteur_card
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：补给箱 / 空白名片 / 数独纸条
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：bg_forged_deed
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：辰辰的名片 bg_chen_card（收藏品由 Contraband 注册）
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册珍珠物品：诅咒珍珠 / 金色珍珠
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册血滴物品：燃烧之血 / 黑暗之血
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册剑类物品：石中剑 / 玉之剑
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册星辰物品：黑星 / 白星
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册赌博筹码物品：赌博筹码 / 质变后的赌博筹码
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册王尔德奖杯物品：完好的奖杯 / 很多裂缝的奖杯 / 布满裂缝的奖杯
+[21:57:42] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[21:57:42] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[21:57:42] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[21:57:42] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[21:57:42] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[21:57:42] [Warning] Invalid sprite entry. Ensure all keys and sprites are assigned.
+[21:57:42] [Warning] Duplicate key detected: retired_farmer. Entry skipped.
+[21:57:42] [Warning] Duplicate key detected: retired_farmer. Entry skipped.
+[21:57:42] [Log] [多吉倍速] [gs] 场景切换：InventoryScene → 游戏内（倍速生效）
+[21:57:42] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 新开局不是销赃人（scenario=probablystolen.survival60.evicted），不建黑手套线。
+[21:57:42] [Log] [Appraisal Assistant] Save load observed; waiting for UI readiness.
+[21:57:43] [Log] [Smart Inventory Arrange]: Smart menu injected: nativeRows=5, nativeRowsRetained=5, smartRows=2, modsOnly=False.
+[21:57:43] [Warning] [TabletUI] Measuring '声望倍率' under an inactive parent (Footer): the width will be wrong. Activate the host before building into it.
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [首错诊断] 已关闭，跳过挂接（可在设置中打开）
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [优化] 视觉与机器结算优化已挂接 5 项
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [优化] 查询优化已挂接 1 项
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [优化] 容器修复优化已挂接 2 项
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [优化] 压片校验优化已挂接 4 项
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [优化] 纸条四次写入已局部优化；不挂接公共 ModifyTag
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [优化] 化学反馈检测缓存已挂接 7 项
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [兼容] 库存列表 getter 已被其他补丁修改，跳过局部读取优化
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [优化] 售出库存尾部清理加速已挂接
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [优化] 批量操作台面/售出库存视觉刷新合并已挂接
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [计时] 临时计时诊断已挂接 13 项
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [优化] 批量形状校验合并已挂接 2 项
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: [优化] 售出库存视觉跳过已挂接 2 项
+[21:57:43] [Log] [深空当铺 · 更好的性能优化]: 补丁安装完成：成功 9 个，失败/缺失 0 个
+[21:57:43] [Log] [Desk Companions] Display rebound after scene/save load
+[21:57:43] [Warning] [PaperUI] No paper asset catalog in Resources/PaperUI; run Build > Collect Paper UI Assets. Vanilla sprite names will not resolve.
+[21:57:43] [Warning] Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：黄金宾邦｜贴图 48×48｜占格 9 格
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：稀有礼帽｜贴图 32×32｜占格 4 格
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：布质果实｜贴图 48×48｜占格 9 格
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：幸运饼干｜贴图 32×32｜占格 4 格
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：红头骨藏品｜贴图 32×32｜占格 4 格
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：辰辰压箱底的宝贝｜贴图 32×32｜占格 4 格
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：螺类化石｜贴图 32×32｜占格 9 格
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_oxy｜目标液体=nomore｜扫描器键=nomore｜写入=1｜体积=2000ml｜扫描器看到：奥克莫吸=2000
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_night｜目标液体=nightmare_extract｜扫描器键=nightmare_extract｜写入=1｜体积=2000ml｜扫描器看到：梦魇帽菇萃取液=2000
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
+[21:57:45] [Log] [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 名片立绘：useSpriteFromMod=True｜spritePath=assassin_card｜atlas=upper.blackglove
+[21:57:46] [Warning] [StallWatchdog] Main thread resumed after 5.8 s
+[21:57:46] [Warning] [Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=chiqingsan.BetterPerformance; assembly=BetterPerformance; modId=chiqingsan.BetterPerformance; workshopId=3831227725; prefixes=priority=400 BetterPerformance.Hooks.Fix4Prefix(GameGridInventory,GameItem,Boolean,SlotMarker&,Int64&); frame=; exception=; possible relation only
+[21:57:47] [Error] [DangpuPlus]: BayPages.Refresh: NullReferenceException: 
+    at (wrapper managed-to-native) UnityEngine.Component.get_gameObject(UnityEngine.Component)
+    at PixelWindow.IsVisible () [0x00006] in <9a0cb3933abf4db78770234a4933cd52>:0
+    at DangpuPlus.Features.BayPages.Refresh (DangpuPlus.Features.BayPages+Entry e) [0x00007] in <a3d522b6f9a0412a891840200fd93570>:0
+
+[21:57:47] [Log] [RequestBoard] 字体来源：FontLoader.GetFontByRole(Noto_Sans)
+[21:57:47] [Log] [RequestBoard] uiFont=NotoSansSC-VariableFont_wght
+[21:57:47] [Log] [RequestBoard] 面板已挂到 PC 上，字体=NotoSansSC-VariableFont_wght
+[21:57:53] [Log] [留柜诊断] ③' 上柜(按件) tutorial_page#1026727464(x1) -> 成功  front=2件/canTake=T
+[21:57:53] [Log] [留柜诊断] ③' 上柜(按件) tutorial_page#1758118400(x1) -> 成功  front=3件/canTake=T
+[21:57:53] [Log] [留柜诊断] ③' 上柜(按件) tutorial_page#468529192(x1) -> 成功  front=4件/canTake=T
+[21:57:53] [Log] [留柜诊断] ③' 上柜(按件) tutorial_page#-938135984(x1) -> 成功  front=5件/canTake=T
+[21:57:53] [Log] [留柜诊断] ③' 上柜(按件) tutorial_page#-206745048(x1) -> 成功  front=6件/canTake=T
+[21:57:53] [Log] [留柜诊断] ③' 上柜(按件) nightrun.headscarf#524645888(x1) -> 成功  front=7件/canTake=T
+[21:57:53] [Log] [留柜诊断] ③' 上柜(按件) nightrun.wilde_guarantee#-1896751536(x1) -> 成功  front=8件/canTake=T
+[21:57:53] [Log] [留柜诊断] ③' 上柜(按件) nightrun.notice_book#-1165360600(x1) -> 成功  front=9件/canTake=T
+[21:58:15] [Log] [更好的交易显示]: [抄价] 更好的交易显示 已停用。
+[21:58:15] [Log] [化学用品纯净优化 / Pure Chemical Supplies]: 已停用 / Disabled（Harmony 补丁需重启游戏后完全卸载 / Harmony patches stay loaded until the game restarts）。
+[21:58:16] [Log] [多吉倍速] 多吉倍速：已禁用。
+[21:58:17] [Log] [QuickScratch] disabled
+[21:58:17] [Error] [ModLoader] The mod loader object was destroyed; blocks and tripwire hits can no longer stop mods this session.
+

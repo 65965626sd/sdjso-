@@ -11,29 +11,32 @@ Direct3D:
     VRAM:     11944 MB
     Driver:   32.0.16.2140
 Begin MonoManager ReloadAssembly
-- Completed reload, in  0.102 seconds
+- Completed reload, in  0.099 seconds
 <RI> Initializing input.
 <RI> Input initialized.
 <RI> Initialized touch support.
-UnloadTime: 0.906500 ms
+UnloadTime: 0.527000 ms
 [ModTrustList] Cached list issued 2026-11-16T19:03:25Z: 0 blocked, 0 verified
-[ModLoader] 23 mod(s) enabled
+[ModLoader] 26 mod(s) enabled
 [ModTrustList] Fetched list is not newer than the cached one; nothing to do.
-[ModLoader] Trust list refreshed before loading mods: no newer list (2151 ms)
-[ModLoader] Found 4 mod folder(s) in D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data\..\Mods
-[ModLoader] Found 32 installed Workshop item(s), 0 still downloading
+[ModLoader] Trust list refreshed before loading mods: no newer list (3481 ms)
+[ModLoader] Found 5 mod folder(s) in D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data\..\Mods
+[ModLoader] Found 33 installed Workshop item(s), 0 still downloading
 [ModLoader] Loading: ZhUpdateSupplement.dll
-Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-00000256E4CB3030.dll
-Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-00000257B421A170.dll
-[ModSteamGuard] 85 Steam method(s), 6 Process.Start overload(s) and 1 console entry point(s) guarded in 311 ms
+Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-0000022DB1B210A0.dll
+Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-0000022DB1EBB0A0.dll
+[ModSteamGuard] 85 Steam method(s), 6 Process.Start overload(s) and 1 console entry point(s) guarded in 301 ms
 [ModLoader]   Harmony: 0 method(s) patched
 [ZhSupplement] 更新中文补全 v1.0.0 已加载
 [ModLoader]   Initialized: 测试版汉化 v1.0.0 / Beta Chinese Localization v1.0.0
 [ModLoader]   Registered (disabled, Local): 更大的废料机器输入格 / Bigger Scrap Machine Input v1.0.6
 [ModLoader]   Registered (disabled, Local): 深空当铺:可能是60秒生存 / Probably Stolen: Maybe 60 Seconds Survival v3.0.0
+[ModLoader] Loading: Survival60.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[ModLoader]   Initialized: 深空当铺：可能是60秒生存 v0.1.4
 [ModLoader] Loading: UpperBlackGlove.dll
-[ModLoader]   Harmony: 79 method(s) patched
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 构建 2026-12-24 19:23（违禁品商人版）1.0.1024｜游戏版本 0.46D
+[ModLoader]   Harmony: 85 method(s) patched
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 构建 2026-12-26 21:57（违禁品商人版）1.0.1037｜游戏版本 0.46D
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼的委托已就绪（每周四，第 3 周起）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 扒手的资助已就绪（资助食物窃贼后一周上门）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 藏匿炸药已就绪（第 7 周后随机上门，一周后回来取）。
@@ -44,14 +47,17 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册结局：upper.blackglove.retire（金盆洗手）。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已在销赃人开局的“初始拥有”里追加“帮上层区销赃”。
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: 上层区黑手套已启用：声望 0 起，第 1 天起奴仆上门。
-[ModLoader]   Initialized: 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion v1.0.1024
+[ModLoader]   Initialized: 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion v1.0.1037
+[ModLoader] Loading: NightRun.dll
+[ModLoader]   Harmony: 31 method(s) patched
+[ModLoader]   Initialized: 深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night v0.3.8
 [ModLoader] Duplicate mod ID 'upper.blackglove' in 'D:\steam\steamapps\workshop\content\4348910\3833407098' (already loaded from 'D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data\..\Mods\xiaozang'), skipping: the local copy wins over the Workshop copy.
 [ModLoader]   Registered (disabled, Workshop): 原版化学扩展 / Vanilla Chemistry Expansion v1.12.0
 [ModLoader] Loading: BetterPerformance.dll
 [ModLoader]   Harmony: 0 method(s) patched
 [深空当铺 · 更好的性能优化]: [优化] 读档无效槽位查询优化已提前挂接（覆盖首次读档）
 [ModLoader]   Initialized: 深空当铺 · 更好的性能优化 v1.3.31
-[ModLoader]   Registered (disabled, Workshop): 上层区 Upper Levels：可能是DLC v0.9.42.1
+[ModLoader]   Registered (disabled, Workshop): 上层区 Upper Levels：可能是DLC v0.9.42.2
 [ModLoader] Loading: BetterCashier.dll
 [ModLoader]   Harmony: 35 method(s) patched
 [ModLoader]   Initialized: 更好的收银台 Better Cashier v1.8.9
@@ -80,13 +86,13 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ModLoader]   Registered (disabled, Workshop): 公司增强 CorpPresence 1.4.8 v1.4.8
 [ModLoader] Loading: SmartInventoryArrange.Mono.dll
 [ModLoader]   Harmony: 38 method(s) patched
-[Smart Inventory Arrange]: SmartInventoryArrange 3.17.89 initialized.
-[ModLoader]   Initialized: Smart Inventory Arrange v3.17.89
+[Smart Inventory Arrange]: SmartInventoryArrange 3.17.90 initialized.
+[ModLoader]   Initialized: Smart Inventory Arrange v3.17.90
 [ModLoader]   Registered (disabled, Workshop): 小窝特性扩展 / XIAOWO-TradePerks v2.0.30
 [ModLoader] Loading: PureCommonChemicals.dll
 [ModLoader]   Harmony: 8 method(s) patched
-[化学用品纯净优化 / Pure Chemical Supplies]: 化学用品纯净优化 v1.4.0 已启用 / Pure Chemical Supplies v1.4.0 enabled: 化学用品（普通）+（管制）开出的瓶子只含设计内的化学品 / bottles from Chemical Supplies (Common) + (Restricted) contain only their intended chemicals.
-[ModLoader]   Initialized: 化学用品纯净优化 / Pure Chemical Supplies v1.4.0
+[化学用品纯净优化 / Pure Chemical Supplies]: 化学用品纯净优化 v1.4.1 已启用 / Pure Chemical Supplies v1.4.1 enabled: 化学用品（普通）+（管制）开出的瓶子只含设计内的化学品 / bottles from Chemical Supplies (Common) + (Restricted) contain only their intended chemicals.
+[ModLoader]   Initialized: 化学用品纯净优化 / Pure Chemical Supplies v1.4.1
 [ModLoader] Loading: ItemSpawner.Core.dll
 [ModLoader]   No IMod implementation found in ItemSpawner.Core.dll, skipping.
 [ModLoader] Loading: ItemSpawner.dll
@@ -97,7 +103,9 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ModLoader]   Harmony: 43 method(s) patched
 [可能是鼠标手势]: [INIT] 初始化完成
 [ModLoader]   Initialized: 可能是鼠标手势 v4.0.2
-[ModLoader]   Registered (disabled, Workshop): DangpuPlus v0.3.347
+[ModLoader] Loading: DangpuPlus.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[ModLoader]   Initialized: DangpuPlus v0.3.349
 [ModLoader] Loading: RequestBoard.dll
 [ModLoader]   Harmony: 0 method(s) patched
 [RequestBoard] 委托面板已载入
@@ -112,10 +120,10 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [购买留柜] v1.0.2 已初始化（loader 会自动 PatchAll；开关见游戏内 mod 设置）。
 [ModLoader]   Initialized: Purchase Stay Counter v1.0.1
 [ModLoader] Loading: QuickScratch.dll
-[ModLoader]   Harmony: 22 method(s) patched
-[QuickScratch] 已加载：刮刮乐彩票一键刮开 QuickScratch v1.4.0（硬币一键刮开 + 叠放批量刮奖）
+[ModLoader]   Harmony: 23 method(s) patched
+[QuickScratch] 已加载：刮刮乐彩票一键刮开 QuickScratch v1.4.1（硬币一键刮开 + 叠放批量刮奖）
 [QuickScratch] enabled
-[ModLoader]   Initialized: 刮刮乐彩票一键刮开 QuickScratch v1.4.0
+[ModLoader]   Initialized: 刮刮乐彩票一键刮开 QuickScratch v1.4.1
 [ModLoader] Loading: ReputationPop.dll
 [ModLoader]   Harmony: 1 method(s) patched
 [声望飘字 Reputation Pop]: Reputation Pop initialized.
@@ -139,11 +147,12 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [Appraisal Assistant] Host enabled.
 [ModLoader]   Initialized: Appraisal Assistant（鉴定助手） v1.1.4
 [ModLoader]   Registered (disabled, Workshop): CS武器拓展 / CS Weapon Expansion v0.5.54
-[ModLoader] === 35 mod(s) registered, 20 enabled ===
+[ModLoader] === 37 mod(s) registered, 23 enabled ===
 [ModLoader] Item sprite loaded: assassin_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_bottle_goods_base (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_bottle_goods_hemo (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_bottle_goods_topical (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_dolly_mirror (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_mixed_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_net_box_budget (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_packing_guide (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
@@ -211,6 +220,7 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ModLoader] Item sprite loaded: bg_pack_rack_service_box_8 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_pack_sign (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_pack_tape (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pandora_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_santa_gift_0 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_santa_gift_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Item sprite loaded: bg_santa_gift_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
@@ -303,24 +313,580 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ModLoader] Paper sprite loaded: fig_trade_ultra_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Paper sprite loaded: fig_trade_ultra_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] Paper sprite loaded: mentor_note_bg (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
-[ModLoader] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 22 texture(s), 141 item sprite(s), 22 paper sprite(s) loaded
+[ModLoader] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 22 texture(s), 143 item sprite(s), 22 paper sprite(s) loaded
 [ModLoader] en.csv line 963: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] es.csv line 963: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] ko.csv line 900: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
 [ModLoader] zh.csv line 963: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
-[ModLoader] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 4 locale(s), 7720 localization entries loaded
+[ModLoader] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 4 locale(s), 7748 localization entries loaded
 [PaperUI] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 3 book(s) loaded
 [ModLoader] 卷帘门今日事件 Shutter Events: 2 locale(s), 54 localization entries loaded
 [ModLoader] 声望飘字 Reputation Pop: 2 locale(s), 2 localization entries loaded
 [ModLoader] Request Board: 12 locale(s), 288 localization entries loaded
 [ModLoader] 可能是鼠标手势: 2 locale(s), 20 localization entries loaded
+[ModLoader] Item sprite loaded: beggar_clock (深空当铺：可能是60秒生存)
+[ModLoader] 深空当铺：可能是60秒生存: 0 texture(s), 1 item sprite(s), 0 paper sprite(s) loaded
 [ModLoader] 物品名称常显 / Show Item Names: 2 locale(s), 88 localization entries loaded
 [ModLoader] Item sprite loaded: republic_coin_badge (刮刮乐彩票一键刮开 QuickScratch)
 [ModLoader] 刮刮乐彩票一键刮开 QuickScratch: 0 texture(s), 1 item sprite(s), 0 paper sprite(s) loaded
 [ModLoader] [物品生成器] Item Spawner: 8 locale(s), 3536 localization entries loaded
 [[物品生成器] Item Spawner]: [物品生成器] 载入 [物品生成器] Item Spawner
+[ModLoader] Item sprite loaded: nightrun_ammo_12g (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_45 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_45_nl (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_45_p (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_762 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_762_nl (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_762_p (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_carton (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_carton_10 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_carton_12 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_carton_22 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_carton_45 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ammo_carton_762 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_armor_lining (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_armor_lining_d (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_armor_lining_dd (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_black_paint (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_cartel_pillbox (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_casing (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_casing_box_45 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_casing_box_762 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_divvy_pistol (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_first_aid_vest (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_first_aid_vest_d (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_first_aid_vest_dd (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_folder (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_gate_pass (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_gearcase (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_grenade_25 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_gun_meridian_mg (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_gun_meridian_rifle (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_gun_meridian_sniper (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_headscarf (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_hydraulic_ram (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_mag_762 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_mag_762_belt (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_mag_762_belt_view (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_mag_762_drum (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_mag_762_drum_view (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_mag_762_ext (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_mag_762_ext_view (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_mag_762_high (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_mag_762_high_view (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_mag_762_view (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_menlu (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_menlu_icon (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_carrier (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_carrier_d (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_carrier_dd (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_heavy (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_heavy_d (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_heavy_dd (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_light (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_light_d (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_light_dd (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_old (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_old_d (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_old_dd (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_special (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_special_d (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_special_dd (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_standard (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_standard_d (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_plate_standard_dd (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_probe (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_projectile_45 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_projectile_45_ap (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_projectile_45_nl (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_projectile_762 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_projectile_762_ap (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_projectile_762_nl (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_quick_sheath (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_rare_ore (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ratkeeper_guard (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_ratpack (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_riot_shield (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_sniper_express_grip_view (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_sniper_grip_view (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_sniper_short_stock_view (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_sniper_stock_view (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_synaprest_auto (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_tp_booster (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_tp_capacitor (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_tp_charger (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_tp_gun (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_tp_laser (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_tp_lining (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_tp_marker (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_tp_plate (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_tp_saver (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_tp_speaker (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_turret (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_used_casing_12 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_used_casing_45 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_used_casing_762 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_waylay_knife (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_wear_gel (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nightrun_wilde_guarantee (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_alarm (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_alarm_cut (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_alarm_rung (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_body (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_card_cartel (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_card_den (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_card_entry (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_card_rats (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_card_scav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_card_upper (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cartel (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cartel_body (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cartel_body_bare (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cartel_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cartel_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cover (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cover_cartel0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cover_cartel1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cover_cartel2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cover_den0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cover_den1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cover_den2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_cover_upper (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_crate (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_crate_cartel (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_crate_cartel_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_crate_cartel_target (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_crate_den (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_crate_den_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_crate_den_target (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_crate_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_crate_target (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_doorway (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_cartel (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_cartel_locked (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_cartel_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_gate (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_gate_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_gate_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_gate_side_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_locked (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_side_cartel (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_side_cartel_locked (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_side_cartel_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_side_locked (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_side_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_vault (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_vault_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_vault_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_door_vault_side_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor000 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor001 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor010 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor011 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor100 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor101 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor110 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor111 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor200 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor201 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor210 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor211 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor300 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor301 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor310 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor311 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel000 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel001 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel010 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel011 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel100 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel101 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel110 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel111 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel200 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel201 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel210 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel211 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel300 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel301 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel310 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_floor_cartel311 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_gatecard (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_act_pry (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_act_set_trap (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_act_sprint (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_act_twin (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_aim (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_alarm (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_alert (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_bleed (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_charge (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_dash (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_dazzle (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_devour (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_engaged (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_face_d (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_face_l (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_face_r (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_face_u (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_fire (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_grenade (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_guard (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_haul (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_hit (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_hobble (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_intent (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_junk (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_kick (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_lever (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_marked (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_move (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_nopower (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_ok (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_pain (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_pill (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_pinned (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_pursue (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_push (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_question (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_radio (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_rally (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_reload (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_retaliate (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_shake (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_shield (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_snatch (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_stab (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_stun (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_suppress (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_suppress2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_suppress3 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_sweep (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_switch (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_throw (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_trade (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_trait_check (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_trait_erratic (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_trait_look (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_trait_patrol (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_trait_wander (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_trait_watch (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_watch (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hd_witness (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_hole (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_charge (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_cqb (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_dazzle (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_guard (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_handshot (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_knock (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_laser (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_light (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_powershock (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_pry (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_ratbite (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_ratpin (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_ratrelease (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_ratscatter (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_retaliate (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_set_trap (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_sprint (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_take_trap (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_turretback (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_turretbattery (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_turretgun (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_turretlaser (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_turretmark (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_turretplace (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_turretspeaker (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_twin (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_volley (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_act_watch (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_aim (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_alarm (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_alert (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_ammo (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_ammo_s (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_ammo_s1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_band (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_bleed (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_bolt_s (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_breathe (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_captain (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_charge (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_chase (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_dash (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_dazzle (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_devour (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_end (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_exclaim (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_face_d (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_face_l (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_face_r (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_face_u (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_fire (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_gatecard (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_grenade (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_guard (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_handsup (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_haul (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_hobble (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_intent (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_junk (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_leave (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_lever (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_move (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_ok (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_pain (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_pill (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_pursue (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_push (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_question (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_radio (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_rally (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_reload (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_reload_jam_s (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_reload_jam_s1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_reload_s (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_reload_s1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_retaliate (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_shed (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_skill (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_skull (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_snatch (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_stab (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_stun (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_suppress (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_suppress2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_suppress3 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_sweep (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_switch (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_throw (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_trade (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_trait_check (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_trait_erratic (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_trait_look (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_trait_patrol (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_trait_wander (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_trait_watch (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_undo (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_watch (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_icon_witness (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_mercplate_body (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_merc_body (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_net_upper (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pinned_feet (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_player (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_cartel_melee_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_cartel_melee_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_cartel_melee_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_cartel_pistol_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_cartel_pistol_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_cartel_pistol_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_cartel_rifle_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_cartel_rifle_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_cartel_rifle_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_mercplate_melee_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_mercplate_melee_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_mercplate_melee_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_mercplate_pistol_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_mercplate_pistol_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_mercplate_pistol_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_mercplate_rifle_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_mercplate_rifle_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_mercplate_rifle_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_merc_melee_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_merc_melee_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_merc_melee_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_merc_pistol_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_merc_pistol_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_merc_pistol_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_merc_rifle_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_merc_rifle_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_merc_rifle_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_scav_melee_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_scav_melee_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_scav_melee_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_scav_pistol_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_scav_pistol_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_scav_pistol_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_scav_rifle_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_scav_rifle_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_scav_rifle_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_thief_melee_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_thief_melee_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_thief_melee_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_thief_pistol_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_thief_pistol_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_thief_pistol_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_thief_rifle_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_thief_rifle_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_pose_thief_rifle_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_rat (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_ratpack_hold (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_ratpack_l (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_ratpack_m (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_ratpack_s (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_ratpack_spread (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_rat_meat (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_remains_1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_remains_2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_remains_3 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_scav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_scav_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_scav_dual (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_scav_dual_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_scav_dual_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_scav_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_scene (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_shutter (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_shutter_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_shutter_side (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_shutter_side_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_switch (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_switch_on (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_blade (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_blade_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_blade_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_body (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_body_blade (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_body_blade_bare (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_body_gun (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_body_gun_bare (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_gun (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_gun_down (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_gun_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_thief_up (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_turret (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_turret_body (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_turret_off (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_eng_modules (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_eng_modules_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_eng_parts (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_eng_parts_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_eng_vault (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_eng_vault_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_med_cabinet (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_med_cabinet_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_med_fridge (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_med_fridge_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_med_vault (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_med_vault_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_prize (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_prize_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_security (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_security_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_security_sealed (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_sec_ammo (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_sec_ammo_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_sec_gear (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_sec_gear_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_sec_vault (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_sec_vault_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_ser_daily (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_ser_daily_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_ser_food (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_ser_food_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_ser_vault (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upbox_ser_vault_open (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_cart (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_iv (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_oxy (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_pbust (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_pchair (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_pdesk (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_pdrink (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_pgen (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_plamp (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_plant (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_pmon (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_prack (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_prope (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_psofa (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_pspool (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upprop_ptool (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upwall_aid (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upwall_board (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upwall_clock (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upwall_fuse (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upwall_monitor (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upwall_neon (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upwall_painting (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upwall_shelf (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upwall_tools (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_upwall_xray (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_eng0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_eng1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_eng2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_lobby0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_lobby1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_lobby2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_med0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_med1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_med2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_sec0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_sec1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_sec2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_ser0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_ser1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_front_ser2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_00 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_01 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_02 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_03 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_10 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_11 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_12 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_13 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_20 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_21 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_22 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_23 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_30 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_31 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_32 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_up_wtop_33 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_cartel_front0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_cartel_front1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_cartel_front2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_cartel_front3 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_cartel_top0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_cartel_top1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_cartel_top2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_cartel_top3 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_front (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_front0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_front1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_front2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_front3 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_top (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_top0 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_top1 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_top2 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: nr_wall_top3 (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_arm (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_cut (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_grudge (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_gunshy (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_itchy (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_nightblind (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_nopain (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_oldgun (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_robinhood (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_shed (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: perk_softheart (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: start_officer (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Item sprite loaded: start_runner (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] 深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night: 0 texture(s), 551 item sprite(s), 0 paper sprite(s) loaded
+[ModLoader] 深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night: 2 locale(s), 8895 localization entries loaded
+[GunMods] 深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night: 1 file(s), 90 placement(s) loaded
 [ModLoader] audit: game 1.0.2.2, trust list: issued 2026-11-16T19:03:25Z, 0 blocked, 0 blocked Workshop item(s), 138 blocked publisher(s), 2 blocked file(s), 2 blocked author(s), 0 verified, kill switch off
-[ModLoader] audit: upper.blackglove v1.0.1024 source=Local workshop=0 owner=0 running=True trust=Updated caps=none hash=2e10f08a41246b98a1bdb3ea56ded6af70a5d612ca3a1dc145f7d47d9cf36fd3
+[ModLoader] audit: upper.blackglove v1.0.1037 source=Local workshop=0 owner=0 running=True trust=Match caps=none hash=0cefdc0ef66214ad1e2e92fba6c6903eda3b50b75c7ec5a9b8f81d3dcceec546
 [ModLoader] audit: dsh.zh_update_supplement v1.0.0 source=Local workshop=0 owner=0 running=True trust=Match caps=none hash=8fe25495a2c49711a038b576a6a1714efb637d48736ebadbc7050526df0640c6
 [ModLoader] audit: shutter_events v1.3.4 source=Workshop workshop=3829019153 owner=76561199237236549 running=True trust=Match caps=none hash=e547d1dcfb9fc70a3d94fdba045e15282b450d2b49d00280fa08fdf42295a3d0
 [ModLoader] audit: enhanced_trade_display vv1.0 source=Workshop workshop=3828924760 owner=76561198929944544 running=True trust=Match caps=none hash=c879ecde1b2902f54ef02117fbc78151b8741ea68cfa60f27e0fd4076384ce2b
@@ -329,33 +895,40 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ModLoader] audit: purchase_stay_counter v1.0.1 source=Workshop workshop=3829360413 owner=76561198344723853 running=True trust=Match caps=none hash=52109b02742f1dc1e98409863709b27e157d7287804bb2e82ede7d4f8dcae5fd
 [ModLoader] audit: request_board v0.8.0-mono.1 source=Workshop workshop=3829327912 owner=76561198279469044 running=True trust=Match caps=none hash=ee9188b3ff1961a06a7e0671eb861e4e40597f6595da5d4b67a91584f7d3568b
 [ModLoader] audit: probably_mouse_tweaks v4.0.2 source=Workshop workshop=3828893176 owner=76561198929944544 running=True trust=Match caps=none hash=e66867b617db9157d9e2fc59143db6b92e58efefef62e89476059c542d81510d
-[ModLoader] audit: pure_common_chemicals v1.4.0 source=Workshop workshop=3829550188 owner=76561199041550645 running=True trust=Match caps=none hash=ac7c18cc58eb5fdfea7fefa5031a2d80d94747454e3c7baa0e3ab0df48cbf3dc
+[ModLoader] audit: pure_common_chemicals v1.4.1 source=Workshop workshop=3829550188 owner=76561199041550645 running=True trust=Match caps=none hash=7c5e484055b5ea136e81ece0d51a01b827edfd27788bf49663ff191b9cdf5e18
 [ModLoader] audit: kale.appraisal_assistant v1.1.4 source=Workshop workshop=3828921912 owner=76561198325245745 running=True trust=Match caps=none hash=c29e3c4ccc45756d21e6ed92d5e75a9c1a0d84d79920815fa12b7d391f385d8c
-[ModLoader] audit: smart_inventory_arrange v3.17.89 source=Workshop workshop=3829206666 owner=76561198166860494 running=True trust=Match caps=none hash=8bbdbe6206dc73ba62f77489c7f093ccb72638d0a4e831c11451ea611cd55041
+[ModLoader] audit: smart_inventory_arrange v3.17.90 source=Workshop workshop=3829206666 owner=76561198166860494 running=True trust=Match caps=none hash=9d31cb4972c05a056b8163171ef0f91cb46568223d6338f862b19d3e5de304d9
+[ModLoader] audit: probablystolen.survival60 v0.1.4 source=Local workshop=0 owner=0 running=True trust=Updated caps=none hash=54c98f7b227fffa9bb94931a430de68bebda9870f59163a7f61ec7dbe2b63224
 [ModLoader] audit: duoji_speed v1.3.2 source=Workshop workshop=3828935139 owner=76561198150258035 running=True trust=Match caps=none hash=4ca7a70308df9cf5d67a30b39bd2d18e9606481589e6de149e20b3d696b3d4f5
 [ModLoader] audit: ShowItemNames v2.5.1 source=Workshop workshop=3829415336 owner=76561199123516783 running=True trust=Match caps=none hash=98e609dfa9060d70ae4983ce80d95adde2dfdb434f4374bd610db201022eee13
 [ModLoader] audit: asteroid_desk_companions v0.4.12 source=Workshop workshop=3830960657 owner=76561198219881935 running=True trust=Match caps=none hash=d944fa2445b70f4a99444068aa97e2b2c45e3c36753e889ace0a89dbb0471567
-[ModLoader] audit: chiqingsan.BetterPerformance v1.3.31 source=Workshop workshop=3831227725 owner=76561198397880843 running=True trust=Match caps=none hash=7cb90ef1bbe606c68bfcd9691b8d8e117a3be65759af7a7a5fbc415122b62c6a
+[ModLoader] audit: chiqingsan.BetterPerformance v1.3.31 source=Workshop workshop=3831227725 owner=76561198397880843 running=True trust=Match caps=none hash=ef8645fcb32460924d6ad988e938459e7c797df4ea74c7eff73a23da26aa58d2
 [ModLoader] audit: better-cashier v1.8.9 source=Workshop workshop=3833978053 owner=76561198401712477 running=True trust=Match caps=none hash=9d827b72c48d9f97432d50c6a8d5d007fcbc9f5f76ce6f967c424a20726416ad
 [ModLoader] audit: item_durability_bars v0.2.23 source=Workshop workshop=3831464547 owner=76561198136354377 running=True trust=Match caps=none hash=9dd780a4ddb55b3fbbf099e4bcf5b943f8b0da57d61a48c80cbc454bc3d122cc
-[ModLoader] audit: QuickScratch v1.4.0 source=Workshop workshop=3829058693 owner=76561198371541819 running=True trust=Match caps=none hash=446964f9db8ce0fbf15746158cc5cf87ef5886e2865d4aafcf7baafd80b682de
+[ModLoader] audit: QuickScratch v1.4.1 source=Workshop workshop=3829058693 owner=76561198371541819 running=True trust=Match caps=none hash=05e98da216218b815d79ae2d8a6dcfe3de298aadeee8ef897c0853d96154c526
 [ModLoader] audit: item_spawner v2.27.0 source=Workshop workshop=3829012791 owner=76561198858752295 running=True trust=Match caps=none hash=c3de9f8adf869a0e34318bc89e44533486c54aa550877915e2cf976a6b264501
-[ModLoader] audit: dangpuplus v0.3.347 source=Workshop workshop=3828893950 owner=76561198116255734 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: nightrun v0.3.8 source=Workshop workshop=3844631228 owner=76561198386257041 running=True trust=Match caps=none hash=8845f2a784d64c5c38b9f2641d5723a461009e1a747f91633ee45e1b55786f81
+[ModLoader] audit: dangpuplus v0.3.349 source=Workshop workshop=3828893950 owner=76561198116255734 running=True trust=Match caps=none hash=9cb2e12bde474910ab293e0e377e99b341f5959b0c96c23f8eebc6e30f3ac1c1
 [ModLoader] audit: chiqingsan.AquaSense v1.13.3 source=Workshop workshop=3828878417 owner=76561198397880843 running=False trust=NotChecked caps=declared none hash=-
-[ModLoader] audit: CorpPresence v1.4.8 source=Workshop workshop=3828913695 owner=76561198391173820 running=False trust=NotChecked caps=declared none hash=-
-[ModLoader] audit: xiaowo_trade_perks v2.0.30 source=Workshop workshop=3828949943 owner=76561198295301476 running=False trust=NotChecked caps=declared none hash=-
 [ModLoader] audit: disaster_day v2.0.5 source=Workshop workshop=3829946713 owner=76561198839565485 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: xiaowo_trade_perks v2.0.30 source=Workshop workshop=3828949943 owner=76561198295301476 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: CorpPresence v1.4.8 source=Workshop workshop=3828913695 owner=76561198391173820 running=False trust=NotChecked caps=declared none hash=-
 [ModLoader] audit: loyce_lou_romance v1.1.7 source=Workshop workshop=3832595288 owner=76561199397348601 running=False trust=NotChecked caps=declared none hash=-
 [ModLoader] audit: prionpurge v1.0.0 source=Workshop workshop=3829199593 owner=76561199194308545 running=False trust=NotChecked caps=declared none hash=-
 [ModLoader] audit: xiaowo_kitchen_business v2.1.7 source=Workshop workshop=3830523891 owner=76561198295301476 running=False trust=NotChecked caps=declared none hash=-
 [ModLoader] audit: asteroid_voice_lines v1.0.10 source=Workshop workshop=3831421056 owner=76561198219881935 running=False trust=NotChecked caps=declared none hash=-
-[ModLoader] audit: upper_levels v0.9.42.1 source=Workshop workshop=3838944803 owner=76561199544104353 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: upper_levels v0.9.42.2 source=Workshop workshop=3838944803 owner=76561199544104353 running=False trust=NotChecked caps=declared none hash=-
 [ModLoader] audit: vanilla_chem_ext v1.12.0 source=Workshop workshop=3832077837 owner=76561198947857765 running=False trust=NotChecked caps=declared none hash=-
 [ModLoader] audit: deepspace.pawn60s v3.0.0 source=Local workshop=0 owner=0 running=False trust=NotChecked caps=declared none hash=-
 [ModLoader] audit: container_resize v1.0.6 source=Local workshop=0 owner=0 running=False trust=NotChecked caps=declared none hash=-
 [ModLoader] audit: lemocuber_probablymultiplayer v3.0.2 source=Workshop workshop=3828909239 owner=76561199687284043 running=False trust=NotChecked caps=declared network, process, steam-auth hash=-
 [ModLoader] audit: cs_weapon_case v0.5.54 source=Workshop workshop=3834110482 owner=76561198290741150 running=False trust=NotChecked caps=declared steam hash=-
 [DevTools] Developer tools disabled: no dev.txt next to the executable (D:\steam\steamapps\common\Probably Stolen\dev.txt).
+[ModLoader] Sound loaded: dry_click.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: fx_alert_tick_1.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: fx_alert_tick_2.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: fx_alert_tick_3.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: fx_alert_tick_4.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
 [Desk Companions] Loaded 13 companions (0 external; atlases load on selection)
 [Desk Companions] Ready v0.4.10; game=1.0.2.2; Unity=2021.3.45f2
 [多吉倍速] [gs] 场景切换：EmporiumMenu → 主菜单（1x）
@@ -363,9 +936,47 @@ Fallback handler could not load library D:/steam/steamapps/common/Probably Stole
 [ZhSupplement] 中文补全：本次写入 8 条（语言 zh）
 [深空当铺 · 更好的性能优化]: 已接管设置面板渲染：滑条数值显示（对所有模组生效）
 [Desk Companions] Display rebound after scene/save load
+[ModLoader] Sound loaded: fx_deny.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
 [ModTrustList] Fetched list is not newer than the cached one; nothing to do.
+[ModLoader] Sound loaded: fx_flash_bang.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: fx_laser_beep.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: fx_loot_hot.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: fx_loot_jackpot.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: fx_smoke_hiss.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: fx_spotted.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: hit_armor.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: hit_crit.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: hit_flesh_a.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: hit_flesh_b.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: rat_bite.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: shot_10s_a.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: shot_10s_b.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: shot_10_a.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: shot_10_b.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: shot_22s_a.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: shot_22s_b.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: shot_22_a.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: shot_22_b.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: step_soft_l.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: step_soft_r.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: swing_blade_a.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: swing_blade_b.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: swing_blunt_a.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: swing_blunt_b.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: turret_down.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: turret_laser.wav (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: bgm1_clear.ogg (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: bgm1_down.ogg (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: bgm1_exit.ogg (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: bgm1_fight.ogg (kept compressed) (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: bgm1_hit.ogg (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: bgm1_map.ogg (kept compressed) (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: bgm1_sneak.ogg (kept compressed) (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: bgm1_surge.ogg (kept compressed) (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] Sound loaded: bgm1_suspect.ogg (kept compressed) (深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night)
+[ModLoader] 深空当铺：长夜 - 回合制战术搜打撤 / Probably Stolen: The Long Night: 42 sound(s) loaded, 5 of them kept compressed (.ogg and .mp3 files of 1 MB or more: AudioClip.GetData does not work on those, ModHelper.LoadSoundSamples does)
 Unloading 6 Unused Serialized files (Serialized files now loaded: 3)
-UnloadTime: 5.861300 ms
+UnloadTime: 6.476400 ms
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册物品：导师笔记 bg_mentor_note
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册违禁品：bg_forged_keycard
 [深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 爱人磁带音频已注册：bg_lover_tape（3144641 采样）
@@ -390,34 +1001,10 @@ Invalid sprite entry. Ensure all keys and sprites are assigned.
 Duplicate key detected: retired_farmer. Entry skipped.
 Duplicate key detected: retired_farmer. Entry skipped.
 [多吉倍速] [gs] 场景切换：InventoryScene → 游戏内（倍速生效）
-Unloading 83 unused Assets to reduce memory usage. Loaded Objects now: 26289.
-Total: 8.238100 ms (FindLiveObjects: 0.743300 ms CreateObjectMapping: 0.304400 ms MarkObjects: 6.811800 ms  DeleteObjects: 0.378100 ms)
+Unloading 83 unused Assets to reduce memory usage. Loaded Objects now: 27469.
+Total: 11.047700 ms (FindLiveObjects: 0.850500 ms CreateObjectMapping: 0.394400 ms MarkObjects: 9.334100 ms  DeleteObjects: 0.468300 ms)
 
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 迁移检查：bossStage=0 warnDay=0 shootWarn=0 day=13
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 存档结构已升级到 v3。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 乔治奥和圣诞立绘：george=Georgio, georgio_space=georgio_space, georgio_santa=georgio_santa
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘键不存在：RETIRED_FARMER（游戏版本可能变了）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘键不存在：scavFemale_7（游戏版本可能变了）
-SpriteDict pool farmer has no sprite
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 farmer：farmer1
-SpriteDict pool scav has no sprite
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 scav：scav1
-SpriteDict pool lady has no sprite
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 lady：lady1
-SpriteDict pool old has no sprite
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 立绘池 old：old1
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [自检] 关键文案齐全（14 条）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开局职业：startType=4｜fence（销赃人，启用黑手套线）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 1 条未来日程（往后 14 天）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 黑账本已接入道具使用：可以抹掉一份罪证。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档恢复：day=13 rep=10 stage=1 cstate=1 assign=8 settle=15 bounty=750 target=8 astate=1 exec=6 cost=488 result=1 note=0/1 nextVisit=15 butcher=0/0 ok=1 fail=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册电话对话构造函数：BgFriendlyPeer
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帕斯泰尔热线对话函数已挂上（BgPasteurHotline）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自定义立绘 eleanor_farmer 已注入（ppu=100）。
-Mod sprite 'med_box' from mod 'Items/items_container' not found. Loading dummy sprite.
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 新开局不是销赃人（scenario=probablystolen.survival60.evicted），不建黑手套线。
 [Appraisal Assistant] Save load observed; waiting for UI readiness.
 [Smart Inventory Arrange]: Smart menu injected: nativeRows=5, nativeRowsRetained=5, smartRows=2, modsOnly=False.
 [TabletUI] Measuring '声望倍率' under an inactive parent (Footer): the width will be wrong. Activate the host before building into it.
@@ -428,7 +1015,7 @@ Mod sprite 'med_box' from mod 'Items/items_container' not found. Loading dummy s
 [深空当铺 · 更好的性能优化]: [优化] 压片校验优化已挂接 4 项
 [深空当铺 · 更好的性能优化]: [优化] 纸条四次写入已局部优化；不挂接公共 ModifyTag
 [深空当铺 · 更好的性能优化]: [优化] 化学反馈检测缓存已挂接 7 项
-[深空当铺 · 更好的性能优化]: [优化] 库存局部读取仅挂接售出清理；公共槽位查询保持原版
+[深空当铺 · 更好的性能优化]: [兼容] 库存列表 getter 已被其他补丁修改，跳过局部读取优化
 [深空当铺 · 更好的性能优化]: [优化] 售出库存尾部清理加速已挂接
 [深空当铺 · 更好的性能优化]: [优化] 批量操作台面/售出库存视觉刷新合并已挂接
 [深空当铺 · 更好的性能优化]: [计时] 临时计时诊断已挂接 13 项
@@ -436,358 +1023,65 @@ Mod sprite 'med_box' from mod 'Items/items_container' not found. Loading dummy s
 [深空当铺 · 更好的性能优化]: [优化] 售出库存视觉跳过已挂接 2 项
 [深空当铺 · 更好的性能优化]: 补丁安装完成：成功 9 个，失败/缺失 0 个
 [Desk Companions] Display rebound after scene/save load
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板快捷键：F9 → F9
+[PaperUI] No paper asset catalog in Resources/PaperUI; run Build > Collect Paper UI Assets. Vanilla sprite names will not resolve.
+Could not find CombatAbilityEffect identifier 'null' when attempting to create CombatAbilityEffect! Creating dummy CombatAbilityEffect instead...
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：黄金宾邦｜贴图 48×48｜占格 9 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：稀有礼帽｜贴图 32×32｜占格 4 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：布质果实｜贴图 48×48｜占格 9 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：幸运饼干｜贴图 32×32｜占格 4 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：红头骨藏品｜贴图 32×32｜占格 4 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：辰辰压箱底的宝贝｜贴图 32×32｜占格 4 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：螺类化石｜贴图 32×32｜占格 9 格
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_oxy｜目标液体=nomore｜扫描器键=nomore｜写入=1｜体积=2000ml｜扫描器看到：奥克莫吸=2000
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_night｜目标液体=nightmare_extract｜扫描器键=nightmare_extract｜写入=1｜体积=2000ml｜扫描器看到：梦魇帽菇萃取液=2000
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 名片立绘：useSpriteFromMod=True｜spritePath=assassin_card｜atlas=upper.blackglove
+[StallWatchdog] No frame finished for 5.2 s (frame 864, scene InventoryScene, focused True, managed heap 145 MB, working set 0 MB). Last breadcrumbs, oldest first:
+    21:57:25.651 f0 focus True at 2560x1600
+    21:57:25.740 f0 display apply 2560x1600 ExclusiveFullScreen
+    21:57:29.547 f178 customui new_game_specialization
+    21:57:40.282 f822 customui new_game_difficulty
+    21:57:42.840 f864 scene InventoryScene
+    21:57:42.865 f864 window untitled
+    21:57:42.868 f864 window untitled
+    21:57:42.869 f864 window untitled
+    21:57:42.871 f864 window untitled
+    21:57:42.873 f864 window untitled
+    21:57:42.874 f864 window untitled
+    21:57:42.875 f864 window untitled
+    21:57:42.876 f864 window untitled
+    21:57:42.877 f864 window untitled
+    21:57:42.878 f864 window untitled
+    21:57:43.497 f864 customui negotiation_tablet
+    21:57:43.518 f864 customui end_of_day_tablet
+    21:57:43.582 f864 customui bargain_panel
+[StallWatchdog] Main thread resumed after 5.8 s
+[Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=chiqingsan.BetterPerformance; assembly=BetterPerformance; modId=chiqingsan.BetterPerformance; workshopId=3831227725; prefixes=priority=400 BetterPerformance.Hooks.Fix4Prefix(GameGridInventory,GameItem,Boolean,SlotMarker&,Int64&); frame=; exception=; possible relation only
+[DangpuPlus]: BayPages.Refresh: NullReferenceException: 
+    at (wrapper managed-to-native) UnityEngine.Component.get_gameObject(UnityEngine.Component)
+    at PixelWindow.IsVisible () [0x00006] in <9a0cb3933abf4db78770234a4933cd52>:0
+    at DangpuPlus.Features.BayPages.Refresh (DangpuPlus.Features.BayPages+Entry e) [0x00007] in <a3d522b6f9a0412a891840200fd93570>:0
 [RequestBoard] 字体来源：FontLoader.GetFontByRole(Noto_Sans)
 [RequestBoard] uiFont=NotoSansSC-VariableFont_wght
 [RequestBoard] 面板已挂到 PC 上，字体=NotoSansSC-VariableFont_wght
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：72ms（frame 2532，scene InventoryScene）
-[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 人脉网络注册完成：豁免=True，重掷=True，定义总数=64。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 旧存档重绑名片：给 1 张名片接上双击查看。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 本模组治安部线已关闭，原版塞尔皮科剧情线恢复。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 展示柜灯牌生效 本日计划 1 位赌箱客
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 同行在外面放了话，杰克逊博士 今天没敢进门（今天已吓跑 1 个，剩余 4 个）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 2 周周六：下层区毒药化学家上门（第 2 次）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=13 warnDay=0 bossStage=0 shootWarn=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
-[Smart Inventory Arrange]: SIA_COMPAT_CLUE kind=SkippedOriginal; operation=GameGridInventory.TryFindOneValidInventorySlot(GameItem,Boolean); owner=chiqingsan.BetterPerformance; assembly=BetterPerformance; modId=chiqingsan.BetterPerformance; workshopId=3831227725; prefixes=priority=400 BetterPerformance.Hooks.Fix4Prefix(GameGridInventory,GameItem,Boolean,SlotMarker&,Int64&); frame=; exception=; possible relation only
-[留柜诊断] ③' 上柜(按件) gift_large#32305232(x1) -> 成功  front=1件/canTake=T
-[Xmas] XMAS Eve: estimated total wealth 65545, 3277 to spend, gift 'gift_large'
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：68ms（frame 4174，scene InventoryScene）
-[多吉倍速] 游戏倍速：面板热键已在游戏「选项 → 按键绑定」里改为 F3。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：359ms（frame 8709，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 81.1ms（第 9666 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：331ms（frame 9667，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德使用原版立绘：joe
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已排到下一位，本次按真实委托结算。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 81.7ms（第 14771 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：154ms（frame 14772，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 领取三个普通成品：3/3 已放下。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 81.2ms（第 17364 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：160ms（frame 17365，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已排到下一位，本次按真实委托结算。
-[ProbablyMouseTweaks][SlowGroup] 数量=3 准备=0.0ms 两次补丁之间=58.7ms 批量交互收尾=0.0ms 落点检查=0.0ms 转移=55.2ms 窗口查找=0.0ms 置顶=0.0ms 层级内部=0.0ms 匹配窗口=1 省略置顶=0 跨层或无层级=0 清理=0.6ms 悬停=0.0 高亮=0.0 拖影=0.2 选择=0.4 子调用独占ms[寻位=0.0 移出=0.9 接收=53.1 重量=1.0 刷新=0.0 合堆=0.0]
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：61ms（frame 22303，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德委托] 接受，阶段 13
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 78.5ms（第 36417 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：150ms（frame 36418，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已排到下一位，本次按真实委托结算。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 80.3ms（第 40220 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：149ms（frame 40221，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 领取三个稀有成品：3/3 已放下。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德委托] 接受，阶段 13
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 每帧钩子慢：F9Hotkey 74.7ms（第 49136 帧）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：145ms（frame 49137，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 王尔德已排到下一位，本次按真实委托结算。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [王尔德快测] 领取三个超科技成品：3/3 已放下。
-[多吉倍速] [gs] 倍速面板已构建（±1 + 输入框版，范围 0x~10x，0 = 暂停，ESC 可关）。
-[Appraisal Assistant] Opened kale.appraisal_assistant.wanted
-[Appraisal Assistant] UI geometry kale.appraisal_assistant.wanted screen=2560x1600 canvasScale=1.333333 window=(300.00, 236.00) localScale=(1.00, 1.00, 1.00) titleFont=22
-[留柜诊断] ③' 上柜(按件) stun_baton#312216064(x1) -> 成功  front=1件/canTake=T
-[留柜诊断] ③ 上柜(按 id) stun_baton -> 成功  front=1件/canTake=T
-[留柜诊断] ③' 上柜(按件) flashbang_grenade#779200040(x1) -> 成功  front=2件/canTake=T
-[留柜诊断] ③ 上柜(按 id) flashbang_grenade -> 成功  front=2件/canTake=T
-[留柜诊断] ③' 上柜(按件) smoke_grenade#838562816(x1) -> 成功  front=3件/canTake=T
-[留柜诊断] ③ 上柜(按 id) smoke_grenade -> 成功  front=3件/canTake=T
-[留柜诊断] ③' 上柜(按件) heavy_pistol_ammo#455193168(x1) -> 成功  front=4件/canTake=T
-[留柜诊断] ③ 上柜(按 id) heavy_pistol_ammo -> 成功  front=4件/canTake=T
-[留柜诊断] ③' 上柜(按件) heavy_pistol_ammo#1917975040(x1) -> 成功  front=5件/canTake=T
-[留柜诊断] ③ 上柜(按 id) heavy_pistol_ammo -> 成功  front=5件/canTake=T
-[Appraisal Assistant] Opened kale.appraisal_assistant.augmented
-[Appraisal Assistant] UI geometry kale.appraisal_assistant.augmented screen=2560x1600 canvasScale=1.333333 window=(440.00, 176.00) localScale=(1.00, 1.00, 1.00) titleFont=22
-The character used for Underline is not available in font asset [LcdPhone-wgZ2 SDF].
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册电话对话构造函数：bg_chen_phone
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 打开电话簿：已按名片状态重新登记号码。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 原版交易已开启：upper.blackglove.pack.13.0 买家 Keeper 预算 725
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 上柜 587 起价 450 预算 725
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 原版成交 587 起价 450 实收 450 货值 313 累计 450 余额 275
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家到店（OnArrival），开始摆货。
-[留柜诊断] ③' 上柜(按件) nightmare_dust#714177104(x1) -> 成功  front=1件/canTake=T
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 1 份：TryAddDirectSellingItemToTable=True｜柜台件数=1
-[留柜诊断] ③' 上柜(按件) nightmare_dust#1445568040(x1) -> 成功  front=2件/canTake=T
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 2 份：TryAddDirectSellingItemToTable=True｜柜台件数=2
-[留柜诊断] ③' 上柜(按件) nightmare_dust#-2118008320(x1) -> 成功  front=3件/canTake=T
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 3 份：TryAddDirectSellingItemToTable=True｜柜台件数=3
-[留柜诊断] ③' 上柜(按件) nightmare_dust#-316309424(x1) -> 成功  front=4件/canTake=T
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家上架第 4 份：TryAddDirectSellingItemToTable=True｜柜台件数=4
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家的货已摆上前柜台（四格独立）：4 / 4 份。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家的对话结束了，开始摆货。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 毒药化学家摆货：这次上门已经摆过，跳过重复调用。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 13 天｜委托 1｜行动 1｜判定 1｜派遣日 11｜结算日 15
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 13 天｜结算日 15｜赏金 750｜目标 8
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 目标立绘：id 8 → 无（黑色剪影）（替上层区维护监控系统的工程师）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 13 天｜目标 替上层区维护监控系统的工程师｜赏金 750｜结算日 15
-[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：96ms（frame 78742，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 13 天）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 13 天），按 F9 可再打开。
-[更好的交易显示]: [抄价] 夜间报告已写入当日收益。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=18｜state=0｜officerPending=False｜合计罪额=187｜明细=CARD_TRAFFICKING=0;BG_MURDER=187;WEAPON_TRAFFICKING=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：122ms（frame 79659，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
-[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=2
-Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=14 warnDay=0 bossStage=0 shootWarn=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶上门出货（已付 0/3000）。
-[留柜诊断] ③' 上柜(按件) bandage_item#838562816(x1) -> 成功  front=1件/canTake=T
-[留柜诊断] ③ 上柜(按 id) bandage_item -> 成功  front=1件/canTake=T
-[留柜诊断] ③' 上柜(按件) bandage_item#1389398608(x1) -> 成功  front=2件/canTake=T
-[留柜诊断] ③ 上柜(按 id) bandage_item -> 成功  front=2件/canTake=T
-[留柜诊断] ③' 上柜(按件) energy_credit#2120789544(x1) -> 成功  front=3件/canTake=T
-[留柜诊断] ③' 上柜(按件) module_extractor#455193168(x1) -> 成功  front=4件/canTake=T
-[留柜诊断] ③ 上柜(按 id) module_extractor -> 成功  front=4件/canTake=T
-[留柜诊断] ③' 上柜(按件) flux_agent#1917975040(x1) -> 成功  front=5件/canTake=T
-[留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=5件/canTake=T
-[留柜诊断] ③' 上柜(按件) flux_agent#699676712(x1) -> 成功  front=6件/canTake=T
-[留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=6件/canTake=T
-[留柜诊断] ③' 上柜(按件) flux_agent#1431067648(x1) -> 成功  front=7件/canTake=T
-[留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=7件/canTake=T
-[留柜诊断] ③' 上柜(按件) flux_agent#273793104(x1) -> 成功  front=8件/canTake=T
-[留柜诊断] ③ 上柜(按 id) flux_agent -> 成功  front=8件/canTake=T
-[留柜诊断] ③' 上柜(按件) printer_plastic#1005184040(x1) -> 成功  front=9件/canTake=T
-[留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=9件/canTake=T
-[留柜诊断] ③' 上柜(按件) printer_plastic#1736574976(x1) -> 成功  front=10件/canTake=T
-[留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=10件/canTake=T
-[留柜诊断] ③' 上柜(按件) printer_plastic#-123378096(x1) -> 成功  front=11件/canTake=T
-[留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=11件/canTake=T
-[留柜诊断] ③' 上柜(按件) printer_plastic#608012840(x1) -> 成功  front=12件/canTake=T
-[留柜诊断] ③ 上柜(按 id) printer_plastic -> 成功  front=12件/canTake=T
-[留柜诊断] ③' 上柜(按件) kotton_fabric#1339403776(x1) -> 成功  front=13件/canTake=T
-[留柜诊断] ③ 上柜(按 id) kotton_fabric -> 成功  front=13件/canTake=T
-[留柜诊断] ③' 上柜(按件) large_bottled_water#-35950512(x1) -> 成功  front=14件/canTake=T
-[留柜诊断] ③' 上柜(按件) cassette11d#695440424(x1) -> 成功  front=15件/canTake=T
-[留柜诊断] ③ 上柜(按 id) cassette11d -> 成功  front=15件/canTake=T
-[Xmas] Santa collected donations worth 0 (real value): 1 gift(s), 0 Lower Levels reputation.
-[留柜诊断] ③' 上柜(按件) processed_cheese#1736574976(x1) -> 成功  front=1件/canTake=T
-[留柜诊断] ③ 上柜(按 id) processed_cheese -> 成功  front=1件/canTake=T
-[留柜诊断] ③' 上柜(按件) water_ration_small#-858740144(x1) -> 成功  front=2件/canTake=T
-[留柜诊断] ③ 上柜(按 id) water_ration_small -> 成功  front=2件/canTake=T
-[留柜诊断] ③' 上柜(按件) common_electronic#-127349208(x1) -> 成功  front=3件/canTake=T
-[留柜诊断] ③ 上柜(按 id) common_electronic -> 成功  front=3件/canTake=T
-[留柜诊断] ③' 上柜(按件) wire#604041728(x1) -> 成功  front=4件/canTake=T
-[留柜诊断] ③ 上柜(按 id) wire -> 成功  front=4件/canTake=T
-[留柜诊断] ③' 上柜(按件) toothpaste#-533240752(x1) -> 成功  front=5件/canTake=T
-[留柜诊断] ③ 上柜(按 id) toothpaste -> 成功  front=5件/canTake=T
-[留柜诊断] ③' 上柜(按件) water_pitcher#198150184(x1) -> 成功  front=6件/canTake=T
-[留柜诊断] ③ 上柜(按 id) water_pitcher -> 成功  front=6件/canTake=T
-[留柜诊断] ③' 上柜(按件) common_chemical#929541120(x1) -> 成功  front=7件/canTake=T
-[留柜诊断] ③ 上柜(按 id) common_chemical -> 成功  front=7件/canTake=T
-[留柜诊断] ③' 上柜(按件) system_module_corrupt#-1556063152(x1) -> 成功  front=8件/canTake=T
-[留柜诊断] ③ 上柜(按 id) system_module_corrupt -> 成功  front=8件/canTake=T
-[留柜诊断] ③' 上柜(按件) hemostatic_bandage_item#-824672216(x1) -> 成功  front=9件/canTake=T
-[留柜诊断] ③ 上柜(按 id) hemostatic_bandage_item -> 成功  front=9件/canTake=T
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶交易基准：钱包 82462。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 revolver：估价 240。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 smg：估价 280。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上货 handmade_pistol：估价 120。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶的货已摆上前柜台：3 把枪。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶交易基准：钱包 82462。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_LOWER_LEVEL
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_UPPER_LEVEL
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_SECURITY
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_BLACK_MARKET
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行（非我们）：FACTION_REVOLUTION
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 阵营行命中：rep=10 status字段=有 文本=小有名气
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 14 天｜委托 1｜行动 1｜判定 1｜派遣日 11｜结算日 15
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 14 天｜结算日 15｜赏金 750｜目标 8
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 14 天｜目标 替上层区维护监控系统的工程师｜赏金 750｜结算日 15
-[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：67ms（frame 97447，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 14 天）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 14 天），按 F9 可再打开。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=21｜state=0｜officerPending=False｜合计罪额=167｜明细=CARD_TRAFFICKING=0;BG_MURDER=167;WEAPON_TRAFFICKING=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：72ms（frame 98512，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 2 条未来日程（往后 14 天）。
-[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=2
-Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
-Could not find GameItem identifier '$' when attempting to create GameItem! Creating dummy GameItem instead...
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第 3 周周一：欠债的房客进店（买水 / 买食物）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 房客进门，柜台上放了一张提示纸条。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=15 warnDay=0 bossStage=0 shootWarn=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 奴仆上门：第 15 天｜来意 结算｜结算日第 15 天｜判定 成功｜警告过 0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 结算读取：判定 成功｜派遣状态 已派｜按成功结算
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 第15天 奴仆上门：结算成功并派新单；赏金=1600；目标=18
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 上级条件核对：单据模式=0｜点名=-1｜实际执行者=6｜实时模式=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 结算发放：+750 信用点（存档赏金 750，钱包 82450 → 83200）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 结算成功：赏金+750，声望+10（当前 20，阶段 2）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 贫民这一单已登记：王尔德明天会为这事上门。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已登记待处理目标：手无寸铁的贫民；赏金 800；第 22 天结算
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 奴仆对话结束。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.13 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 15 天｜委托 1｜行动 0｜判定 0｜派遣日 0｜结算日 22
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 15 天｜结算日 22｜赏金 800｜目标 18
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 佣兵立绘：maleMerc1
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 目标立绘：id 18 → 无（黑色剪影）（手无寸铁的贫民）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 15 天｜目标 手无寸铁的贫民｜赏金 800｜结算日 22
-[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 照片处理 198x213 用时 7 ms（之后走缓存）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 立绘纹理不可读（未勾 Read/Write），照片效果回退：Texture2D.GetPixels32: texture data is either not readable, corrupted or does not exist. (Texture 'wild')
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：83ms（frame 101147，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 15 天）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 1）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 15 天），按 F9 可再打开。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=24｜state=0｜officerPending=False｜合计罪额=147｜明细=CARD_TRAFFICKING=0;BG_MURDER=147;WEAPON_TRAFFICKING=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：68ms（frame 101792，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 夜间窗口结束，收掉右下角徽标。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 1 条未来日程（往后 14 天）。
-[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=2
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人上门开箱（第 16 天，周二，首访）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 友善的同行本次货：物资箱 2 件（第 3 次上门）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 友善的同行上门：第 3 次，带 2 件（物资箱）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 杰克逊博士上门谈测试委托（第 16 天）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 周二：杰克逊博士按「没见到就每周再来」的规则出现。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 房客还没拿到水，第 16 天又来了（第 2 次）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=16 warnDay=0 bossStage=0 shootWarn=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可用气泡：default / defaultp / pink / pinkp / dark / darkp / med / medp / sec / secp / sci / scip / eng / engp / blue / bluep / green / greenp / greenrev / greenrevp / upper / upperp / tourist / touristp
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德气泡选用：pink
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德本人上门。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.16 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: 王尔德给了你三天 第 19 天之前往垃圾场送满 2000 千卡。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.18 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.32 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.47 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.65 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.81 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.13 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.28 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开箱狂人首访已交谈，标记完成（下次起为返场）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.54 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.72 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.88 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.70 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.85 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 门铃连点，忽略这一次（距上次 0.29 秒）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 闭店钩子触发：第 16 天｜委托 3｜行动 0｜判定 0｜派遣日 0｜结算日 22
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 3）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口弹出：第 16 天｜结算日 22｜赏金 800｜目标 18
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 证据板初始化：shutter
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 服务面板打开（shutter）｜第 16 天｜目标 手无寸铁的贫民｜赏金 800｜结算日 22
-[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), closed investigation
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：67ms（frame 107567，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 读档兜底：店已关且有进行中的委托，重新尝试弹入口（第 16 天）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 支线暗杀还没交代，今晚照常弹入口（主线委托 3）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 入口未弹：今晚已经弹过一次（第 16 天），按 F9 可再打开。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 治安部档案：evidenceLevel=27｜state=0｜officerPending=False｜合计罪额=127｜明细=CARD_TRAFFICKING=0;BG_MURDER=127;WEAPON_TRAFFICKING=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：64ms（frame 108453，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 日历：已排入 1 条未来日程（往后 14 天）。
-[卷帘门今日事件 Shutter Events]: shutter host: Blocker size=(302.00, 241.00), events=1
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 商人已生成：isOfferWholesale=True｜预算=550｜收货折扣 -60%（原版批发 + 物品 Discount 特征双挂）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 违禁品高级商人上门：第 17 天｜预算 550｜第 3 次
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 敌对的同行上门（第 3 次），要 1000 信用点。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 房客还没拿到水，第 17 天又来了（第 3 次）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 王尔德判定：day=17 warnDay=0 bossStage=0 shootWarn=0
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 开发者开关状态：稀有礼帽=False｜布质果实=False
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 索耶上门出货（已付 0/3000）。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 声望到 20，治安官会在第 20 天找上门。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [乔治奥] 生成乔治奥（代送食物）：day=17 food=0/2000 现金=83188
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 农夫1 今天（第 17 天）回访送礼。
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 拒交保护费：接下来 3 天客人变少、雇人成功率 -10%。
-[Appraisal Assistant] Opened kale.appraisal_assistant.wanted
-[Appraisal Assistant] UI geometry kale.appraisal_assistant.wanted screen=2560x1600 canvasScale=1.333333 window=(300.00, 236.00) localScale=(1.00, 1.00, 1.00) titleFont=22
-[[物品生成器] Item Spawner]: [物品生成器] 窗口 1600x900, 内容 1584x852, 主体 1560x828, 左栏 1090x828, 右栏 460x828, 网格 1070x764, 9列x7行, 共 701 项
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：68ms（frame 118579，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 名片立绘：useSpriteFromMod=True｜spritePath=assassin_card｜atlas=upper.blackglove
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：辰辰压箱底的宝贝｜贴图 32×32｜占格 4 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：布质果实｜贴图 48×48｜占格 9 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：红头骨藏品｜贴图 32×32｜占格 4 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_night｜目标液体=nightmare_extract｜扫描器键=nightmare_extract｜写入=1｜体积=2000ml｜扫描器看到：梦魇帽菇萃取液=2000
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 梦尘成品：bg_dream_dust_oxy｜目标液体=nomore｜扫描器键=nomore｜写入=1｜体积=2000ml｜扫描器看到：奥克莫吸=2000
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：黄金宾邦｜贴图 48×48｜占格 9 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：幸运饼干｜贴图 32×32｜占格 4 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 自制磁带已注册：｜价值 150
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：稀有礼帽｜贴图 32×32｜占格 4 格
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 占格诊断：螺类化石｜贴图 32×32｜占格 9 格
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_title', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_value_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_value_input', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_stolen_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_title', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_add', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_title', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_value_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_value_input', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_stolen_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_title', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_add', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_title', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_value_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_value_input', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_stolen_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_title', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_add', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_title', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_value_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_value_input', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_basic_stolen_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_title', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_current', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_public', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real_label', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_real', overwriting
-[CustomUI] Window 'item_spawner.browser' already has an element 'preset_feature_add', overwriting
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可卖列表诊断：件数=1｜客户=upper.blackglove.broker｜批发=-60｜阵营=FACTION_BLACK_MARKET｜已判定=bgBrokerDiscount
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 收货折扣：给 塑性炸药 挂上原版 Discount 特征 -60%，报价 843 → 618
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可卖列表诊断：件数=1｜客户=upper.blackglove.broker｜批发=-60｜阵营=FACTION_BLACK_MARKET｜已判定=bgBrokerDiscount
-[[物品生成器] Item Spawner]: [物品生成器] 生成完成 1/1 件
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 可卖列表诊断：件数=1｜客户=upper.blackglove.broker｜批发=-60｜阵营=FACTION_BLACK_MARKET｜已判定=bgBrokerDiscount
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 收货折扣：给 塑性炸药 挂上原版 Discount 特征 -60%，报价 843 → 618
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 收货折扣：给 塑性炸药 挂上原版 Discount 特征 -60%，报价 843 → 618
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：142ms（frame 132548，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：301ms（frame 138783，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：95ms（frame 139356，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 帧时间长：206ms（frame 141734，scene InventoryScene）
-[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 商人验货（成交）：这件对得上 — 塑性炸药
+[留柜诊断] ③' 上柜(按件) tutorial_page#1026727464(x1) -> 成功  front=2件/canTake=T
+[留柜诊断] ③' 上柜(按件) tutorial_page#1758118400(x1) -> 成功  front=3件/canTake=T
+[留柜诊断] ③' 上柜(按件) tutorial_page#468529192(x1) -> 成功  front=4件/canTake=T
+[留柜诊断] ③' 上柜(按件) tutorial_page#-938135984(x1) -> 成功  front=5件/canTake=T
+[留柜诊断] ③' 上柜(按件) tutorial_page#-206745048(x1) -> 成功  front=6件/canTake=T
+[留柜诊断] ③' 上柜(按件) nightrun.headscarf#524645888(x1) -> 成功  front=7件/canTake=T
+[留柜诊断] ③' 上柜(按件) nightrun.wilde_guarantee#-1896751536(x1) -> 成功  front=8件/canTake=T
+[留柜诊断] ③' 上柜(按件) nightrun.notice_book#-1165360600(x1) -> 成功  front=9件/canTake=T
 [更好的交易显示]: [抄价] 更好的交易显示 已停用。
 [化学用品纯净优化 / Pure Chemical Supplies]: 已停用 / Disabled（Harmony 补丁需重启游戏后完全卸载 / Harmony patches stay loaded until the game restarts）。
 [多吉倍速] 多吉倍速：已禁用。
-[CustomUI] Element 'speed_label' has no text component, call ignored
 [QuickScratch] disabled
 [ModLoader] The mod loader object was destroyed; blocks and tripwire hits can no longer stop mods this session.
 Memory Statistics:
 [ALLOC_TEMP_TLS] TLS Allocator
   StackAllocators : 
     [ALLOC_TEMP_MAIN]
-      Peak usage frame count: [2.0 KB-4.0 KB]: 123034 frames, [4.0 KB-8.0 KB]: 16415 frames, [8.0 KB-16.0 KB]: 92 frames, [16.0 KB-32.0 KB]: 51 frames, [32.0 KB-64.0 KB]: 5411 frames, [64.0 KB-128.0 KB]: 336 frames, [128.0 KB-256.0 KB]: 11 frames, [256.0 KB-0.5 MB]: 1 frames, [0.5 MB-1.0 MB]: 4 frames, [4.0 MB-8.0 MB]: 2 frames
+      Peak usage frame count: [2.0 KB-4.0 KB]: 1867 frames, [4.0 KB-8.0 KB]: 384 frames, [8.0 KB-16.0 KB]: 11 frames, [16.0 KB-32.0 KB]: 17 frames, [32.0 KB-64.0 KB]: 173 frames, [128.0 KB-256.0 KB]: 15 frames, [256.0 KB-0.5 MB]: 45 frames, [4.0 MB-8.0 MB]: 2 frames
       Initial Block Size 4.0 MB
       Current Block Size 5.3 MB
       Peak Allocated Bytes 5.3 MB
@@ -795,27 +1089,27 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 18]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.6 KB
+      Peak Allocated Bytes 24.7 KB
       Overflow Count 0
     [ALLOC_TEMP_Loading.PreloadManager]
       Initial Block Size 256.0 KB
       Current Block Size 0.5 MB
-      Peak Allocated Bytes 438.9 KB
+      Peak Allocated Bytes 438.7 KB
       Overflow Count 137
     [ALLOC_TEMP_Background Job.Worker 8]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 65 B
+      Peak Allocated Bytes 234 B
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 10]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
+      Peak Allocated Bytes 240 B
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 16]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 94.6 KB
+      Peak Allocated Bytes 23.5 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 6]
       Initial Block Size 32.0 KB
@@ -825,32 +1119,32 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 4]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 22.7 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 27]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 26.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 14]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 26.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 17]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 27.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 3]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 24.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 12]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
+      Peak Allocated Bytes 246 B
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 1]
       Initial Block Size 32.0 KB
@@ -865,22 +1159,22 @@ Memory Statistics:
     [ALLOC_TEMP_Background Job.Worker 5]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
+      Peak Allocated Bytes 240 B
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 13]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
+      Peak Allocated Bytes 246 B
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 11]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 65 B
+      Peak Allocated Bytes 246 B
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 2]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.6 KB
+      Peak Allocated Bytes 26.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 3]
       Initial Block Size 32.0 KB
@@ -895,12 +1189,12 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 20]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 23.5 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 11]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 27.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 4]
       Initial Block Size 32.0 KB
@@ -915,57 +1209,57 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 30]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 27.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 6]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.6 KB
+      Peak Allocated Bytes 26.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 0]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
-      Overflow Count 0
-    [ALLOC_TEMP_Job.Worker 26]
-      Initial Block Size 256.0 KB
-      Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.6 KB
+      Peak Allocated Bytes 23.5 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 21]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 23.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 26]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 26.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 5]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
-      Overflow Count 0
-    [ALLOC_TEMP_Background Job.Worker 9]
-      Initial Block Size 32.0 KB
-      Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
-      Overflow Count 0
-    [ALLOC_TEMP_Job.Worker 25]
-      Initial Block Size 256.0 KB
-      Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 23.5 KB
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 14]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 65 B
+      Peak Allocated Bytes 234 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 25]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 24.8 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 9]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 246 B
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 29]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 26.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 13]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.6 KB
+      Peak Allocated Bytes 26.9 KB
       Overflow Count 0
     [ALLOC_TEMP_EnlightenWorker] x 16
       Initial Block Size 64.0 KB
@@ -975,22 +1269,22 @@ Memory Statistics:
     [ALLOC_TEMP_Background Job.Worker 15]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
+      Peak Allocated Bytes 237 B
       Overflow Count 0
     [ALLOC_TEMP_Background Job.Worker 2]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
+      Peak Allocated Bytes 231 B
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 28]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 94.8 KB
+      Peak Allocated Bytes 23.4 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 22]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 26.2 KB
       Overflow Count 0
     [ALLOC_TEMP_UnityGfxDeviceWorker]
       Initial Block Size 256.0 KB
@@ -1000,37 +1294,37 @@ Memory Statistics:
     [ALLOC_TEMP_Background Job.Worker 7]
       Initial Block Size 32.0 KB
       Current Block Size 32.0 KB
-      Peak Allocated Bytes 54 B
+      Peak Allocated Bytes 246 B
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 9]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 26.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 8]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 23.5 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 7]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.6 KB
+      Peak Allocated Bytes 26.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 23]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 24.8 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 1]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 37.2 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 10]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 25.4 KB
       Overflow Count 0
     [ALLOC_TEMP_CloudJob.Worker 0]
       Initial Block Size 32.0 KB
@@ -1040,22 +1334,22 @@ Memory Statistics:
     [ALLOC_TEMP_Job.Worker 24]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 24.7 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 15]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.6 KB
+      Peak Allocated Bytes 23.7 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 12]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 94.5 KB
+      Peak Allocated Bytes 24.7 KB
       Overflow Count 0
     [ALLOC_TEMP_Job.Worker 19]
       Initial Block Size 256.0 KB
       Current Block Size 256.0 KB
-      Peak Allocated Bytes 95.8 KB
+      Peak Allocated Bytes 23.7 KB
       Overflow Count 0
     [ALLOC_TEMP_Loading.AsyncRead]
       Initial Block Size 64.0 KB
@@ -1063,31 +1357,31 @@ Memory Statistics:
       Peak Allocated Bytes 267 B
       Overflow Count 0
 [ALLOC_DEFAULT] Dual Thread Allocator
-  Peak main deferred allocation count 12358
+  Peak main deferred allocation count 153007
     [ALLOC_BUCKET]
       Large Block size 4.0 MB
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 1605956
-        32B: 23 Subsections = 11776 buckets. Failed count: 2120420
-        48B: 29 Subsections = 9898 buckets. Failed count: 742709
-        64B: 130 Subsections = 33280 buckets. Failed count: 4038
-        80B: 36 Subsections = 7372 buckets. Failed count: 1018098
-        96B: 12 Subsections = 2048 buckets. Failed count: 23112
-        112B: 6 Subsections = 877 buckets. Failed count: 174509
-        128B: 15 Subsections = 1920 buckets. Failed count: 771028
+        16B: 6 Subsections = 6144 buckets. Failed count: 64191
+        32B: 21 Subsections = 10752 buckets. Failed count: 161805
+        48B: 31 Subsections = 10581 buckets. Failed count: 35710
+        64B: 129 Subsections = 33024 buckets. Failed count: 2769
+        80B: 38 Subsections = 7782 buckets. Failed count: 35848
+        96B: 11 Subsections = 1877 buckets. Failed count: 21778
+        112B: 6 Subsections = 877 buckets. Failed count: 90597
+        128B: 14 Subsections = 1792 buckets. Failed count: 44847
     [ALLOC_DEFAULT_MAIN]
-      Peak usage frame count: [16.0 MB-32.0 MB]: 2530 frames, [32.0 MB-64.0 MB]: 142827 frames
+      Peak usage frame count: [16.0 MB-32.0 MB]: 31 frames, [32.0 MB-64.0 MB]: 4 frames, [64.0 MB-128.0 MB]: 2478 frames, [128.0 MB-256.0 MB]: 1 frames
       Requested Block Size 16.0 MB
-      Peak Block count 4
-      Peak Allocated memory 55.0 MB
-      Peak Large allocation bytes 12.0 MB
+      Peak Block count 7
+      Peak Allocated memory 161.7 MB
+      Peak Large allocation bytes 72.7 MB
     [ALLOC_DEFAULT_THREAD]
-      Peak usage frame count: [16.0 MB-32.0 MB]: 2530 frames, [128.0 MB-256.0 MB]: 142827 frames
+      Peak usage frame count: [16.0 MB-32.0 MB]: 864 frames, [128.0 MB-256.0 MB]: 1650 frames
       Requested Block Size 16.0 MB
       Peak Block count 3
-      Peak Allocated memory 180.2 MB
+      Peak Allocated memory 180.4 MB
       Peak Large allocation bytes 134.0 MB
 [ALLOC_TEMP_JOB_1_FRAME]
   Initial Block Size 2.0 MB
@@ -1101,7 +1395,7 @@ Memory Statistics:
   Overflow Count (full) 0
 [ALLOC_TEMP_JOB_4_FRAMES (JobTemp)]
   Initial Block Size 2.0 MB
-  Used Block Count 4
+  Used Block Count 2
   Overflow Count (too large) 0
   Overflow Count (full) 0
 [ALLOC_TEMP_JOB_ASYNC (Background)]
@@ -1110,28 +1404,28 @@ Memory Statistics:
   Overflow Count (too large) 0
   Overflow Count (full) 0
 [ALLOC_GFX] Dual Thread Allocator
-  Peak main deferred allocation count 12
+  Peak main deferred allocation count 6
     [ALLOC_BUCKET]
       Large Block size 4.0 MB
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 1605956
-        32B: 23 Subsections = 11776 buckets. Failed count: 2120420
-        48B: 29 Subsections = 9898 buckets. Failed count: 742709
-        64B: 130 Subsections = 33280 buckets. Failed count: 4038
-        80B: 36 Subsections = 7372 buckets. Failed count: 1018098
-        96B: 12 Subsections = 2048 buckets. Failed count: 23112
-        112B: 6 Subsections = 877 buckets. Failed count: 174509
-        128B: 15 Subsections = 1920 buckets. Failed count: 771028
+        16B: 6 Subsections = 6144 buckets. Failed count: 64191
+        32B: 21 Subsections = 10752 buckets. Failed count: 161805
+        48B: 31 Subsections = 10581 buckets. Failed count: 35710
+        64B: 129 Subsections = 33024 buckets. Failed count: 2769
+        80B: 38 Subsections = 7782 buckets. Failed count: 35848
+        96B: 11 Subsections = 1877 buckets. Failed count: 21778
+        112B: 6 Subsections = 877 buckets. Failed count: 90597
+        128B: 14 Subsections = 1792 buckets. Failed count: 44847
     [ALLOC_GFX_MAIN]
-      Peak usage frame count: [8.0 MB-16.0 MB]: 2530 frames, [32.0 MB-64.0 MB]: 50978 frames, [64.0 MB-128.0 MB]: 91849 frames
+      Peak usage frame count: [32.0 MB-64.0 MB]: 864 frames, [64.0 MB-128.0 MB]: 1650 frames
       Requested Block Size 16.0 MB
-      Peak Block count 3
-      Peak Allocated memory 78.7 MB
+      Peak Block count 5
+      Peak Allocated memory 111.5 MB
       Peak Large allocation bytes 42.7 MB
     [ALLOC_GFX_THREAD]
-      Peak usage frame count: [128.0 MB-256.0 MB]: 145357 frames
+      Peak usage frame count: [128.0 MB-256.0 MB]: 2514 frames
       Requested Block Size 16.0 MB
       Peak Block count 5
       Peak Allocated memory 239.2 MB
@@ -1143,25 +1437,25 @@ Memory Statistics:
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 1605956
-        32B: 23 Subsections = 11776 buckets. Failed count: 2120420
-        48B: 29 Subsections = 9898 buckets. Failed count: 742709
-        64B: 130 Subsections = 33280 buckets. Failed count: 4038
-        80B: 36 Subsections = 7372 buckets. Failed count: 1018098
-        96B: 12 Subsections = 2048 buckets. Failed count: 23112
-        112B: 6 Subsections = 877 buckets. Failed count: 174509
-        128B: 15 Subsections = 1920 buckets. Failed count: 771028
+        16B: 6 Subsections = 6144 buckets. Failed count: 64191
+        32B: 21 Subsections = 10752 buckets. Failed count: 161805
+        48B: 31 Subsections = 10581 buckets. Failed count: 35710
+        64B: 129 Subsections = 33024 buckets. Failed count: 2769
+        80B: 38 Subsections = 7782 buckets. Failed count: 35848
+        96B: 11 Subsections = 1877 buckets. Failed count: 21778
+        112B: 6 Subsections = 877 buckets. Failed count: 90597
+        128B: 14 Subsections = 1792 buckets. Failed count: 44847
     [ALLOC_CACHEOBJECTS_MAIN]
-      Peak usage frame count: [4.0 MB-8.0 MB]: 145357 frames
+      Peak usage frame count: [4.0 MB-8.0 MB]: 864 frames, [8.0 MB-16.0 MB]: 1650 frames
       Requested Block Size 4.0 MB
-      Peak Block count 2
-      Peak Allocated memory 7.0 MB
+      Peak Block count 3
+      Peak Allocated memory 9.7 MB
       Peak Large allocation bytes 0 B
     [ALLOC_CACHEOBJECTS_THREAD]
-      Peak usage frame count: [64.0 MB-128.0 MB]: 145357 frames
+      Peak usage frame count: [64.0 MB-128.0 MB]: 2514 frames
       Requested Block Size 4.0 MB
-      Peak Block count 10
-      Peak Allocated memory 107.1 MB
+      Peak Block count 11
+      Peak Allocated memory 110.6 MB
       Peak Large allocation bytes 77.4 MB
 [ALLOC_TYPETREE] Dual Thread Allocator
   Peak main deferred allocation count 0
@@ -1170,22 +1464,22 @@ Memory Statistics:
       Used Block count 1
       Peak Allocated bytes 4.0 MB
       Failed Allocations. Bucket layout:
-        16B: 5 Subsections = 5120 buckets. Failed count: 1605956
-        32B: 23 Subsections = 11776 buckets. Failed count: 2120420
-        48B: 29 Subsections = 9898 buckets. Failed count: 742709
-        64B: 130 Subsections = 33280 buckets. Failed count: 4038
-        80B: 36 Subsections = 7372 buckets. Failed count: 1018098
-        96B: 12 Subsections = 2048 buckets. Failed count: 23112
-        112B: 6 Subsections = 877 buckets. Failed count: 174509
-        128B: 15 Subsections = 1920 buckets. Failed count: 771028
+        16B: 6 Subsections = 6144 buckets. Failed count: 64191
+        32B: 21 Subsections = 10752 buckets. Failed count: 161805
+        48B: 31 Subsections = 10581 buckets. Failed count: 35710
+        64B: 129 Subsections = 33024 buckets. Failed count: 2769
+        80B: 38 Subsections = 7782 buckets. Failed count: 35848
+        96B: 11 Subsections = 1877 buckets. Failed count: 21778
+        112B: 6 Subsections = 877 buckets. Failed count: 90597
+        128B: 14 Subsections = 1792 buckets. Failed count: 44847
     [ALLOC_TYPETREE_MAIN]
-      Peak usage frame count: [16.0 KB-32.0 KB]: 145357 frames
+      Peak usage frame count: [16.0 KB-32.0 KB]: 2514 frames
       Requested Block Size 2.0 MB
       Peak Block count 1
-      Peak Allocated memory 25.9 KB
+      Peak Allocated memory 18.0 KB
       Peak Large allocation bytes 0 B
     [ALLOC_TYPETREE_THREAD]
-      Peak usage frame count: [32.0 KB-64.0 KB]: 145357 frames
+      Peak usage frame count: [32.0 KB-64.0 KB]: 2514 frames
       Requested Block Size 2.0 MB
       Peak Block count 1
       Peak Allocated memory 60.0 KB
