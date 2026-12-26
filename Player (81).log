@@ -1,0 +1,1032 @@
+Mono path[0] = 'D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/Managed'
+Mono config path = 'D:/steam/steamapps/common/Probably Stolen/MonoBleedingEdge/etc'
+[Physics::Module] Initialized MultithreadedJobDispatcher with {0} workers.
+Initialize engine version: 2021.3.45f2 (88f88f591b2e)
+[Subsystems] Discovering subsystems at path D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 5060 Laptop GPU (ID=0x2d19)
+    Vendor:   NVIDIA
+    VRAM:     7810 MB
+    Driver:   32.0.15.7322
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.438 seconds
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 1.371200 ms
+[ModTrustList] Cached list issued 2026-11-16T19:03:25Z: 0 blocked, 0 verified
+[ModLoader] 16 mod(s) enabled
+[ModTrustList] Start-up fetch skipped (WebException: Error: SecureChannelFailure (Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。
+[ModLoader] Trust list refreshed before loading mods: no newer list (907 ms)
+[ModLoader] Found 1 mod folder(s) in D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data\..\Mods
+[ModWorkshop] Item 3839990414 is subscribed but not installed yet; downloading.
+[ModLoader] Found 19 installed Workshop item(s), 1 still downloading
+[ModLoader]   Registered (disabled, Local): 可能是皮条客 / PROBABLY A PIMP v1.1.2
+[ModLoader] Loading: UpperBlackGlove.dll
+Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-0000027092805FF0.dll
+Fallback handler could not load library D:/steam/steamapps/common/Probably Stolen/Probably Stolen_Data/MonoBleedingEdge/data-00000270924E0D40.dll
+[ModSteamGuard] 85 Steam method(s), 6 Process.Start overload(s) and 1 console entry point(s) guarded in 305 ms
+[ModLoader]   Harmony: 85 method(s) patched
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 构建 2026-12-26 14:32（违禁品商人版）1.0.1032｜游戏版本 0.46D
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 食物窃贼的委托已就绪（每周四，第 3 周起）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 扒手的资助已就绪（资助食物窃贼后一周上门）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 藏匿炸药已就绪（第 7 周后随机上门，一周后回来取）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 黑心商贩已就绪（第 11 周起，每周 25%）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [深空战争] 已装载（游戏内 IMGUI 覆盖层，零权限）。热键：F7
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [装货机] 注册买家预算升级失败：Object reference not set to an instance of an object
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册结局：upper.blackglove.gang_expelled。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已注册结局：upper.blackglove.retire（金盆洗手）。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: [黑手套] 已在销赃人开局的“初始拥有”里追加“帮上层区销赃”。
+[深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion]: 上层区黑手套已启用：声望 0 起，第 1 天起奴仆上门。
+[ModLoader]   Initialized: 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion v1.0.1032
+[ModLoader] Loading: AppraisalAssistant.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[Appraisal Assistant] Native inspector and explanation settings initialized.
+[Appraisal Assistant] Host enabled.
+[ModLoader]   Initialized: Appraisal Assistant（鉴定助手） v1.1.4
+[ModLoader] Loading: TraitsProbablyFun.dll
+[ModLoader]   Harmony: 339 method(s) patched
+[DSP] 加载计时[PatchAll+构造]：1915ms
+[DSP] 装修诊断（OnEnable）：Has=False day=0 InFirstWeek=False 吸引力=-1 距交租=-1 IsPayingRent=False startingPerks=[]
+[DSP] 加载计时[OnEnable]：398ms；主要步骤：补丁自检=360ms
+[ModLoader]   Initialized: 更多特质：可能是神人 v0.9.1006
+[ModLoader] Loading: QuickReactions.dll
+[ModLoader]   Harmony: 5 method(s) patched
+[快速反应 Quick Reactions]: QuickReactions enabled
+[ModLoader]   Initialized: 快速反应 Quick Reactions v1.1.7
+[ModLoader] Loading: BetterBottlePrinter.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[水瓶打印机增强]: [打印 · BetterBottlePrinter] 已启用 v2.0.7：配件上限固定为 16（原版 9）；扩展打印按钮各自独立显隐，设置面板点「应用」即时生效；窗口保持原生，零词条触碰（v2.0 瘦身版）。
+[ModLoader]   Initialized: 水瓶打印机增强 v2.0.7
+[ModLoader] Loading: ReputationPop.dll
+[ModLoader]   Harmony: 1 method(s) patched
+[声望飘字 Reputation Pop]: Reputation Pop initialized.
+[ModLoader]   Initialized: 声望飘字 Reputation Pop v1.1.0
+[ModLoader] Loading: ProbablyDonated.dll
+[ModLoader]   Harmony: 149 method(s) patched
+[ModLoader]   Initialized: 可能是捐的 v0.5.3
+[ModLoader] Loading: VanillaBrewingExpansion.dll
+[ModLoader]   Harmony: 14 method(s) patched
+[原版酿酒拓展]: mod menu hotkey installed: Ctrl+Shift+B
+[原版酿酒拓展]: enabled: brewing + yeast bioreactor upgrades + recipe book + mod menu
+[ModLoader]   Initialized: 原版酿酒拓展 v2.1.2
+[ModLoader] Loading: VanillaChemistryExpansion.dll
+[ModLoader]   Harmony: 54 method(s) patched
+[原版化学拓展] 2.4.1 enabled: machine performance and compatibility fixes.
+[ModLoader]   Initialized: [AZ]原版化学拓展 v2.4.1
+[ModLoader]   Registered (disabled, Workshop): 酿酒拓展 v3.6.8.9
+[ModLoader]   Registered (disabled, Workshop): 深空小满：可能很迷醉？ v0.0.5.19
+[ModLoader] Loading: BatchLabeler.dll
+[ModLoader]   Harmony: 1 method(s) patched
+[batch_labeler] loaded: select items, then press the hotkey to label them in bulk
+[ModLoader]   Initialized: 批量标签 v2.0.1
+[ModLoader] Loading: PawnshopBillboards.Mod.dll
+[ModLoader]   Harmony: 59 method(s) patched
+[ModLoader]   Initialized: 更合理的广告牌/灯牌 v1.0.65
+[ModLoader] Loading: ShutterEvents.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[卷帘门今日事件 Shutter Events]: Shutter Events initialized.
+[ModLoader]   Initialized: 卷帘门今日事件 Shutter Events v1.3.4
+[ModLoader] Loading: ThiefCrateFirst.dll
+[ModLoader]   Harmony: 9 method(s) patched
+[ModLoader]   Initialized: 防止小偷箱子被挤掉 v1.2.2
+[ModLoader] Loading: ProbablyMultiplayer-3.0.2.dll
+[ModLoader]   Harmony: 55 method(s) patched
+[深空串门 | Probably Multiplayer]: 3.0.2 (production) loaded.
+[ModLoader]   Initialized: 深空串门 | Probably Multiplayer v3.0.2
+[ModLoader] Loading: ClientDemandHighlight.dll
+[ModLoader]   Harmony: 0 method(s) patched
+[客户需求高亮]: 面板补丁：输入拦截 11/11、悬停拦截已挂、Esc 拦截 2/2。
+[客户需求高亮]: 客户需求高亮 v1.4.3（DLL 1.4.3）已加载，主补丁 4/4 个，面板键 F5、高亮键 None、违禁品/赃物高亮键 None。
+[ModLoader]   Initialized: 客户需求高亮 v1.4.3
+[ModLoader]   Registered (disabled, Workshop): 边缘当铺：可能是偷渡 | Probably Rimworld v1.1.2
+[ModLoader] Loading: PortraitRetextureEdgeFix.dll
+[ModLoader]   Harmony: 45 method(s) patched
+[PortraitRetextureEdgeFix] Init PortraitRetextureEdgeFix v2.1.3
+[音乐模块] 音乐模块 init（mod id = PortraitRetextureEdgeFix）
+[PortraitRetextureEdgeFix] 启用，清单 retexture.tsv（首次取图时解析）
+[PortraitRetextureEdgeFix] 已注册设置项：设置 → 显示 → 关闭像素完美 / 台词版本 / 商店背景 / 关闭磁带商人
+[CustomUI] Debug panel: unknown category '特殊' for '转储界面文字（定位价签）', using Special
+[PortraitRetextureEdgeFix] 已注册调试命令：转储界面文字
+[PortraitRetextureEdgeFix] 界面文字自动转储已启用（进店 4 秒后写 dump_ui_text.tsv）
+[音乐模块] 磁带商人已注册（每 21 天一次，每次随机 5~8 盘；Jingle Balls 未买时固定上架；买齐后不再来）
+[CustomUI] Debug panel: unknown category '特殊' for '磁带：召唤磁带商人（今天）', using Special
+[音乐模块] 读 tracks.tsv 失败（稍后重试）：Unknown mod 'PortraitRetextureEdgeFix'
+[音乐模块] 音乐模块启用（曲目清单稍后就绪）
+[ModLoader]   Initialized: 可能是麦的 v2.1.3
+[ModLoader] === 20 mod(s) registered, 16 enabled ===
+[ModLoader] 卷帘门今日事件 Shutter Events: 2 locale(s), 54 localization entries loaded
+[ModLoader] 声望飘字 Reputation Pop: 2 locale(s), 2 localization entries loaded
+[ModLoader] Texture loaded: rose_salt (原版酿酒拓展)
+[ModLoader] Item sprite loaded: paper_buttons1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: paper_buttons_close1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: paper_buttons_l_1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: paper_buttons_screen_0 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_brew_idle (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_brew_q5_alt (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_brew_q6_alt (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_brew_t1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_brew_t2 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_brew_t3 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_brew_t4 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_brew_t5 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_brew_t6 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_bucket_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_champagne_bottle (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_champagne_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_coffee_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_coffee_bucket_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_coffee_t1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_coffee_t2 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_coffee_t3 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_coffee_t4 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_coffee_t5 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_coffee_t6 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_dreamcap_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_dreamcap_bucket_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_dreamcap_t1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_dreamcap_t2 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_dreamcap_t3 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_dreamcap_t4 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_dreamcap_t5 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_dreamcap_t6 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_glowberry_bucket_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_kotton_moutai_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_kotton_moutai_bucket_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_kotton_moutai_t1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_kotton_moutai_t2 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_kotton_moutai_t3 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_kotton_moutai_t4 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_kotton_moutai_t5 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_kotton_moutai_t6 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_mojito_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_mojito_bucket_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_mojito_t1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_mojito_t2 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_mojito_t3 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_mojito_t4 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_mojito_t5 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_mojito_t6 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_nightmare_love_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_nightmare_love_bucket_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_nightmare_love_t1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_nightmare_love_t2 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_nightmare_love_t3 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_nightmare_love_t4 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_nightmare_love_t5 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_nightmare_love_t6 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_orbital_tide_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_orbital_tide_bucket_brewing (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_orbital_tide_t1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_orbital_tide_t2 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_orbital_tide_t3 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_orbital_tide_t4 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_orbital_tide_t5 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_orbital_tide_t6 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_book (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_coffee (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_glowberry (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_kotton_moutai (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_nightmare_love (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_orbital_tide (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_page (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_page2 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_page3 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_page4 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_recipe_sunlight_champagne (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_sunlight_champagne_t1 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_sunlight_champagne_t2 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_sunlight_champagne_t3 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_sunlight_champagne_t4 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_sunlight_champagne_t5 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_sunlight_champagne_t6 (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_super_bioreactor (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_synth_bioreactor (原版酿酒拓展)
+[ModLoader] Item sprite loaded: vbe_wine_case (原版酿酒拓展)
+[ModLoader] 原版酿酒拓展: 1 texture(s), 85 item sprite(s), 0 paper sprite(s) loaded
+[ModLoader] 原版酿酒拓展: 11 locale(s), 2496 localization entries loaded
+[PaperUI] 原版酿酒拓展: 1 book(s) loaded
+[原版酿酒拓展]: rose salt portrait ready: 141x159
+[ModLoader] 快速反应 Quick Reactions: 2 locale(s), 80 localization entries loaded
+[ModLoader] 批量标签: 4 locale(s), 16 localization entries loaded
+[ModLoader] Item sprite loaded: dsp_addict (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_around_world_80 (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_beer_hall_orator (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_berserker (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_better_broker (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_blood_donor (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_built_on_dump (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_bulk_recharge (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_byproduct (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_career_advice (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_careless_tutor (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_cellar (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_charm_mushroom (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_civic_duty (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_cold_shop (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_corner_market (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_cracker_icon (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_crazy_thursday (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_curator (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_cyberpsychosis (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_distributor_icon (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_double_minded (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_ecommerce (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_fifth_republic (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_force_open (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_foreknowledge (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_former_assistant (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_former_geologist (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_fracture (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_fresh_produce (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_fruit_battery (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_gathering_storm (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_godzilla (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_guerrilla_outpost (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_harsh_bargain (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_hawaii_training (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_hero_history (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_huge_storage (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_hydro_alcohol_smooth (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_hydro_question (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_jackie_chan (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_jackson_college (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_jane_smith (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_keen_nose (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_kick_the_monkey (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_labor_cost (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_lagging_market (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_low_interest_loan (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_lucky_supply (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_magician_piper (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_manifest_destiny (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_meeting_room (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_mission_covers (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_money_laundering (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_mortgage (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_mutual_choice (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_mysophobia (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_never_empty_handed (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_newspaper_recipe (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_newspaper_stand (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_new_world (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_nine_eleven (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_notorious_villain (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_no_man_sky (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_no_questions (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_no_trash (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_one_for_ten_thousand (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_opening_bonus (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_paid_training (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_parish_priest (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_patience_limit (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_phone_frugal (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_picky_customers (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_pipeline (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_poet_admirer (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_porcelain_doll (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_presbyopia (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_privilege (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_prohibition (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_protective_amnesia (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_quit_gambling (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_ration_branch (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_rat_infestation (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_renovation (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_roll_cigarette (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_scav_drone (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_self_built (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_share_cigarette (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_shawshank (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_silvertongue (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_smelting (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_snack_addiction (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_snake_oil (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_speculator (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_stable_partnership (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_startrak (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_star_crossed (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_strict_crackdown (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_summon_anytime (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_tacit_understanding (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_tainted_witness (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_theyre_millions (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_the_defect (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_thousand_miles (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_tobacco_tax (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_tokyo_3 (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_universal_liquid (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_unlicensed (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_vampire (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_vendetta (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_wall_expansion (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_wanderlust (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_watermelon_merge (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_water_vending (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_wild_favor (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_wild_lover (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_wild_ration (更多特质：可能是神人)
+[ModLoader] Item sprite loaded: dsp_zero_cost (更多特质：可能是神人)
+[ModLoader] 更多特质：可能是神人: 0 texture(s), 118 item sprite(s), 0 paper sprite(s) loaded
+[ModLoader] 更多特质：可能是神人: 12 locale(s), 7944 localization entries loaded
+[ModLoader] Item sprite loaded: america_medieval (可能是麦的)
+[ModLoader] Item sprite loaded: baka_mitai (可能是麦的)
+[ModLoader] Item sprite loaded: brothertiger_remix (可能是麦的)
+[ModLoader] Item sprite loaded: color_your_night (可能是麦的)
+[ModLoader] Item sprite loaded: duran_invisible (可能是麦的)
+[ModLoader] Item sprite loaded: fish_in_the_pool (可能是麦的)
+[ModLoader] Item sprite loaded: geneburn_desolated (可能是麦的)
+[ModLoader] Item sprite loaded: heartsteel_early (可能是麦的)
+[ModLoader] Item sprite loaded: heartsteel_late (可能是麦的)
+[ModLoader] Item sprite loaded: jingle_balls (可能是麦的)
+[ModLoader] Item sprite loaded: kachou_fugetsu (可能是麦的)
+[ModLoader] Item sprite loaded: lag_train (可能是麦的)
+[ModLoader] Item sprite loaded: light_dance (可能是麦的)
+[ModLoader] Item sprite loaded: make_sense (可能是麦的)
+[ModLoader] Item sprite loaded: maniac (可能是麦的)
+[ModLoader] Item sprite loaded: moshimo_kimi (可能是麦的)
+[ModLoader] Item sprite loaded: night_dancer (可能是麦的)
+[ModLoader] Item sprite loaded: price (可能是麦的)
+[ModLoader] Item sprite loaded: rambling_pleat (可能是麦的)
+[ModLoader] Item sprite loaded: safe_haven_loop (可能是麦的)
+[ModLoader] Item sprite loaded: serya_inn_gate (可能是麦的)
+[ModLoader] Item sprite loaded: shibu_mitsurin (可能是麦的)
+[ModLoader] Item sprite loaded: travelers_encore (可能是麦的)
+[ModLoader] Item sprite loaded: una_mattina_dj (可能是麦的)
+[ModLoader] Item sprite loaded: yu_ai (可能是麦的)
+[ModLoader] Item sprite loaded: zombies_on_your_lawn (可能是麦的)
+[ModLoader] 可能是麦的: 0 texture(s), 26 item sprite(s), 0 paper sprite(s) loaded
+[ModLoader] 可能是麦的: 2 locale(s), 164 localization entries loaded
+[ModLoader] Item sprite loaded: assassin_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_bottle_goods_base (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_bottle_goods_hemo (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_bottle_goods_topical (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_mixed_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_net_box_budget (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_packing_guide (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_packing_machine (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_out_bg_supply_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_out_eng_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_out_evidence_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_out_med_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_out_sec_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_out_service_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_0 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_5 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_6 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_7 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_8 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_bg_supply_box_0 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_bg_supply_box_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_bg_supply_box_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_bg_supply_box_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_bg_supply_box_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_bg_supply_box_5 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_bg_supply_box_6 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_bg_supply_box_7 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_bg_supply_box_8 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_evidence_box_0 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_evidence_box_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_evidence_box_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_evidence_box_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_evidence_box_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_evidence_box_5 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_evidence_box_6 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_evidence_box_7 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_evidence_box_8 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_med_box_0 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_med_box_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_med_box_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_med_box_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_med_box_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_med_box_5 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_med_box_6 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_med_box_7 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_med_box_8 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_sec_box_0 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_sec_box_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_sec_box_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_sec_box_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_sec_box_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_sec_box_5 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_sec_box_6 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_sec_box_7 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_sec_box_8 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_service_box_0 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_service_box_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_service_box_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_service_box_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_service_box_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_service_box_5 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_service_box_6 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_service_box_7 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_rack_service_box_8 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_sign (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_pack_tape (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_gift_0 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_gift_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_gift_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_gift_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_wrap_gift (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_wrap_gift2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_wrap_gift3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_wrap_gift_huge (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_wrap_gift_huge2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_wrap_gift_huge3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_wrap_gift_large (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_wrap_gift_small (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_santa_wrap_gift_small2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_guide (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_normal_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_normal_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_normal_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_rare_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_rare_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_rare_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_rare_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_ultra_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_ultra_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_ultra_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_trade_ultra_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bg_wilde_goods_medal (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: bingbong (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: black_ledger (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: black_star (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: blank_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: burning_blood (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: chen_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: chen_treasure (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: cloth_fruit (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: cursed_pearl (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: dark_blood (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: dream_dust (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: flip_phone (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: forged_deed (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: forged_keycard (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: fried_chicken (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: gambling_chip (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: golden_bingbong (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: golden_pearl (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: gold_bag_sign (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: jade_sword (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: lucky_cookie (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: mentor_note (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: pasteur_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: peer_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: prayer_beads (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: purple_pheromone (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: rare_hat (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: red_skull (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: rev_badge (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: shape_block_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: shape_block_2x3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: shape_block_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: shell_fossil (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: shell_fossil_used (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: stone_sword (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: sudoku_note (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: sudoku_note_view (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: supply_card (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: supply_card_large (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: supply_card_u (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: white_star (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: wtrophy_broken (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: wtrophy_cracked (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Item sprite loaded: wtrophy_intact (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: btn_close (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: btn_left (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: btn_right (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: btn_zoom (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_mixed_box (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_packing_empty (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_packing_guide (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_packing_knife (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_packing_machine (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_normal_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_normal_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_normal_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_normal_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_rare_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_rare_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_rare_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_rare_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_ultra_1 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_ultra_2 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_ultra_3 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: fig_trade_ultra_4 (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] Paper sprite loaded: mentor_note_bg (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 22 texture(s), 141 item sprite(s), 22 paper sprite(s) loaded
+[ModLoader] en.csv line 963: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] es.csv line 963: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] ko.csv line 900: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] zh.csv line 963: no comma separator, line skipped (深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion)
+[ModLoader] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 4 locale(s), 7720 localization entries loaded
+[PaperUI] 深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion: 3 book(s) loaded
+[ModLoader] Item sprite loaded: air_analyzer ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: aroma_sample ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: aspirin ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: aspirin_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: centrifuge ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: chromatograph ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: codeine ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: codeine_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: cooking_oil ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: distiller ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: filter ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: floral_book ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: floral_commission ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: handbook ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: heroin ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: heroin_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: jasmine ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: jasmine_planted ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: jasmine_seed ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: migration_cheque ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: mint ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: mint_planted ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: mint_seed ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: morphine ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: morphine_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: morphine_reference ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: morphine_reference_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: opium ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: paracetamol ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: paracetamol_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: perfume ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: perfumer ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: perfume_mixer ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: perfume_recipe ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: phenol ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: poppy ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: poppy_planted ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: protein ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: recycling_junk ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: researcher ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: rose ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: rose_planted ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: rose_seed ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: route ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: seed ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: soap ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_air_analyzer ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_aroma_sample ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_aspirin ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_aspirin_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_centrifuge ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_chromatograph ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_codeine ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_codeine_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_cooking_oil ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_distiller ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_filter ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_floral_book ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_handbook ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_heroin ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_heroin_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_jasmine ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_jasmine_seed ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_mint ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_mint_seed ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_morphine ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_morphine_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_morphine_reference ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_morphine_reference_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_opium ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_paracetamol ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_paracetamol_pack ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_perfume ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_perfume_mixer ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_perfume_recipe ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_phenol ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_poppy ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_protein ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_recycling_junk ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_rose ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_rose_seed ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_route ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_seed ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_soap ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: style_luanyun_sugar ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: sugar ([AZ]原版化学拓展)
+[ModLoader] Item sprite loaded: waste ([AZ]原版化学拓展)
+[ModLoader] Paper sprite loaded: amkce_signature ([AZ]原版化学拓展)
+[ModLoader] Paper sprite loaded: eckma_signature ([AZ]原版化学拓展)
+[ModLoader] Paper sprite loaded: floral_commission ([AZ]原版化学拓展)
+[ModLoader] Paper sprite loaded: migration_cheque_wide ([AZ]原版化学拓展)
+[ModLoader] [AZ]原版化学拓展: 4 texture(s), 87 item sprite(s), 4 paper sprite(s) loaded
+[ModLoader] [AZ]原版化学拓展: 4 locale(s), 1764 localization entries loaded
+[ModLoader] Item sprite loaded: pcc_machine_shop (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_anesthesia_lv2 (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_anesthesia_lv3 (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_custom_order (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_instrument_lv2 (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_instrument_lv3 (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_organ_trading (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_sedation_kit (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_snooze (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_surgery_room (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_volunteer (可能是捐的)
+[ModLoader] Item sprite loaded: pcc_wild_waiting_room (可能是捐的)
+[ModLoader] 可能是捐的: 0 texture(s), 12 item sprite(s), 0 paper sprite(s) loaded
+[ModLoader] 可能是捐的: 2 locale(s), 3372 localization entries loaded
+[ModLoader] audit: game 1.0.2.2, trust list: issued 2026-11-16T19:03:25Z, 0 blocked, 0 blocked Workshop item(s), 138 blocked publisher(s), 2 blocked file(s), 2 blocked author(s), 0 verified, kill switch off, last fetch: Error: SecureChannelFailure (Unable to read data from the transport connection: 远程主机强迫关闭了一个现有的连接。
+[ModLoader] audit: kale.appraisal_assistant v1.1.4 source=Workshop workshop=3828921912 owner=76561198325245745 running=True trust=Match caps=none hash=c29e3c4ccc45756d21e6ed92d5e75a9c1a0d84d79920815fa12b7d391f385d8c
+[ModLoader] audit: hollow.clientdemandhighlight v1.4.3 source=Workshop workshop=3828938065 owner=76561198310244144 running=True trust=Match caps=none hash=cd1f3aaae047a01d435b0dec6ca044fd1740259c705480f98c90216de9851f4e
+[ModLoader] audit: thief_crate_first v1.2.2 source=Workshop workshop=3833537477 owner=76561199071646261 running=True trust=Match caps=none hash=48bf0d6cd027fb87c8e54b782e5ff53a8a7a2ee8297bf47d513e8aeca53a4a07
+[ModLoader] audit: lemocuber_probablymultiplayer v3.0.2 source=Workshop workshop=3828909239 owner=76561199687284043 running=True trust=Match caps=network, process, steam-auth hash=c37527a3f6d20ee027b1d2fc125d4e1298317688f555576cc204401aebe9b9f1
+[ModLoader] audit: PawnshopBillboards v1.0.65 source=Workshop workshop=3830874694 owner=76561198107632411 running=True trust=Match caps=none hash=98082798b0c6b4760919106dcd0fa29f04d3cd94b01434c2b39a1a4135de7e54
+[ModLoader] audit: shutter_events v1.3.4 source=Workshop workshop=3829019153 owner=76561199237236549 running=True trust=Match caps=none hash=e547d1dcfb9fc70a3d94fdba045e15282b450d2b49d00280fa08fdf42295a3d0
+[ModLoader] audit: reputation_pop v1.1.0 source=Workshop workshop=3829053332 owner=76561199237236549 running=True trust=Match caps=none hash=c8550306c5989059dbc05851ad8490e4bbcf0ee2cdeb106a703f74c64b28d15c
+[ModLoader] audit: better_bottle_printer v2.0.7 source=Workshop workshop=3829069448 owner=76561198096759167 running=True trust=Match caps=none hash=bab32ad2bb152ab064717d36a2a8a97a5c67d1497c42f6126477c2d2051a2442
+[ModLoader] audit: vanilla.brewing.expansion v2.1.2 source=Workshop workshop=3842506016 owner=76561198408661618 running=True trust=Match caps=none hash=dc0ae63fd90f96814c2ed6011d6ddd3c122137b64f6ddff03d23ca7399174e48
+[ModLoader] audit: quick_reactions v1.1.7 source=Workshop workshop=3838456143 owner=76561198382711151 running=True trust=Match caps=none hash=e38623c375b92f7c0c4cf3e4b42bbd2b04f71c310809529291a5b82a9b6ab04c
+[ModLoader] audit: batch_labeler v2.0.1 source=Workshop workshop=3830661318 owner=76561199021295624 running=True trust=Match caps=none hash=3d638d6025d84d06b2185c43b5e3ab4b5dd4b28b4da257882d4f326678fa775f
+[ModLoader] audit: traits_probably_fun v0.9.1006 source=Workshop workshop=3834226532 owner=76561199418591121 running=True trust=Updated caps=none hash=9e37905156e7d42ca09f1f81147a6503c2b3abc281110afab7e13abef6c4d036
+[ModLoader] audit: PortraitRetextureEdgeFix v2.1.3 source=Workshop workshop=3858067819 owner=76561198159348202 running=True trust=Match caps=none hash=1ac519b28bd8bef9f9ad82d19f97af2689a5004174bc4a8dd8a4e7c1a986e6fa
+[ModLoader] audit: upper.blackglove v1.0.1032 source=Workshop workshop=3833407098 owner=76561199265802812 running=True trust=Match caps=none hash=fa182af74fc6416c1aa73a6fb1f0f8110a8b32a10e3b13ff8b1c3215ec124e3b
+[ModLoader] audit: amkce.vanilla_chemistry_expansion v2.4.1 source=Workshop workshop=3841251094 owner=76561198200862579 running=True trust=Match caps=none hash=8a50a27eec5c197effd0f2c0f267c5114cc4469721b8f151a04712284b0db2e5
+[ModLoader] audit: probably_chest_cavity v0.5.3 source=Workshop workshop=3851204548 owner=76561198107632411 running=True trust=Match caps=none hash=2c70f7210efb8901575469ade778e13d06be3d65c0740b5b036e14aa93a2b1ac
+[ModLoader] audit: brewing_expansion v3.6.8.9 source=Workshop workshop=3829730904 owner=76561198272233769 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: probably_rimworld v1.1.2 source=Workshop workshop=3836168312 owner=76561198323906353 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: sansm.xiaoman.visitor v0.0.5.19 source=Workshop workshop=3835383562 owner=76561198970342280 running=False trust=NotChecked caps=declared none hash=-
+[ModLoader] audit: wilde_human_mod v1.1.2 source=Local workshop=0 owner=0 running=False trust=NotChecked caps=declared none hash=-
+[PortraitRetextureEdgeFix] 清单 248 条，贴图显存预估 2032 MB（RGBA32 未压缩）
+[DevTools] Developer tools disabled: no dev.txt next to the executable (D:\steam\steamapps\common\Probably Stolen\dev.txt).
+[ModLoader] Sound loaded: jackie_ringtone.ogg (更多特质：可能是神人)
+[ModLoader] 更多特质：可能是神人: 1 sound(s) loaded
+[ModLoader] Sound loaded: america_medieval.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: baka_mitai.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: brothertiger_remix.mp3 (kept compressed) (可能是麦的)
+[AchievementTracker] SteamManager.Initialized = True
+[PortraitRetextureEdgeFix] 台词/文本替换 57 条（2 张表，来源 lines.tsv）
+[ModWorkshop] Download of item 3839990414 failed: k_EResultBanned
+[DeferredPatches] mod.better_bottle_printer ready: 7 method(s) patched
+Curl error 35: Recv failure: Connection was reset
+[ModLoader] Sound loaded: color_your_night.mp3 (kept compressed) (可能是麦的)
+[ModTrustList] Fetch failed (Unable to complete SSL connection); keeping the cached list.
+[ModLoader] Sound loaded: duran_duran_invisible.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: fish_in_the_pool.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: geneburn_desolated.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: heartsteel_early.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: heartsteel_late.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: jingle_balls.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: kachou_fugetsu.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: lag_train.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: light_dance.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: make_sense.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: maniac.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: moshimo_kimi.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: night_dancer.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: price.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: rambling_pleat.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: safe_haven_loop.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: serya_inn_gate.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: shibu_mitsurin.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: travelers_encore.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: una_mattina_dj.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: yu_ai.mp3 (kept compressed) (可能是麦的)
+[ModLoader] Sound loaded: zombies_on_your_lawn.mp3 (kept compressed) (可能是麦的)
+[ModLoader] 可能是麦的: 26 sound(s) loaded, 26 of them kept compressed (.ogg and .mp3 files of 1 MB or more: AudioClip.GetData does not work on those, ModHelper.LoadSoundSamples does)
+[水瓶打印机增强]: [打印 · BetterBottlePrinter] 已停用（Harmony 补丁需重启游戏后完全卸载）。
+[原版酿酒拓展]: disabled
+[音乐模块] 音乐模块停用
+[PortraitRetextureEdgeFix] 目标 248 · 命中 0 · 失败 0 · 文本 57 条 · 换脸命中 0
+[ModLoader] The mod loader object was destroyed; blocks and tripwire hits can no longer stop mods this session.
+Memory Statistics:
+[ALLOC_TEMP_TLS] TLS Allocator
+  StackAllocators : 
+    [ALLOC_TEMP_MAIN]
+      Peak usage frame count: [2.0 KB-4.0 KB]: 714 frames, [8.0 KB-16.0 KB]: 1 frames, [4.0 MB-8.0 MB]: 1 frames
+      Initial Block Size 4.0 MB
+      Current Block Size 5.3 MB
+      Peak Allocated Bytes 5.3 MB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 18]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.PreloadManager]
+      Initial Block Size 256.0 KB
+      Current Block Size 496.0 KB
+      Peak Allocated Bytes 439.2 KB
+      Overflow Count 14
+    [ALLOC_TEMP_Background Job.Worker 8]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 2.0 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 10]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 228 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 16]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 6]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 246 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 4]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 16 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 14]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 17]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 3]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 160 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 12]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 255 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 1]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 1.4 KB
+      Overflow Count 0
+    [ALLOC_TEMP_AssetGarbageCollectorHelper] x 23
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 5]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 255 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 13]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 249 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 11]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 234 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 2]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 16 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 3]
+      Initial Block Size 32.0 KB
+      Current Block Size 36.0 KB
+      Peak Allocated Bytes 32.0 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 0]
+      Initial Block Size 32.0 KB
+      Current Block Size 36.0 KB
+      Peak Allocated Bytes 34.9 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 20]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 11]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 4]
+      Initial Block Size 32.0 KB
+      Current Block Size 36.0 KB
+      Peak Allocated Bytes 32.0 KB
+      Overflow Count 0
+    [ALLOC_TEMP_BatchDeleteObjects]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 6]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 16 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 0]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 21]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 96 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 5]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 9]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 243 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 14]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 237 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 13]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_EnlightenWorker] x 12
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 15]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 237 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 2]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 243 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 7]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 261 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 22]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_UnityGfxDeviceWorker]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 6.0 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 9]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 8]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 16 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 7]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 1]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 144 B
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 10]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_CloudJob.Worker 0]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 3.1 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 15]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 12]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 7.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 19]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.AsyncRead]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 267 B
+      Overflow Count 0
+[ALLOC_DEFAULT] Dual Thread Allocator
+  Peak main deferred allocation count 642
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 2.5 MB
+    [ALLOC_DEFAULT_MAIN]
+      Peak usage frame count: [32.0 MB-64.0 MB]: 3 frames, [64.0 MB-128.0 MB]: 8 frames, [128.0 MB-256.0 MB]: 705 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 9
+      Peak Allocated memory 215.2 MB
+      Peak Large allocation bytes 83.3 MB
+    [ALLOC_DEFAULT_THREAD]
+      Peak usage frame count: [16.0 MB-32.0 MB]: 713 frames, [32.0 MB-64.0 MB]: 3 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 2
+      Peak Allocated memory 33.7 MB
+      Peak Large allocation bytes 27.7 MB
+[ALLOC_TEMP_JOB_1_FRAME]
+  Initial Block Size 2.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_2_FRAMES]
+  Initial Block Size 2.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_4_FRAMES (JobTemp)]
+  Initial Block Size 2.0 MB
+  Used Block Count 2
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_ASYNC (Background)]
+  Initial Block Size 1.0 MB
+  Used Block Count 4
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_GFX] Dual Thread Allocator
+  Peak main deferred allocation count 12
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 2.5 MB
+    [ALLOC_GFX_MAIN]
+      Peak usage frame count: [128.0 MB-256.0 MB]: 716 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 18
+      Peak Allocated memory 219.4 MB
+      Peak Large allocation bytes 15.9 MB
+    [ALLOC_GFX_THREAD]
+      Peak usage frame count: [128.0 MB-256.0 MB]: 716 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 1
+      Peak Allocated memory 161.4 MB
+      Peak Large allocation bytes 160.0 MB
+[ALLOC_CACHEOBJECTS] Dual Thread Allocator
+  Peak main deferred allocation count 24
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 2.5 MB
+    [ALLOC_CACHEOBJECTS_MAIN]
+      Peak usage frame count: [2.0 MB-4.0 MB]: 716 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 2
+      Peak Allocated memory 3.9 MB
+      Peak Large allocation bytes 0 B
+    [ALLOC_CACHEOBJECTS_THREAD]
+      Peak usage frame count: [64.0 MB-128.0 MB]: 716 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 2
+      Peak Allocated memory 77.0 MB
+      Peak Large allocation bytes 69.4 MB
+[ALLOC_TYPETREE] Dual Thread Allocator
+  Peak main deferred allocation count 0
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 2.5 MB
+    [ALLOC_TYPETREE_MAIN]
+      Peak usage frame count: [16.0 KB-32.0 KB]: 716 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 1
+      Peak Allocated memory 16.5 KB
+      Peak Large allocation bytes 0 B
+    [ALLOC_TYPETREE_THREAD]
+      Peak usage frame count: [32.0 KB-64.0 KB]: 716 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 1
+      Peak Allocated memory 56.3 KB
+      Peak Large allocation bytes 0 B
